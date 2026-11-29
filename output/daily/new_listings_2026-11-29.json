@@ -1,0 +1,136 @@
+{
+ "sweep_date": "2026-11-29",
+ "sweep_time": "05:08",
+ "compared_with": "2026-11-28 05:08",
+ "run_id": 19,
+ "baseline_run_id": 18,
+ "new_count": 1,
+ "new_sqft": 0,
+ "returned_count": 0,
+ "removed_count": 3,
+ "removed_sqft": 60005.0,
+ "new_existing_sqft": 0,
+ "new_pipeline_sqft": 0,
+ "new": [
+  {
+   "property_id": "NW-01088",
+   "name": "Estuary Commerce Park, Leeward Drive, Speke, Merseyside",
+   "postcode": "L24 8QR",
+   "town": "Speke",
+   "county": "Merseyside",
+   "submarket": "Speke / Halewood",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Freehold",
+   "terms": "\u00a3800m",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/estuary-commerce-park-leeward-drive-speke-merseyside/"
+  }
+ ],
+ "returned": [],
+ "removed": [
+  {
+   "property_id": "NW-00452",
+   "name": "Mersey Gateway Park, Ditton Road, Widnes, Cheshire",
+   "postcode": "WA8 0NZ",
+   "town": "Widnes",
+   "county": "Cheshire",
+   "submarket": "Widnes",
+   "max_sqft": 30000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/mersey-gateway-park-ditton-road-widnes-cheshire/"
+  },
+  {
+   "property_id": "NW-01029",
+   "name": "Rockwell House",
+   "postcode": "CW1 6YT",
+   "town": "Crewe",
+   "county": "Cheshire",
+   "submarket": "Crewe",
+   "max_sqft": 28509.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "On application",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/rockwell-house-crewe-gates-industrial-estate-crewe-cheshire-cw1-6yt/"
+  },
+  {
+   "property_id": "NW-00248",
+   "name": "Unit 10 Hampton Heath Industrial Estate",
+   "postcode": "SY14 8LU",
+   "town": "Malpas",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 1496.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-10-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
+  }
+ ],
+ "new_joint_agents": [
+  {
+   "property_id": "NW-00709",
+   "name": "Venture Court",
+   "postcode": "BB5 5WH",
+   "town": "Venture Court",
+   "county": "Lancashire",
+   "submarket": "Hyndburn / Accrington",
+   "max_sqft": 10032.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "Rent on application",
+   "agents": [
+    "Savills",
+    "Taylor Weaver"
+   ],
+   "url": "https://search.savills.com/property-detail/gb0458l298934",
+   "added_agents": [
+    "Taylor Weaver"
+   ]
+  }
+ ],
+ "by_county": {
+  "Merseyside": 1
+ },
+ "by_agent": {
+  "B8 Real Estate": 1
+ },
+ "newly_covered_sources": [],
+ "sources_not_ok": [
+  {
+   "agent": "CBRE",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Colliers",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
+  }
+ ],
+ "total_available": 922,
+ "total_available_sqft": 41622185.0
+}
