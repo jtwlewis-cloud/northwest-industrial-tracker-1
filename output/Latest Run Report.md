@@ -1,6 +1,6 @@
 # North West Industrial & Logistics Availability – Run Report
 
-Run 19 · 2026-11-29
+Run 20 · 2026-11-30
 
 ## 1. Website coverage
 
@@ -13,7 +13,7 @@ Run 19 · 2026-11-29
 | Cushman & Wakefield | Success | 258 | 4 | 0 | 4 NW industrial listings from 258 scanned |
 | Avison Young | Success | 703 | 46 | 0 | 46 NW industrial listings from 703 scanned |
 | Williams Sillitoe | Success | 42 | 41 | 38 | 41 NW industrial listings from 42 scanned |
-| B8 Real Estate | Success | 353 | 319 | 308 | 319 NW industrial listings from 353 scanned |
+| B8 Real Estate | Success | 354 | 320 | 309 | 320 NW industrial listings from 354 scanned |
 | DTRE | Success | 469 | 103 | 97 | 103 NW industrial listings from 469 scanned |
 | CPP (Commercial Property Partners) | Success | 245 | 53 | 53 | 53 NW industrial listings from 245 scanned |
 | BC Real Estate | Success | 76 | 69 | 60 | 69 NW industrial listings from 76 scanned |
@@ -25,7 +25,7 @@ Run 19 · 2026-11-29
 | Colliers | Blocked | 0 | 0 | 0 | Website blocked automated access – not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403) |
 | Taylor Weaver | Success | 138 | 71 | 0 | 71 NW industrial listings from 138 scanned |
 | LM6 | Success | 24 | 23 | 0 | 23 NW industrial listings from 24 scanned |
-| Fisher German | Success | 174 | 20 | 20 | 20 NW industrial listings from 174 scanned |
+| Fisher German | Success | 173 | 20 | 20 | 20 NW industrial listings from 173 scanned |
 | Indurent (landlord) | Success | 488 | 142 | 0 | 142 NW industrial listings from 488 scanned |
 
 **Agents that could not be checked:**
@@ -35,34 +35,34 @@ Run 19 · 2026-11-29
 
 ## 2. Property totals
 
-- Agent listings collected (NW industrial, after exclusions): **1,230**
-- Unique properties after de-duplication: **1,001**
-- Advertised available (excluding under offer): **922** properties, **41,622,185 sq ft** (max available area per property, no double counting)
+- Agent listings collected (NW industrial, after exclusions): **1,231**
+- Unique properties after de-duplication: **1,003**
+- Advertised available (excluding under offer): **925** properties, **41,682,190 sq ft** (max available area per property, no double counting)
 
 | Availability status | Properties | sq ft |
 |---|---:|---:|
-| Available Now | 224 | 10,503,204 |
+| Available Now | 225 | 10,510,775 |
 | Available at a Future Date | 78 | 2,352,609 |
 | Under Construction | 39 | 2,143,892 |
-| Proposed / Design and Build | 61 | 9,616,646 |
-| Under Offer | 79 | 1,248,194 |
-| Availability Unconfirmed | 520 | 17,005,834 |
+| Proposed / Design and Build | 62 | 9,646,646 |
+| Under Offer | 78 | 1,247,699 |
+| Availability Unconfirmed | 521 | 17,028,268 |
 
 | County | Properties | Available sq ft |
 |---|---:|---:|
 | Greater Manchester | 408 | 14,238,474 |
 | Merseyside | 200 | 8,305,778 |
-| Cheshire | 252 | 12,156,525 |
+| Cheshire | 254 | 12,216,530 |
 | Lancashire | 136 | 6,872,599 |
 | Cumbria | 5 | 48,809 |
 
 ## 3. Duplicate records
 
-- Properties marketed by more than one of the 19 agents searched (merged into one row): **165**
-- Listing pairs merged: 271 (of which flagged because sizes differ: 20)
-- Ambiguous pairs left separate and flagged for manual checking: **354**
+- Properties marketed by more than one of the 19 agents searched (merged into one row): **164**
+- Listing pairs merged: 270 (of which flagged because sizes differ: 20)
+- Ambiguous pairs left separate and flagged for manual checking: **353**
 - Records excluded from floor-space totals to avoid double counting: 67
-- Records with conflicting information between agents (flagged): 157
+- Records with conflicting information between agents (flagged): 156
 
 Most common joint instructions:
 
@@ -75,7 +75,7 @@ Most common joint instructions:
 - B8 Real Estate + BC Real Estate: 7
 - B8 Real Estate + Knight Frank: 6
 - DTRE + Knight Frank: 5
-- Indurent (landlord) + Legat Owen: 5
+- BC Real Estate + Savills: 4
 
 ## 4. Missing information (share of unique properties where not disclosed)
 
@@ -83,29 +83,28 @@ Most common joint instructions:
 |---|---:|---:|
 | Full postcode | 39 | 4% |
 | Floor area | 30 | 3% |
-| Eaves height | 387 | 39% |
-| Dock-level doors | 855 | 85% |
-| Level-access doors | 700 | 70% |
-| Yard depth | 878 | 88% |
-| Site area | 916 | 92% |
-| Power supply | 524 | 52% |
-| EPC rating | 721 | 72% |
-| BREEAM rating | 844 | 84% |
-| Sprinklers | 979 | 98% |
-| Availability date | 644 | 64% |
-| Rent £psf | 799 | 80% |
-| Freehold price | 876 | 88% |
-| Warehouse area | 899 | 90% |
-| Office area | 905 | 90% |
+| Eaves height | 389 | 39% |
+| Dock-level doors | 857 | 85% |
+| Level-access doors | 702 | 70% |
+| Yard depth | 880 | 88% |
+| Site area | 918 | 92% |
+| Power supply | 525 | 52% |
+| EPC rating | 723 | 72% |
+| BREEAM rating | 846 | 84% |
+| Sprinklers | 981 | 98% |
+| Availability date | 646 | 64% |
+| Rent £psf | 801 | 80% |
+| Freehold price | 878 | 88% |
+| Warehouse area | 901 | 90% |
+| Office area | 907 | 90% |
 | PDF brochure link | 59 | 6% |
 | Agent contacts | 0 | 0% |
 
 ## 5. Changes since previous search
 
-- New: 1
-- Changed: 1
-- Removed: 3
-- Merged: 1
+- Re-listed: 3
+- Changed: 2
+- Removed: 1
 
 ## 6. Exclusions applied
 
@@ -125,7 +124,7 @@ Most common joint instructions:
 | DTRE | Land / open storage without a building or design-and-build proposal | 1 |
 | Davies Harrison | Outside North West coverage | 7 |
 | Davies Harrison | Investment sale without occupier availability | 2 |
-| Fisher German | Outside North West coverage | 154 |
+| Fisher German | Outside North West coverage | 153 |
 | Indurent (landlord) | Outside North West coverage | 346 |
 | JLL | Outside North West coverage | 514 |
 | JLL | Not industrial | 3 |

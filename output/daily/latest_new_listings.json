@@ -1,17 +1,71 @@
 {
- "sweep_date": "2026-11-29",
+ "sweep_date": "2026-11-30",
  "sweep_time": "05:08",
- "compared_with": "2026-11-28 05:08",
- "run_id": 19,
- "baseline_run_id": 18,
- "new_count": 1,
- "new_sqft": 0,
- "returned_count": 0,
- "removed_count": 3,
- "removed_sqft": 60005.0,
- "new_existing_sqft": 0,
- "new_pipeline_sqft": 0,
+ "compared_with": "2026-11-27 05:08",
+ "run_id": 20,
+ "baseline_run_id": 17,
+ "new_count": 4,
+ "new_sqft": 36044.0,
+ "returned_count": 1,
+ "removed_count": 2,
+ "removed_sqft": 11241.0,
+ "new_existing_sqft": 36044.0,
+ "new_pipeline_sqft": 143000.0,
  "new": [
+  {
+   "property_id": "NW-01086",
+   "name": "Unit 6, Riverview Business Park, Bromborough, Merseyside",
+   "postcode": "CH62 3RR",
+   "town": "Bromborough",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 18500.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/unit-6-riverview-business-park-bromborough-merseyside/"
+  },
+  {
+   "property_id": "NW-01085",
+   "name": "Unit 3 Taurus Park, Europa Boulevard, Warrington, Cheshire",
+   "postcode": "WA5 7ZT",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington West (Omega / M62 J8)",
+   "max_sqft": 16214.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/unit-3-taurus-park-europa-boulevard-warrington-cheshire/"
+  },
+  {
+   "property_id": "NW-01087",
+   "name": "Unit 3 Kenyon Court",
+   "postcode": "BB9 5TF",
+   "town": "Kenyon Road",
+   "county": "Lancashire",
+   "submarket": "Nelson / Pendle",
+   "max_sqft": 1330.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Freehold",
+   "terms": "\u00a3195,000 for the Freehold",
+   "agents": [
+    "Taylor Weaver"
+   ],
+   "url": "https://www.taylorweaver.co.uk/property/details/5999/unit-3-kenyon-court-kenyon-road-nelson-lancashire-bb9-5tf-industrial"
+  },
   {
    "property_id": "NW-01088",
    "name": "Estuary Commerce Park, Leeward Drive, Speke, Merseyside",
@@ -31,61 +85,62 @@
    "url": "https://www.b8re.com/properties/estuary-commerce-park-leeward-drive-speke-merseyside/"
   }
  ],
- "returned": [],
- "removed": [
+ "returned": [
   {
-   "property_id": "NW-00452",
-   "name": "Mersey Gateway Park, Ditton Road, Widnes, Cheshire",
-   "postcode": "WA8 0NZ",
-   "town": "Widnes",
-   "county": "Cheshire",
-   "submarket": "Widnes",
-   "max_sqft": 30000.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Proposed / Design and Build",
-   "build": "Design & Build",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/mersey-gateway-park-ditton-road-widnes-cheshire/"
-  },
-  {
-   "property_id": "NW-01029",
-   "name": "Rockwell House",
-   "postcode": "CW1 6YT",
+   "property_id": "NW-00217",
+   "name": "Crewe 145 Indurent",
+   "postcode": "CW2 5PG",
    "town": "Crewe",
    "county": "Cheshire",
    "submarket": "Crewe",
-   "max_sqft": 28509.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Availability Unconfirmed",
+   "max_sqft": 143000.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Available at a Future Date",
    "build": "Existing",
    "tenure": "Leasehold",
-   "terms": "On application",
+   "terms": "",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/rockwell-house-crewe-gates-industrial-estate-crewe-cheshire-cw1-6yt/"
+   "url": "https://legatowen.co.uk/property/crewe-145-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-00632",
+   "name": "Manchester Road, Ashton-Under-Lyne, Greater Manchester, OL7 0DA",
+   "postcode": "OL7 0DA",
+   "town": "",
+   "county": "Greater Manchester",
+   "submarket": "Tameside",
+   "max_sqft": 10746.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "On application",
+   "agents": [
+    "CPP (Commercial Property Partners)"
+   ],
+   "url": "https://www.commercialpropertypartners.co.uk/properties/manchester-road-ashton-under-lyne-greater-manchester"
   },
   {
-   "property_id": "NW-00248",
-   "name": "Unit 10 Hampton Heath Industrial Estate",
+   "property_id": "NW-00246",
+   "name": "Unit 1 Hampton Heath Industrial Estate",
    "postcode": "SY14 8LU",
    "town": "Malpas",
    "county": "Cheshire",
    "submarket": "Cheshire West and Chester",
-   "max_sqft": 1496.0,
+   "max_sqft": 495.0,
    "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
+   "availability": "Under Offer",
    "build": "Existing",
    "tenure": "Leasehold",
    "terms": "",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/unit-10-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
+   "url": "https://legatowen.co.uk/property/unit-1-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
   }
  ],
  "new_joint_agents": [
@@ -113,10 +168,14 @@
   }
  ],
  "by_county": {
-  "Merseyside": 1
+  "Cheshire": 2,
+  "Merseyside": 2,
+  "Lancashire": 1
  },
  "by_agent": {
-  "B8 Real Estate": 1
+  "B8 Real Estate": 3,
+  "Taylor Weaver": 1,
+  "Legat Owen": 1
  },
  "newly_covered_sources": [],
  "sources_not_ok": [
@@ -131,6 +190,6 @@
    "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
   }
  ],
- "total_available": 922,
- "total_available_sqft": 41622185.0
+ "total_available": 925,
+ "total_available_sqft": 41682190.0
 }
