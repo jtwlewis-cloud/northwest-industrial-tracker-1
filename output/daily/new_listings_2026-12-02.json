@@ -1,0 +1,196 @@
+{
+ "sweep_date": "2026-12-02",
+ "sweep_time": "05:09",
+ "compared_with": "2026-12-01 05:08",
+ "run_id": 22,
+ "baseline_run_id": 21,
+ "new_count": 3,
+ "new_sqft": 54930.0,
+ "returned_count": 2,
+ "removed_count": 3,
+ "removed_sqft": 47548.0,
+ "new_existing_sqft": 9548.0,
+ "new_pipeline_sqft": 45382.0,
+ "new": [
+  {
+   "property_id": "NW-01091",
+   "name": "Comet 45, De Havilland Drive, Speke, Merseyside",
+   "postcode": "L24 8RL",
+   "town": "Speke",
+   "county": "Merseyside",
+   "submarket": "Speke / Halewood",
+   "max_sqft": 45382.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Under Construction",
+   "build": "New Build",
+   "tenure": "Leasehold, Freehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/comet-45-de-havilland-drive-speke-merseyside/"
+  },
+  {
+   "property_id": "NW-01092",
+   "name": "Jack Nobbs & Sons",
+   "postcode": "BB4 5LA",
+   "town": "Carrs Industrial Estate",
+   "county": "Lancashire",
+   "submarket": "Rossendale",
+   "max_sqft": 7033.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Freehold",
+   "terms": "\u00a3500,000 for the Freehold",
+   "agents": [
+    "Taylor Weaver"
+   ],
+   "url": "https://www.taylorweaver.co.uk/property/details/6002/jack-nobbs-and-sons-carrs-industrial-estate-todd-hall-road-haslingden-rossendale-lancashire-bb4-5la-industrial"
+  },
+  {
+   "property_id": "NW-01090",
+   "name": "Units 3 5 & 50",
+   "postcode": "L30 4XL",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "Netherton / Aintree",
+   "max_sqft": 2515.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "\u00a313,945 \u2013 \u00a330,180 per sq ft",
+   "agents": [
+    "LM6"
+   ],
+   "url": "https://lm6.co.uk/property/units-3-5-and-50-bootle-l30/11909/"
+  }
+ ],
+ "returned": [
+  {
+   "property_id": "NW-00246",
+   "name": "Unit 1 Hampton Heath Industrial Estate",
+   "postcode": "SY14 8LU",
+   "town": "Malpas",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 495.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-1-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
+  },
+  {
+   "property_id": "NW-00717",
+   "name": "Unit 9, Bumpers Lane",
+   "postcode": "CH1 4LT",
+   "town": "Chester",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 5076.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a361,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-9-bumpers-lane-chester-cheshire-ch1-4lt/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-00739",
+   "name": "Warehouse Facility, Heysham Road",
+   "postcode": "L30 6TU",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "Netherton / Aintree",
+   "max_sqft": 39569.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Freehold",
+   "terms": "Rent on application",
+   "agents": [
+    "LM6"
+   ],
+   "url": "https://lm6.co.uk/property/warehouse-facility-heysham-road-aintree-l30/10680/"
+  },
+  {
+   "property_id": "NW-00876",
+   "name": "Unit B Valley Mill",
+   "postcode": "BB9 0LD",
+   "town": "Southfield Street",
+   "county": "Lancashire",
+   "submarket": "Nelson / Pendle",
+   "max_sqft": 5245.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a316,500 Per Annum",
+   "agents": [
+    "Taylor Weaver"
+   ],
+   "url": "https://www.taylorweaver.co.uk/property/details/5547/unit-b-valley-mill-southfield-street-nelson-bb9-0ld-industrial"
+  },
+  {
+   "property_id": "NW-00278",
+   "name": "Unit 5 Westfield",
+   "postcode": "CW5 7NG",
+   "town": "Walgherton",
+   "county": "Cheshire",
+   "submarket": "Cheshire East",
+   "max_sqft": 2734.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "New Build",
+   "tenure": "Leasehold",
+   "terms": "\u00a322,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-5-westfield-wybunbury-road-walgherton-nantwich-cheshire-cw5-7ng/"
+  }
+ ],
+ "new_joint_agents": [],
+ "by_county": {
+  "Merseyside": 2,
+  "Lancashire": 1,
+  "Cheshire": 2
+ },
+ "by_agent": {
+  "LM6": 1,
+  "B8 Real Estate": 1,
+  "Taylor Weaver": 1,
+  "Legat Owen": 2
+ },
+ "newly_covered_sources": [],
+ "sources_not_ok": [
+  {
+   "agent": "CBRE",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Colliers",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Indurent (landlord)",
+   "status": "Partial",
+   "message": "141 NW industrial listings from 488 scanned; 1 page errors"
+  }
+ ],
+ "total_available": 928,
+ "total_available_sqft": 42159980.0
+}
