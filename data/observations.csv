@@ -748,6 +748,7 @@ FED_TARGET_LOWER,2026-11-27,3.75,FRED DFEDTARL,https://fred.stlouisfed.org/serie
 FED_TARGET_LOWER,2026-11-28,3.75,FRED DFEDTARL,https://fred.stlouisfed.org/series/DFEDTARL,official,,2026-11-30T06:27:22+00:00,FRED: Federal Reserve target range lower limit
 FED_TARGET_LOWER,2026-11-29,3.75,FRED DFEDTARL,https://fred.stlouisfed.org/series/DFEDTARL,official,,2026-11-30T06:27:22+00:00,FRED: Federal Reserve target range lower limit
 FED_TARGET_LOWER,2026-11-30,3.75,FRED DFEDTARL,https://fred.stlouisfed.org/series/DFEDTARL,official,,2026-12-01T06:27:23+00:00,FRED: Federal Reserve target range lower limit
+FED_TARGET_LOWER,2026-12-01,3.75,FRED DFEDTARL,https://fred.stlouisfed.org/series/DFEDTARL,official,,2026-12-02T06:26:56+00:00,FRED: Federal Reserve target range lower limit
 FED_TARGET_UPPER,2025-09-15,4.5,FRED DFEDTARU,https://fred.stlouisfed.org/series/DFEDTARU,official,,2026-11-09T12:07:13+00:00,FRED: Federal Reserve target range upper limit
 FED_TARGET_UPPER,2025-09-16,4.5,FRED DFEDTARU,https://fred.stlouisfed.org/series/DFEDTARU,official,,2026-11-09T12:07:13+00:00,FRED: Federal Reserve target range upper limit
 FED_TARGET_UPPER,2025-09-17,4.5,FRED DFEDTARU,https://fred.stlouisfed.org/series/DFEDTARU,official,,2026-11-09T12:07:13+00:00,FRED: Federal Reserve target range upper limit
@@ -1190,6 +1191,7 @@ FED_TARGET_UPPER,2026-11-27,4,FRED DFEDTARU,https://fred.stlouisfed.org/series/D
 FED_TARGET_UPPER,2026-11-28,4,FRED DFEDTARU,https://fred.stlouisfed.org/series/DFEDTARU,official,,2026-11-30T06:27:22+00:00,FRED: Federal Reserve target range upper limit
 FED_TARGET_UPPER,2026-11-29,4,FRED DFEDTARU,https://fred.stlouisfed.org/series/DFEDTARU,official,,2026-11-30T06:27:22+00:00,FRED: Federal Reserve target range upper limit
 FED_TARGET_UPPER,2026-11-30,4,FRED DFEDTARU,https://fred.stlouisfed.org/series/DFEDTARU,official,,2026-12-01T06:27:23+00:00,FRED: Federal Reserve target range upper limit
+FED_TARGET_UPPER,2026-12-01,4,FRED DFEDTARU,https://fred.stlouisfed.org/series/DFEDTARU,official,,2026-12-02T06:26:56+00:00,FRED: Federal Reserve target range upper limit
 FX_USD_PER_GBP,2025-09-17,1.3661,FRED DEXUSUK,https://fred.stlouisfed.org/series/DEXUSUK,official,,2026-11-11T21:49:48+00:00,"FRED: US dollars per pound sterling, noon buying rate (H.10)"
 FX_USD_PER_GBP,2025-09-18,1.3552,FRED DEXUSUK,https://fred.stlouisfed.org/series/DEXUSUK,official,,2026-11-11T21:49:48+00:00,"FRED: US dollars per pound sterling, noon buying rate (H.10)"
 FX_USD_PER_GBP,2025-09-19,1.3484,FRED DEXUSUK,https://fred.stlouisfed.org/series/DEXUSUK,official,,2026-11-11T21:49:48+00:00,"FRED: US dollars per pound sterling, noon buying rate (H.10)"
@@ -1792,6 +1794,7 @@ SONIA,2026-11-23,3.9847,FRED IUDSOIA,https://fred.stlouisfed.org/series/IUDSOIA,
 SONIA,2026-11-24,3.9861,FRED IUDSOIA,https://fred.stlouisfed.org/series/IUDSOIA,official,,2026-11-27T06:27:03+00:00,FRED republication of Bank of England SONIA overnight fixing
 SONIA,2026-11-25,3.9855,FRED IUDSOIA,https://fred.stlouisfed.org/series/IUDSOIA,official,,2026-11-30T06:27:22+00:00,FRED republication of Bank of England SONIA overnight fixing
 SONIA,2026-11-26,3.9857,FRED IUDSOIA,https://fred.stlouisfed.org/series/IUDSOIA,official,,2026-12-01T06:27:23+00:00,FRED republication of Bank of England SONIA overnight fixing
+SONIA,2026-11-27,3.9859,FRED IUDSOIA,https://fred.stlouisfed.org/series/IUDSOIA,official,,2026-12-02T06:26:56+00:00,FRED republication of Bank of England SONIA overnight fixing
 SPREAD_KF_CITY_PRIME,2026-09-08,15.2,Derived: property yield midpoint less UK 10Y,https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/09.-kf-final-september-2026-prime-yield-guide-1.pdf,derived,,,Knight Frank Prime Yield Guide Sep 2026 vs Bank of England Database (IADB)
 SPREAD_KF_CITY_PRIME,2026-09-09,5.8,Derived: property yield midpoint less UK 10Y,https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/09.-kf-final-september-2026-prime-yield-guide-1.pdf,derived,,,Knight Frank Prime Yield Guide Sep 2026 vs Bank of England Database (IADB)
 SPREAD_KF_CITY_PRIME,2026-09-10,-6.9,Derived: property yield midpoint less UK 10Y,https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/09.-kf-final-september-2026-prime-yield-guide-1.pdf,derived,,,Knight Frank Prime Yield Guide Sep 2026 vs Bank of England Database (IADB)
@@ -4266,6 +4269,63 @@ US_CPI_YOY,2026-06-01,3.5,BLS CPI via FRED CPIAUCNS,https://fred.stlouisfed.org/
 US_CPI_YOY,2026-07-01,3.4,BLS CPI via FRED CPIAUCNS,https://fred.stlouisfed.org/series/CPIAUCNS,official,,2026-11-09T12:07:13+00:00,Calculated 12m change from NSA index 333.918 / 323.048 (BLS publishes the official rounded rate)
 US_CPI_YOY,2026-08-01,3.4,BLS CPI via FRED CPIAUCNS,https://fred.stlouisfed.org/series/CPIAUCNS,official,,2026-11-09T12:07:13+00:00,Calculated 12m change from NSA index 334.98 / 323.976 (BLS publishes the official rounded rate)
 US_CPI_YOY,2026-09-01,3.7,BLS CPI via FRED CPIAUCNS,https://fred.stlouisfed.org/series/CPIAUCNS,official,,2026-11-09T12:07:13+00:00,Calculated 12m change from NSA index 336.94 / 324.8 (BLS publishes the official rounded rate)
+US_UST_10Y,2025-10-08,4.13,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-09,4.14,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-10,4.05,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-14,4.03,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-15,4.05,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-16,3.99,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-17,4.02,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-20,4,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-21,3.98,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-22,3.97,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-23,4.01,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-24,4.02,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-27,4.01,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-28,3.99,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-29,4.08,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-30,4.11,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-10-31,4.11,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-03,4.13,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-04,4.1,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-05,4.17,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-06,4.11,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-07,4.11,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-10,4.13,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-12,4.08,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-13,4.11,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-14,4.14,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-17,4.13,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-18,4.12,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-19,4.13,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-20,4.1,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-21,4.06,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-24,4.04,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-25,4.01,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-26,4,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-11-28,4.02,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-01,4.09,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-02,4.09,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-03,4.06,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-04,4.11,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-05,4.14,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-08,4.17,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-09,4.18,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-10,4.13,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-11,4.14,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-12,4.19,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-15,4.18,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-16,4.15,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-17,4.16,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-18,4.12,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-19,4.16,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-22,4.17,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-23,4.18,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-24,4.15,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-26,4.14,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-29,4.12,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-30,4.14,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_10Y,2025-12-31,4.18,FRED DGS10,https://fred.stlouisfed.org/series/DGS10,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
 US_UST_10Y,2026-01-02,4.19,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-02,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_10Y,2026-01-05,4.17,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-05,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_10Y,2026-01-06,4.18,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-06,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
@@ -4494,6 +4554,63 @@ US_UST_10Y,2026-11-24,4.91,US Treasury - Daily Treasury Par Yield Curve Rates,ht
 US_UST_10Y,2026-11-25,4.85,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-11-25,2026-11-26T06:27:12+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_10Y,2026-11-27,4.94,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-11-27,2026-11-30T06:27:22+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_10Y,2026-11-30,4.93,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-11-30,2026-12-01T06:27:23+00:00,"Par yield, constant maturity (CMT), end of day"
+US_UST_2Y,2025-10-08,3.58,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-09,3.6,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-10,3.52,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-14,3.48,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-15,3.5,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-16,3.41,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-17,3.46,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-20,3.46,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-21,3.45,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-22,3.45,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-23,3.48,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-24,3.48,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-27,3.48,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-28,3.47,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-29,3.59,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-30,3.61,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-10-31,3.6,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-03,3.6,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-04,3.58,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-05,3.63,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-06,3.57,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-07,3.55,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-10,3.58,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-12,3.56,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-13,3.58,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-14,3.62,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-17,3.6,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-18,3.58,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-19,3.58,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-20,3.55,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-21,3.51,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-24,3.46,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-25,3.43,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-26,3.45,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-11-28,3.47,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-01,3.54,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-02,3.51,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-03,3.49,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-04,3.52,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-05,3.56,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-08,3.57,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-09,3.61,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-10,3.54,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-11,3.52,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-12,3.52,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-15,3.51,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-16,3.48,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-17,3.49,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-18,3.46,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-19,3.48,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-22,3.44,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-23,3.48,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-24,3.47,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-26,3.46,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-29,3.45,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-30,3.45,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_2Y,2025-12-31,3.47,FRED DGS2,https://fred.stlouisfed.org/series/DGS2,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
 US_UST_2Y,2026-01-02,3.47,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-02,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_2Y,2026-01-05,3.46,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-05,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_2Y,2026-01-06,3.47,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-06,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
@@ -4722,6 +4839,63 @@ US_UST_2Y,2026-11-24,4.63,US Treasury - Daily Treasury Par Yield Curve Rates,htt
 US_UST_2Y,2026-11-25,4.61,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-11-25,2026-11-26T06:27:12+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_2Y,2026-11-27,4.69,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-11-27,2026-11-30T06:27:22+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_2Y,2026-11-30,4.74,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-11-30,2026-12-01T06:27:23+00:00,"Par yield, constant maturity (CMT), end of day"
+US_UST_30Y,2025-10-08,4.72,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-09,4.72,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-10,4.63,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-14,4.62,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-15,4.64,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-16,4.58,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-17,4.6,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-20,4.58,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-21,4.55,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-22,4.54,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-23,4.58,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-24,4.59,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-27,4.57,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-28,4.55,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-29,4.61,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-30,4.65,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-10-31,4.67,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-03,4.69,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-04,4.67,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-05,4.74,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-06,4.69,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-07,4.7,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-10,4.71,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-12,4.67,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-13,4.7,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-14,4.74,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-17,4.73,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-18,4.74,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-19,4.75,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-20,4.73,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-21,4.71,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-24,4.68,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-25,4.67,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-26,4.64,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-11-28,4.67,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-01,4.74,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-02,4.74,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-03,4.73,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-04,4.76,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-05,4.79,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-08,4.81,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-09,4.8,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-10,4.78,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-11,4.79,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-12,4.85,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-15,4.84,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-16,4.82,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-17,4.83,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-18,4.8,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-19,4.82,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-22,4.84,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-23,4.83,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-24,4.79,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-26,4.81,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-29,4.8,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-30,4.81,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_30Y,2025-12-31,4.84,FRED DGS30,https://fred.stlouisfed.org/series/DGS30,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
 US_UST_30Y,2026-01-02,4.86,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-02,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_30Y,2026-01-05,4.85,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-05,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_30Y,2026-01-06,4.86,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-06,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
@@ -4950,6 +5124,63 @@ US_UST_30Y,2026-11-24,5.3,US Treasury - Daily Treasury Par Yield Curve Rates,htt
 US_UST_30Y,2026-11-25,5.24,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-11-25,2026-11-26T06:27:12+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_30Y,2026-11-27,5.33,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-11-27,2026-11-30T06:27:22+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_30Y,2026-11-30,5.31,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-11-30,2026-12-01T06:27:23+00:00,"Par yield, constant maturity (CMT), end of day"
+US_UST_5Y,2025-10-08,3.72,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-09,3.74,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-10,3.65,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-14,3.6,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-15,3.63,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-16,3.55,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-17,3.59,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-20,3.58,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-21,3.56,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-22,3.56,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-23,3.61,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-24,3.61,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-27,3.61,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-28,3.6,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-29,3.7,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-30,3.72,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-10-31,3.71,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-03,3.72,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-04,3.69,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-05,3.76,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-06,3.69,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-07,3.67,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-10,3.72,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-12,3.68,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-13,3.71,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-14,3.74,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-17,3.72,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-18,3.7,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-19,3.71,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-20,3.68,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-21,3.62,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-24,3.61,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-25,3.55,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-26,3.56,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-11-28,3.59,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-01,3.67,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-02,3.66,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-03,3.62,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-04,3.68,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-05,3.72,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-08,3.75,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-09,3.78,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-10,3.72,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-11,3.72,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-12,3.75,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-15,3.73,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-16,3.69,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-17,3.7,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-18,3.66,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-19,3.7,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-22,3.71,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-23,3.72,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-24,3.7,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-26,3.68,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-29,3.67,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-30,3.68,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
+US_UST_5Y,2025-12-31,3.73,FRED DGS5,https://fred.stlouisfed.org/series/DGS5,official,,2026-12-02T06:26:56+00:00,FRED republication of Treasury CMT
 US_UST_5Y,2026-01-02,3.74,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-02,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_5Y,2026-01-05,3.71,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-05,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
 US_UST_5Y,2026-01-06,3.72,US Treasury - Daily Treasury Par Yield Curve Rates,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026,official,2026-01-06,2026-11-09T12:07:13+00:00,"Par yield, constant maturity (CMT), end of day"
