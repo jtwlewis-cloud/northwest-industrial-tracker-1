@@ -1,129 +1,37 @@
 {
- "sweep_date": "2026-12-03",
+ "sweep_date": "2026-12-04",
  "sweep_time": "05:09",
- "compared_with": "2026-12-02 05:09",
- "run_id": 23,
- "baseline_run_id": 22,
- "new_count": 2,
- "new_sqft": 24079.0,
- "returned_count": 2,
+ "compared_with": "2026-12-03 05:09",
+ "run_id": 24,
+ "baseline_run_id": 23,
+ "new_count": 1,
+ "new_sqft": 15704.0,
+ "returned_count": 1,
  "removed_count": 5,
- "removed_sqft": 323678.0,
- "new_existing_sqft": 62806.0,
- "new_pipeline_sqft": 842.0,
+ "removed_sqft": 19794.0,
+ "new_existing_sqft": 23204.0,
+ "new_pipeline_sqft": 0,
  "new": [
   {
-   "property_id": "NW-01093",
-   "name": "Unit 9, Fairhills Trade Centre, Irlam, Greater Manchester",
-   "postcode": "M44 6BA",
-   "town": "Irlam",
-   "county": "Greater Manchester",
-   "submarket": "Irlam / Port Salford",
-   "max_sqft": 23237.0,
+   "property_id": "NW-01095",
+   "name": "Unit 1 Newbridge Court",
+   "postcode": "CH65 4LX",
+   "town": "Ellesmere Port",
+   "county": "Cheshire",
+   "submarket": "Ellesmere Port",
+   "max_sqft": 15704.0,
    "size_band": "10,000\u201325,000 sq ft",
    "availability": "Availability Unconfirmed",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/unit-9-fairhills-trade-centre-irlam-greater-manchester/"
-  },
-  {
-   "property_id": "NW-01094",
-   "name": "Unit 30, Old Mill Industrial Estate",
-   "postcode": "PR5 6SY",
-   "town": "Preston",
-   "county": "Lancashire",
-   "submarket": "South Ribble (Bamber Bridge / Walton Summit)",
-   "max_sqft": 842.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Available at a Future Date",
    "build": "Existing",
    "tenure": "Leasehold",
-   "terms": "\u00a311,219 pa",
-   "agents": [
-    "Indurent (landlord)"
-   ],
-   "url": "https://www.indurent.com/industrial-estates/old-mill-industrial-estate/unit-30/"
-  }
- ],
- "returned": [
-  {
-   "property_id": "NW-00278",
-   "name": "Unit 5 Westfield",
-   "postcode": "CW5 7NG",
-   "town": "Walgherton",
-   "county": "Cheshire",
-   "submarket": "Cheshire East",
-   "max_sqft": 2734.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Under Offer",
-   "build": "New Build",
-   "tenure": "Leasehold",
-   "terms": "\u00a322,000 pa",
+   "terms": "\u00a3140,000 pa",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/unit-5-westfield-wybunbury-road-walgherton-nantwich-cheshire-cw5-7ng/"
-  },
-  {
-   "property_id": "NW-00739",
-   "name": "Warehouse Facility, Heysham Road",
-   "postcode": "L30 6TU",
-   "town": "",
-   "county": "Merseyside",
-   "submarket": "Netherton / Aintree",
-   "max_sqft": 39569.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Freehold",
-   "terms": "Rent on application",
-   "agents": [
-    "LM6"
-   ],
-   "url": "https://lm6.co.uk/property/warehouse-facility-heysham-road-aintree-l30/10680/"
+   "url": "https://legatowen.co.uk/property/unit-1-newbridge-court-cheshire-oaks-m53-j10-junction-10-newbridge-road-ellesmere-port-cheshire-ch65-4lx/"
   }
  ],
- "removed": [
-  {
-   "property_id": "NW-00626",
-   "name": "Calibre 175, Trafford Park, Manchester, M17 1AS",
-   "postcode": "M17 1AS",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Trafford Park",
-   "max_sqft": 175530.0,
-   "size_band": "100,000\u2013250,000 sq ft",
-   "availability": "Proposed / Design and Build",
-   "build": "Design & Build",
-   "tenure": "Leasehold",
-   "terms": "On application",
-   "agents": [
-    "CPP (Commercial Property Partners)"
-   ],
-   "url": "https://www.commercialpropertypartners.co.uk/properties/calibre-175-trafford-park-manchester"
-  },
-  {
-   "property_id": "NW-00636",
-   "name": "Ocean Estates, Trafford Park Road, Trafford Park, Manchester, Greater Manchester, M17 1AS",
-   "postcode": "M17 1AS",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Trafford Park",
-   "max_sqft": 135000.0,
-   "size_band": "100,000\u2013250,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a350,000 pa",
-   "agents": [
-    "CPP (Commercial Property Partners)"
-   ],
-   "url": "https://www.commercialpropertypartners.co.uk/properties/ocean-estates-trafford-park-road-trafford-park-manchester-greater-manchester"
-  },
+ "returned": [
   {
    "property_id": "NW-00471",
    "name": "Park Court, Sherdley Business Park, St Helens, Merseyside",
@@ -141,101 +49,132 @@
     "B8 Real Estate"
    ],
    "url": "https://www.b8re.com/properties/park-court-sherdley-business-park-st-helens-merseyside/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-00070",
+   "name": "Melford Court, Hardwick Grange, Warrington, Cheshire",
+   "postcode": "WA1 4RZ",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington Central",
+   "max_sqft": 10457.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/melford-court-hardwick-grange-warrington-cheshire/"
   },
   {
-   "property_id": "NW-00880",
-   "name": "Unit 47 Twin Brook Road",
-   "postcode": "",
-   "town": "Clitheroe",
-   "county": "Lancashire",
-   "submarket": "Ribble Valley",
-   "max_sqft": 3043.0,
+   "property_id": "NW-00242",
+   "name": "The Croft - Unit 4A Phase 2",
+   "postcode": "CH62 3PN",
+   "town": "Wirral International Business Park",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 5772.0,
    "size_band": "Under 10,000 sq ft",
-   "availability": "Under Offer",
+   "availability": "Available Now",
    "build": "Existing",
    "tenure": "Leasehold / Freehold",
-   "terms": "\u00a327,000 pa",
+   "terms": "",
    "agents": [
-    "Taylor Weaver"
+    "Legat Owen"
    ],
-   "url": "https://www.taylorweaver.co.uk/property/details/5623/unit-47-twin-brook-road-clitheroe-lancashire-industrial"
+   "url": "https://legatowen.co.uk/property/the-croft-unit-4a-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
   },
   {
-   "property_id": "NW-00724",
-   "name": "Unit 1 Aurient Court, Plot 1 Venture Point",
-   "postcode": "L24 9PB",
+   "property_id": "NW-00828",
+   "name": "Unit 4 Pineapple Park",
+   "postcode": "CW7 3PR",
    "town": "",
-   "county": "Merseyside",
-   "submarket": "Speke / Halewood",
-   "max_sqft": 2605.0,
+   "county": "Cheshire",
+   "submarket": "Winsford",
+   "max_sqft": 3565.0,
    "size_band": "Under 10,000 sq ft",
-   "availability": "Under Offer",
-   "build": "New Build",
-   "tenure": "Leasehold / Freehold",
-   "terms": "\u00a315 per sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a330,000 Per Annum",
    "agents": [
-    "LM6"
+    "Fisher German"
    ],
-   "url": "https://lm6.co.uk/property/unit-1-aurient-court-plot-1-venture-point-liverpool-l24/11871/"
+   "url": "https://www.fishergerman.co.uk/commercial-property-lettings/industrial-industriallogistics-industrial-warehouse-workshops-to-rent-in-unit-4-pineapple-park-road-one-winsford-cheshire-cw7-3pr/50611"
+  },
+  {
+   "property_id": "NW-00439",
+   "name": "Industrial Open Storage Site, Brindley Road, Runcorn, Cheshire",
+   "postcode": "WA7 1PF",
+   "town": "Runcorn",
+   "county": "Cheshire",
+   "submarket": "Runcorn",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/industrial-open-storage-site-brindley-road-runcorn-cheshire/"
+  },
+  {
+   "property_id": "NW-00467",
+   "name": "Open Storage Yards, Gateway 100, Widnes, Cheshire",
+   "postcode": "WA8 0TB",
+   "town": "Widnes",
+   "county": "Cheshire",
+   "submarket": "Widnes",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/open-storage-yards-gateway-100-widnes-cheshire/"
   }
  ],
  "new_joint_agents": [
   {
-   "property_id": "NW-01013",
-   "name": "Unit 20, Severnside Estate Trafford Park Manchester",
-   "postcode": "M17 1WA",
-   "town": "Manchester",
+   "property_id": "NW-00049",
+   "name": "C Block",
+   "postcode": "WA14 5EW",
+   "town": "Altrincham",
    "county": "Greater Manchester",
-   "submarket": "Trafford Park",
-   "max_sqft": 7665.0,
+   "submarket": "Altrincham / Broadheath",
+   "max_sqft": 4390.0,
    "size_band": "Under 10,000 sq ft",
    "availability": "Available Now",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "\u00a376,995 pa",
-   "agents": [
-    "Indurent (landlord)",
-    "B8 Real Estate"
-   ],
-   "url": "https://www.indurent.com/industrial-estates/severnside-estate-trafford-park-manchester/unit-20/",
-   "added_agents": [
-    "B8 Real Estate"
-   ]
-  },
-  {
-   "property_id": "NW-01089",
-   "name": "Mid 470",
-   "postcode": "CW10 0TE",
-   "town": "Middlewich",
-   "county": "Cheshire",
-   "submarket": "Middlewich",
-   "max_sqft": 468914.0,
-   "size_band": "Over 250,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing \u2013 Refurbished",
+   "build": "New Build",
    "tenure": "Leasehold",
    "terms": "Rent on application",
    "agents": [
     "Savills",
-    "B8 Real Estate"
+    "B8 Real Estate",
+    "BC Real Estate"
    ],
-   "url": "https://search.savills.com/property-detail/gb0458l447686",
+   "url": "https://search.savills.com/property-detail/gb0458l120144",
    "added_agents": [
     "B8 Real Estate"
    ]
   }
  ],
  "by_county": {
-  "Greater Manchester": 1,
-  "Lancashire": 1,
   "Cheshire": 1,
   "Merseyside": 1
  },
  "by_agent": {
-  "B8 Real Estate": 1,
-  "Indurent (landlord)": 1,
   "Legat Owen": 1,
-  "LM6": 1
+  "B8 Real Estate": 1
  },
  "newly_covered_sources": [],
  "sources_not_ok": [
@@ -245,11 +184,16 @@
    "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
   },
   {
+   "agent": "Williams Sillitoe",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
    "agent": "Colliers",
    "status": "Blocked",
    "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
   }
  ],
- "total_available": 924,
- "total_available_sqft": 41876548.0
+ "total_available": 887,
+ "total_available_sqft": 41277121.0
 }
