@@ -1,57 +1,37 @@
 {
- "sweep_date": "2026-12-04",
- "sweep_time": "05:09",
- "compared_with": "2026-12-03 05:09",
- "run_id": 24,
- "baseline_run_id": 23,
+ "sweep_date": "2026-12-05",
+ "sweep_time": "05:08",
+ "compared_with": "2026-12-04 05:09",
+ "run_id": 25,
+ "baseline_run_id": 24,
  "new_count": 1,
- "new_sqft": 15704.0,
- "returned_count": 1,
- "removed_count": 5,
- "removed_sqft": 19794.0,
- "new_existing_sqft": 23204.0,
- "new_pipeline_sqft": 0,
+ "new_sqft": 23663.0,
+ "returned_count": 2,
+ "removed_count": 4,
+ "removed_sqft": 47489.0,
+ "new_existing_sqft": 16229.0,
+ "new_pipeline_sqft": 23663.0,
  "new": [
   {
-   "property_id": "NW-01095",
-   "name": "Unit 1 Newbridge Court",
-   "postcode": "CH65 4LX",
-   "town": "Ellesmere Port",
-   "county": "Cheshire",
-   "submarket": "Ellesmere Port",
-   "max_sqft": 15704.0,
+   "property_id": "NW-01096",
+   "name": "Crosslink Depot, 91-95",
+   "postcode": "L3 3BN",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "Liverpool",
+   "max_sqft": 23663.0,
    "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a3140,000 pa",
+   "availability": "Under Construction",
+   "build": "New Build",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a3105,000 pa",
    "agents": [
-    "Legat Owen"
+    "LM6"
    ],
-   "url": "https://legatowen.co.uk/property/unit-1-newbridge-court-cheshire-oaks-m53-j10-junction-10-newbridge-road-ellesmere-port-cheshire-ch65-4lx/"
+   "url": "https://lm6.co.uk/property/crosslink-depot-91-95-liverpool-l3/11879/"
   }
  ],
  "returned": [
-  {
-   "property_id": "NW-00471",
-   "name": "Park Court, Sherdley Business Park, St Helens, Merseyside",
-   "postcode": "WA9 5GZ",
-   "town": "St Helens",
-   "county": "Merseyside",
-   "submarket": "St Helens",
-   "max_sqft": 7500.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Available Now",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/park-court-sherdley-business-park-st-helens-merseyside/"
-  }
- ],
- "removed": [
   {
    "property_id": "NW-00070",
    "name": "Melford Court, Hardwick Grange, Warrington, Cheshire",
@@ -87,94 +67,91 @@
     "Legat Owen"
    ],
    "url": "https://legatowen.co.uk/property/the-croft-unit-4a-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
-  },
-  {
-   "property_id": "NW-00828",
-   "name": "Unit 4 Pineapple Park",
-   "postcode": "CW7 3PR",
-   "town": "",
-   "county": "Cheshire",
-   "submarket": "Winsford",
-   "max_sqft": 3565.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a330,000 Per Annum",
-   "agents": [
-    "Fisher German"
-   ],
-   "url": "https://www.fishergerman.co.uk/commercial-property-lettings/industrial-industriallogistics-industrial-warehouse-workshops-to-rent-in-unit-4-pineapple-park-road-one-winsford-cheshire-cw7-3pr/50611"
-  },
-  {
-   "property_id": "NW-00439",
-   "name": "Industrial Open Storage Site, Brindley Road, Runcorn, Cheshire",
-   "postcode": "WA7 1PF",
-   "town": "Runcorn",
-   "county": "Cheshire",
-   "submarket": "Runcorn",
-   "max_sqft": null,
-   "size_band": "Size Not Disclosed",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/industrial-open-storage-site-brindley-road-runcorn-cheshire/"
-  },
-  {
-   "property_id": "NW-00467",
-   "name": "Open Storage Yards, Gateway 100, Widnes, Cheshire",
-   "postcode": "WA8 0TB",
-   "town": "Widnes",
-   "county": "Cheshire",
-   "submarket": "Widnes",
-   "max_sqft": null,
-   "size_band": "Size Not Disclosed",
-   "availability": "Available Now",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/open-storage-yards-gateway-100-widnes-cheshire/"
   }
  ],
- "new_joint_agents": [
+ "removed": [
   {
-   "property_id": "NW-00049",
-   "name": "C Block",
-   "postcode": "WA14 5EW",
-   "town": "Altrincham",
-   "county": "Greater Manchester",
-   "submarket": "Altrincham / Broadheath",
-   "max_sqft": 4390.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Available Now",
-   "build": "New Build",
-   "tenure": "Leasehold",
+   "property_id": "NW-00739",
+   "name": "Warehouse Facility, Heysham Road",
+   "postcode": "L30 6TU",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "Netherton / Aintree",
+   "max_sqft": 39569.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Freehold",
    "terms": "Rent on application",
    "agents": [
-    "Savills",
-    "B8 Real Estate",
-    "BC Real Estate"
+    "LM6"
    ],
-   "url": "https://search.savills.com/property-detail/gb0458l120144",
-   "added_agents": [
+   "url": "https://lm6.co.uk/property/warehouse-facility-heysham-road-aintree-l30/10680/"
+  },
+  {
+   "property_id": "NW-00577",
+   "name": "Unit A The Court, Kestrel Road, Trafford Park, Greater Manchester",
+   "postcode": "M17 1SF",
+   "town": "Trafford Park",
+   "county": "Greater Manchester",
+   "submarket": "Trafford Park",
+   "max_sqft": 3998.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold, Freehold",
+   "terms": "",
+   "agents": [
     "B8 Real Estate"
-   ]
+   ],
+   "url": "https://www.b8re.com/properties/unit-a-the-court-kestrel-road-trafford-park-greater-manchester/"
+  },
+  {
+   "property_id": "NW-00239",
+   "name": "The Croft - Unit 3B Phase 2",
+   "postcode": "CH62 3PN",
+   "town": "Wirral International Business Park",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 3922.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/the-croft-unit-3b-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
+  },
+  {
+   "property_id": "NW-00370",
+   "name": "11-13 Kingsway North, Warrington, Cheshire",
+   "postcode": "WA1 3NL",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington Central",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold, Freehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/11-13-kingsway-north-warrington-cheshire/"
   }
  ],
+ "new_joint_agents": [],
  "by_county": {
-  "Cheshire": 1,
-  "Merseyside": 1
+  "Merseyside": 2,
+  "Cheshire": 1
  },
  "by_agent": {
-  "Legat Owen": 1,
-  "B8 Real Estate": 1
+  "LM6": 1,
+  "B8 Real Estate": 1,
+  "Legat Owen": 1
  },
  "newly_covered_sources": [],
  "sources_not_ok": [
@@ -194,6 +171,6 @@
    "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
   }
  ],
- "total_available": 887,
- "total_available_sqft": 41277121.0
+ "total_available": 885,
+ "total_available_sqft": 41262491.0
 }
