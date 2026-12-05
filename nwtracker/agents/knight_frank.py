@@ -119,7 +119,7 @@ class KnightFrank(AgentScraper):
                 l.excluded_reason = f"Completed transaction ({p.get('SoldRentedLabel') or 'let/sold'})"
             if re.search(r"under offer", (p.get("SoldRentedLabel") or "") + " " + (p.get("ShortDescription") or ""), re.I):
                 l.marketing_status = "Under Offer"
-            if not l.postcode and not (l.lat and 52.9 < float(l.lat) < 55.3 and -3.7 < float(l.lng) < -1.8):
+            if not l.postcode and not (l.lat and 52.5 < float(l.lat) < 55.3 and -4.8 < float(l.lng) < -1.8):
                 l.excluded_reason = l.excluded_reason or "Outside North West coverage (map location)"
             out.append(l)
         return out

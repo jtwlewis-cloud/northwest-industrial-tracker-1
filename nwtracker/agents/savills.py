@@ -12,13 +12,16 @@ from .base import AgentScraper, next_data
 
 BASE = "https://search.savills.com"
 LISTS = [BASE + "/list/commercial/property-to-let/industrial/england/north-west",
-         BASE + "/list/commercial/property-for-sale/industrial/england/north-west"]
+         BASE + "/list/commercial/property-for-sale/industrial/england/north-west",
+         # Savills has no North Wales region: all of Wales is read and the postcode check keeps North Wales
+         BASE + "/list/commercial/property-to-let/industrial/wales",
+         BASE + "/list/commercial/property-for-sale/industrial/wales"]
 
 
 class Savills(AgentScraper):
     name = "Savills"
     website = "https://search.savills.com/"
-    method = "Server-rendered North West industrial search (to let + for sale, all pages); data embedded in page"
+    method = "Server-rendered North West and Wales industrial searches (to let + for sale, all pages; North Wales kept); data embedded in page"
 
     def discover(self):
         out, seen = [], set()

@@ -22,7 +22,7 @@ REQUEST_DELAY_SECONDS = 1.0     # minimum gap between requests to the same host
 REQUEST_TIMEOUT = 40
 MAX_PDF_BYTES = 20 * 1024 * 1024
 
-COUNTIES = ["Greater Manchester", "Merseyside", "Cheshire", "Lancashire", "Cumbria"]
+COUNTIES = ["Greater Manchester", "Merseyside", "Cheshire", "Lancashire", "Cumbria", "North Wales"]
 
 # Local authority (postcodes.io admin_district) -> county used in the schedule.
 DISTRICT_TO_COUNTY = {
@@ -47,12 +47,16 @@ DISTRICT_TO_COUNTY = {
     "Cumberland": "Cumbria", "Westmorland and Furness": "Cumbria", "Allerdale": "Cumbria",
     "Barrow-in-Furness": "Cumbria", "Carlisle": "Cumbria", "Copeland": "Cumbria",
     "Eden": "Cumbria", "South Lakeland": "Cumbria",
+    # North Wales (the six principal areas, grouped as one "county" in the schedule)
+    "Flintshire": "North Wales", "Wrexham": "North Wales", "Denbighshire": "North Wales",
+    "Conwy": "North Wales", "Gwynedd": "North Wales", "Isle of Anglesey": "North Wales",
 }
 
 # Postcode areas that can contain North West addresses (used only as a cheap
 # pre-filter before the authoritative postcodes.io lookup).
-NW_POSTCODE_AREAS = {"M", "WA", "WN", "BL", "OL", "SK", "L", "CH", "CW", "PR", "BB", "FY", "LA", "CA"}
-NW_EXTRA_DISTRICTS = {"SY14"}  # Malpas (Cheshire West and Chester)
+NW_POSTCODE_AREAS = {"M", "WA", "WN", "BL", "OL", "SK", "L", "CH", "CW", "PR", "BB", "FY", "LA", "CA",
+                     "LL"}  # LL = North Wales (Wrexham, Denbighshire, Conwy, Gwynedd, Anglesey)
+NW_EXTRA_DISTRICTS = {"SY13", "SY14"}  # Malpas (Cheshire West and Chester); rural Wrexham
 
 # Recognised industrial clusters by postcode district; otherwise the local
 # authority is used as the submarket.
@@ -89,6 +93,10 @@ SUBMARKET_OVERRIDES = {
     "LA1": "Lancaster", "LA3": "Heysham / Morecambe", "LA14": "Barrow-in-Furness", "LA9": "Kendal",
     "CA1": "Carlisle", "CA2": "Carlisle", "CA3": "Carlisle (Kingmoor)", "CA6": "Carlisle North",
     "CA14": "Workington / Lillyhall", "CA28": "Whitehaven", "CA11": "Penrith",
+    # North Wales
+    "CH5": "Deeside", "CH6": "Flint", "CH7": "Mold / Buckley", "CH8": "Holywell",
+    "LL11": "Wrexham", "LL12": "Wrexham", "LL13": "Wrexham Industrial Estate", "LL14": "Wrexham South / Ruabon",
+    "LL17": "St Asaph", "LL18": "Rhyl / St Asaph", "LL65": "Holyhead / Anglesey", "LL57": "Bangor",
 }
 
 SIZE_BANDS = [

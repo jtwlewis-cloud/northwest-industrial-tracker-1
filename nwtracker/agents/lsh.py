@@ -17,7 +17,7 @@ CARD_RX = re.compile(r'href="(/find/properties/[^"]+)".*?<p class="bold caps">([
 class LSH(AgentScraper):
     name = "Lambert Smith Hampton"
     website = "https://www.lsh.co.uk/find/properties"
-    method = "Site search endpoint (180 km radius around the North West, paginated) + detail pages"
+    method = "Site search endpoint (200 km radius around the North West, reaching North Wales; paginated) + detail pages"
 
     def discover(self):
         self.result.search_urls = [BASE + "/find/properties"]
@@ -26,7 +26,7 @@ class LSH(AgentScraper):
         for page in range(1, 80):
             data = {"PropertyListTotalResultCount": 0, "MarkerCacheKey": "", "MarkerCacheKeyClear": "false",
                     "MarkerSkip": 0, "MarkerTake": 0, "Term": "", "Places": "false", "Zoom": 8,
-                    "Longitude": -2.70, "Latitude": 54.05, "Radius": 180, "MaxMarkerCount": 4000,
+                    "Longitude": -2.70, "Latitude": 54.05, "Radius": 200, "MaxMarkerCount": 4000,
                     "PropertyResultsPerPage": 48, "PropertyPage": page, "IsDefaultCircle": "false",
                     "PriceSymbol": "", "PriceStart": 0, "PriceEnd": 0}
             r = self.f.post(API, data=data, headers={"X-Requested-With": "XMLHttpRequest",

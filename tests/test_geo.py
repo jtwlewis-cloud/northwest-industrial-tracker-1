@@ -4,14 +4,16 @@ from nwtracker.geo import is_candidate_nw
 
 def test_prefilter():
     assert is_candidate_nw("WA5 0ND") and is_candidate_nw("CA14 4ED") and is_candidate_nw("SY14 8AA")
-    assert not is_candidate_nw("LS10 1AA") and not is_candidate_nw("LL13 7TF") and not is_candidate_nw("")
+    assert is_candidate_nw("LL13 7TF") and is_candidate_nw("CH5 2LL")  # North Wales is in scope
+    assert not is_candidate_nw("LS10 1AA") and not is_candidate_nw("CF10 1AA") and not is_candidate_nw("")
 
 
 def test_district_mapping_covers_requested_areas():
     m = config.DISTRICT_TO_COUNTY
     assert m["Warrington"] == m["Halton"] == m["Cheshire East"] == m["Cheshire West and Chester"] == "Cheshire"
     assert m["Wirral"] == "Merseyside" and m["Cumberland"] == "Cumbria" and m["Blackpool"] == "Lancashire"
-    assert "Flintshire" not in m and "High Peak" not in m and "Calderdale" not in m
+    assert m["Flintshire"] == m["Wrexham"] == m["Isle of Anglesey"] == m["Gwynedd"] == "North Wales"
+    assert "Powys" not in m and "High Peak" not in m and "Calderdale" not in m
 
 
 def test_size_band():

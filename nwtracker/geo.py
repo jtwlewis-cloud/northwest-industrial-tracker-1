@@ -115,7 +115,7 @@ class Geo:
         res = self._api(f"/places?q={quote(name)}&limit=5")
         out = {}
         for r0 in res or []:
-            if (r0.get("region") or "") == "North West" or r0.get("country") == "England":
+            if (r0.get("region") or "") == "North West" or r0.get("country") in ("England", "Wales"):
                 out = {"lat": r0.get("latitude"), "lng": r0.get("longitude"), "name": r0.get("name_1"),
                        "region": r0.get("region")}
                 if r0.get("region") == "North West":

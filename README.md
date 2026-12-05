@@ -48,10 +48,11 @@ PyMuPDF (pdfplumber fallback) to fill specification fields the web page does not
 ## Geography and scope
 
 * **Included counties:** Greater Manchester, Merseyside, Cheshire (incl. Warrington, Halton, Cheshire East,
-  Cheshire West and Chester), Lancashire (incl. Blackburn with Darwen, Blackpool) and Cumbria.
+  Cheshire West and Chester), Lancashire (incl. Blackburn with Darwen, Blackpool), Cumbria and **North Wales**
+  (Flintshire incl. Deeside, Wrexham, Denbighshire, Conwy, Gwynedd and Isle of Anglesey, grouped as one county).
 * Location is decided from the **postcode via postcodes.io (ONS data)** → local authority → county, so
-  e.g. Deeside/Flintshire (CH5–CH8), Glossop/High Peak (SK13) and Todmorden/Calderdale (OL14) are correctly
-  excluded. Where no postcode is published, map coordinates or the town name are used and the record is
+  e.g. Glossop/High Peak (SK13), Todmorden/Calderdale (OL14) and Powys / South Wales are correctly excluded,
+  while Deeside/Flintshire (CH5–CH8) and the LL postcode area count as North Wales. Where no postcode is published, map coordinates or the town name are used and the record is
   flagged "(check)".
 * **Included:** industrial units, warehouses, distribution/logistics, manufacturing, trade counter; freehold
   and leasehold; existing, refurbished, speculative new build and design-and-build; all sizes.

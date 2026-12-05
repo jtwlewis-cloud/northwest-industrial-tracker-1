@@ -75,7 +75,7 @@ class AvisonYoung(AgentScraper):
                 l.excluded_reason = l.excluded_reason or f"Land / open storage only (type: {l.property_type})"
             if not l.postcode and l.lat is None:
                 l.excluded_reason = l.excluded_reason or "No location published"
-            elif not l.postcode and not (52.9 < float(l.lat) < 55.3 and -3.7 < float(l.lng) < -1.8):
+            elif not l.postcode and not (52.5 < float(l.lat) < 55.3 and -4.8 < float(l.lng) < -1.8):
                 l.excluded_reason = l.excluded_reason or "Outside North West coverage (map location)"
             out.append(l)
         return out

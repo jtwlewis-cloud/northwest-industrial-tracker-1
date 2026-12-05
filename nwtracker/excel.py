@@ -367,6 +367,7 @@ def build_workbook(path, recs, changes, coverage, pairs, history, run_date, excl
         ("Cheshire", "Ches", [r for r in recs if r.get("county") == "Cheshire"]),
         ("Lancashire", "Lancs", [r for r in recs if r.get("county") == "Lancashire"]),
         ("Cumbria", "Cumb", [r for r in recs if r.get("county") == "Cumbria"]),
+        ("North Wales", "NWales", [r for r in recs if r.get("county") == "North Wales"]),
         ("Existing Buildings", "Existing_", [r for r in recs if (r.get("build_status") or "").startswith("Existing")]),
         ("New Build and Pipeline", "NewBuild", [r for r in recs if r.get("build_status") in ("New Build", "Design & Build")
                                                 or r.get("availability_status") in ("Under Construction", "Proposed / Design and Build")]),

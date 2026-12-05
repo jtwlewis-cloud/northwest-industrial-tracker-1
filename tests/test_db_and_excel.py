@@ -57,7 +57,7 @@ def test_workbook_has_all_sheets(tmp_path):
                    {"JLL": 0, "_reasons": {}})
     wb = openpyxl.load_workbook(p)
     expected = ["Master Availability", "Greater Manchester", "Merseyside", "Cheshire", "Lancashire", "Cumbria",
-                "Existing Buildings", "New Build and Pipeline", "Under Offer – Unconfirmed", "Under 10,000 sq ft",
+                "North Wales", "Existing Buildings", "New Build and Pipeline", "Under Offer – Unconfirmed", "Under 10,000 sq ft",
                 "10,000–25,000 sq ft", "25,000–50,000 sq ft", "50,000–100,000 sq ft", "100,000–250,000 sq ft",
                 "Over 250,000 sq ft", "Changes Since Last Search", "Market Supply Summary",
                 "Source Coverage and Errors", "Duplicate Review"]
