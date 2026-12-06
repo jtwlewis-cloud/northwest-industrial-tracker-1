@@ -1,54 +1,43 @@
-# North West industrial – new stock, week ending 2026-11-29
+# North West industrial – new stock, week ending 2026-12-06
 
-Compared with the search on 2026-11-25.
+Compared with the search on 2026-12-02.
 
-- **New to market:** 7 properties, 72,104 sq ft
-- **Returned to market:** 9 properties, 168,626 sq ft
-- **Removed (let / sold / withdrawn):** 15 properties, 131,664 sq ft
-- **Net change:** +109,066 sq ft
-- Existing properties that gained an extra agent: 4
+- **New to market:** 6 properties, 149,738 sq ft
+- **Returned to market:** 1 properties, 2,734 sq ft
+- **Removed (let / sold / withdrawn):** 11 properties, 396,639 sq ft
+- **Net change:** -244,167 sq ft
+- Existing properties that gained an extra agent: 3
 - Not counted (agents first searched this week: none): 0 properties
 
 | Size band | New properties | sq ft |
 |---|---:|---:|
-| Under 10,000 sq ft | 9 | 28,680 |
-| 25,000–50,000 sq ft | 3 | 107,336 |
-| 10,000–25,000 sq ft | 2 | 34,714 |
-| Size Not Disclosed | 1 | 0 |
-| 50,000–100,000 sq ft | 1 | 70,000 |
+| 10,000–25,000 sq ft | 4 | 72,770 |
+| Under 10,000 sq ft | 2 | 3,576 |
+| 50,000–100,000 sq ft | 1 | 76,126 |
 
 | County | New properties | sq ft |
 |---|---:|---:|
-| Greater Manchester | 7 | 163,899 |
-| Cheshire | 4 | 21,311 |
-| Merseyside | 3 | 52,500 |
-| Lancashire | 2 | 3,020 |
+| Cheshire | 2 | 18,438 |
+| North Wales | 2 | 86,292 |
+| Greater Manchester | 1 | 23,237 |
+| Lancashire | 1 | 842 |
+| Merseyside | 1 | 23,663 |
 
 | Agent | New properties | sq ft |
 |---|---:|---:|
-| BC Real Estate | 7 | 163,899 |
-| B8 Real Estate | 5 | 71,439 |
-| Legat Owen | 2 | 2,372 |
-| Indurent (landlord) | 1 | 1,690 |
-| Taylor Weaver | 1 | 1,330 |
+| Legat Owen | 4 | 104,730 |
+| B8 Real Estate | 1 | 23,237 |
+| Indurent (landlord) | 1 | 842 |
+| LM6 | 1 | 23,663 |
 
 ## New instructions
 
 | ID | Property | Location | sq ft | Status | Agents |
 |---|---|---|---:|---|---|
-| NW-00091 | Green Lane / Sefton Street, Heywood | Heywood (M62 J19), Greater Manchester | 70,000 | Proposed / Design and Build | BC Real Estate |
-| NW-00094 | Omega Drive, Northbank Industrial Estate, Irlam | Irlam / Port Salford, Greater Manchester | 45,000 | Availability Unconfirmed | BC Real Estate |
-| NW-01084 | Units 10 & 11, Neon Knowsley Lane, Knowsley, Merse | Huyton, Merseyside | 34,000 | Proposed / Design and Build | B8 Real Estate |
-| NW-00087 | 540 Olympic Court, Salford, M50 2TP | Salford Quays, Greater Manchester | 28,336 | Availability Unconfirmed | BC Real Estate |
-| NW-01086 | Unit 6, Riverview Business Park, Bromborough, Mers | Bromborough / Wirral, Merseyside | 18,500 | Availability Unconfirmed | B8 Real Estate |
-| NW-01085 | Unit 3 Taurus Park, Europa Boulevard, Warrington,  | Warrington West (Omega / M62 J8), Cheshire | 16,214 | Availability Unconfirmed | B8 Real Estate |
-| NW-00132 | Unit 6C, Arrow Trading Estate, Corporation Road, A | Tameside, Greater Manchester | 5,305 | Availability Unconfirmed | BC Real Estate |
-| NW-00103 | Unit 1, Haynes Street, Rochdale, OL12 0UW | Rochdale, Greater Manchester | 5,120 | Availability Unconfirmed | BC Real Estate |
-| NW-00131 | Unit 6B, Arrow Trading Estate, Corporation Road, A | Tameside, Greater Manchester | 5,103 | Availability Unconfirmed | BC Real Estate |
-| NW-00129 | Unit 5E, Arrow Trading Estate, Corporation Road, A | Tameside, Greater Manchester | 5,035 | Availability Unconfirmed | BC Real Estate |
-| NW-00504 | Unit 15, Beeston Court, Runcorn, Cheshire | Runcorn, Cheshire | 2,725 | Availability Unconfirmed | B8 Real Estate |
-| NW-00718 | Units 5 & 6 Hampton Heath Industrial Estate | Cheshire West and Chester, Cheshire | 2,002 | Availability Unconfirmed | Legat Owen |
-| NW-01081 | Unit 23-24, Old Mill Industrial Estate | South Ribble (Bamber Bridge / Walton Summit), Lancashire | 1,690 | Available Now | Indurent (landlord) |
-| NW-01087 | Unit 3 Kenyon Court | Nelson / Pendle, Lancashire | 1,330 | Available Now | Taylor Weaver |
-| NW-01083 | New Russia Hall Unit 16 | Cheshire West and Chester, Cheshire | 370 | Availability Unconfirmed | Legat Owen |
-| NW-01088 | Estuary Commerce Park, Leeward Drive, Speke, Merse | Speke / Halewood, Merseyside | 0 | Proposed / Design and Build | B8 Real Estate |
+| NW-01112 | Ash Road South | Wrexham Industrial Estate, North Wales | 76,126 | Availability Unconfirmed | Legat Owen |
+| NW-01096 | Crosslink Depot, 91-95 | Liverpool, Merseyside | 23,663 | Under Construction | LM6 |
+| NW-01093 | Unit 9, Fairhills Trade Centre, Irlam, Greater Man | Irlam / Port Salford, Greater Manchester | 23,237 | Availability Unconfirmed | B8 Real Estate |
+| NW-01095 | Unit 1 Newbridge Court | Ellesmere Port, Cheshire | 15,704 | Availability Unconfirmed | Legat Owen |
+| NW-01189 | Unit B Wrexham Technology Park | Wrexham Industrial Estate, North Wales | 10,166 | Availability Unconfirmed | Legat Owen |
+| NW-00278 | Unit 5 Westfield | Cheshire East, Cheshire | 2,734 | Under Offer | Legat Owen |
+| NW-01094 | Unit 30, Old Mill Industrial Estate | South Ribble (Bamber Bridge / Walton Summit), Lancashire | 842 | Available at a Future Date | Indurent (landlord) |

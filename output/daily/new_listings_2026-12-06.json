@@ -1,0 +1,181 @@
+{
+ "sweep_date": "2026-12-06",
+ "sweep_time": "05:08",
+ "compared_with": "2026-12-05 05:08",
+ "run_id": 27,
+ "baseline_run_id": 25,
+ "new_count": 2,
+ "new_sqft": 19520.0,
+ "returned_count": 2,
+ "removed_count": 3,
+ "removed_sqft": 72898.0,
+ "new_existing_sqft": 23442.0,
+ "new_pipeline_sqft": 0,
+ "new": [
+  {
+   "property_id": "NW-01119",
+   "name": "First Floor Open Storage Space Unit 2 Deva Works",
+   "postcode": "CH4 8RH",
+   "town": "Saltney",
+   "county": "North Wales",
+   "submarket": "Flintshire",
+   "max_sqft": 17250.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/first-floor-open-storage-space-unit-2-deva-works-chester-river-lane-saltney-flintshire-ch4-8rh/"
+  },
+  {
+   "property_id": "NW-01114",
+   "name": "B18 Ashmount Enterprise Park",
+   "postcode": "CH6 5YL",
+   "town": "Flint",
+   "county": "North Wales",
+   "submarket": "Flint",
+   "max_sqft": 2270.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a319,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/b18-ashmount-enterprise-park-a55-north-wales-aber-road-flint-flintshire-ch6-5yl/"
+  }
+ ],
+ "returned": [
+  {
+   "property_id": "NW-00239",
+   "name": "The Croft - Unit 3B Phase 2",
+   "postcode": "CH62 3PN",
+   "town": "Wirral International Business Park",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 3922.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/the-croft-unit-3b-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
+  },
+  {
+   "property_id": "NW-00370",
+   "name": "11-13 Kingsway North, Warrington, Cheshire",
+   "postcode": "WA1 3NL",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington Central",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold, Freehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/11-13-kingsway-north-warrington-cheshire/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-01084",
+   "name": "Units 10 & 11, Neon Knowsley Lane, Knowsley, Merseyside",
+   "postcode": "L36 8HL",
+   "town": "Knowsley",
+   "county": "Merseyside",
+   "submarket": "Huyton",
+   "max_sqft": 34000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "New Build",
+   "tenure": "Leasehold, Freehold",
+   "terms": "On application",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/units-10-11-neon-knowsley-lane-knowsley-merseyside/"
+  },
+  {
+   "property_id": "NW-00101",
+   "name": "Thorn House, Road One, Winsford, CW7 3PZ",
+   "postcode": "CW7 3PZ",
+   "town": "",
+   "county": "Cheshire",
+   "submarket": "Winsford",
+   "max_sqft": 33126.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "BC Real Estate"
+   ],
+   "url": "https://bcrealestate.co.uk/property/thorn-house-road-one-winsford-cw7-3pz/"
+  },
+  {
+   "property_id": "NW-00242",
+   "name": "The Croft - Unit 4A Phase 2",
+   "postcode": "CH62 3PN",
+   "town": "Wirral International Business Park",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 5772.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/the-croft-unit-4a-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
+  }
+ ],
+ "new_joint_agents": [],
+ "by_county": {
+  "North Wales": 2,
+  "Merseyside": 1,
+  "Cheshire": 1
+ },
+ "by_agent": {
+  "Legat Owen": 3,
+  "B8 Real Estate": 1
+ },
+ "newly_covered_sources": [],
+ "sources_not_ok": [
+  {
+   "agent": "CBRE",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Williams Sillitoe",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "agent": "BC Real Estate",
+   "status": "Partial",
+   "message": "68 NW industrial listings from 76 scanned; 1 page errors"
+  },
+  {
+   "agent": "Colliers",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
+  }
+ ],
+ "total_available": 989,
+ "total_available_sqft": 46725846.0
+}
