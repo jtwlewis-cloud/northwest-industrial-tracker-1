@@ -1,0 +1,231 @@
+{
+ "sweep_date": "2026-12-07",
+ "sweep_time": "05:08",
+ "compared_with": "2026-12-04 05:09",
+ "run_id": 28,
+ "baseline_run_id": 24,
+ "new_count": 3,
+ "new_sqft": 78163.0,
+ "returned_count": 2,
+ "removed_count": 5,
+ "removed_sqft": 52489.0,
+ "new_existing_sqft": 16229.0,
+ "new_pipeline_sqft": 78163.0,
+ "new": [
+  {
+   "property_id": "NW-01133",
+   "name": "STEALTH Unit 2 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 42500.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a39.25 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/stealth-unit-2-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  },
+  {
+   "property_id": "NW-01096",
+   "name": "Crosslink Depot, 91-95",
+   "postcode": "L3 3BN",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "Liverpool",
+   "max_sqft": 23663.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Under Construction",
+   "build": "New Build",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a3105,000 pa",
+   "agents": [
+    "LM6"
+   ],
+   "url": "https://lm6.co.uk/property/crosslink-depot-91-95-liverpool-l3/11879/"
+  },
+  {
+   "property_id": "NW-01134",
+   "name": "STEALTH Unit 3 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 12000.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a310.50 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/stealth-unit-3-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  }
+ ],
+ "returned": [
+  {
+   "property_id": "NW-00070",
+   "name": "Melford Court, Hardwick Grange, Warrington, Cheshire",
+   "postcode": "WA1 4RZ",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington Central",
+   "max_sqft": 10457.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/melford-court-hardwick-grange-warrington-cheshire/"
+  },
+  {
+   "property_id": "NW-00242",
+   "name": "The Croft - Unit 4A Phase 2",
+   "postcode": "CH62 3PN",
+   "town": "Wirral International Business Park",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 5772.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/the-croft-unit-4a-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-00739",
+   "name": "Warehouse Facility, Heysham Road",
+   "postcode": "L30 6TU",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "Netherton / Aintree",
+   "max_sqft": 39569.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Freehold",
+   "terms": "Rent on application",
+   "agents": [
+    "LM6"
+   ],
+   "url": "https://lm6.co.uk/property/warehouse-facility-heysham-road-aintree-l30/10680/"
+  },
+  {
+   "property_id": "NW-00219",
+   "name": "Crewe 5 Indurent",
+   "postcode": "CW2 5PG",
+   "town": "Crewe",
+   "county": "Cheshire",
+   "submarket": "Crewe",
+   "max_sqft": 5000.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "New Build",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/crewe-5-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
+  },
+  {
+   "property_id": "NW-00577",
+   "name": "Unit A The Court, Kestrel Road, Trafford Park, Greater Manchester",
+   "postcode": "M17 1SF",
+   "town": "Trafford Park",
+   "county": "Greater Manchester",
+   "submarket": "Trafford Park",
+   "max_sqft": 3998.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold, Freehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/unit-a-the-court-kestrel-road-trafford-park-greater-manchester/"
+  },
+  {
+   "property_id": "NW-00240",
+   "name": "The Croft - Unit 3C Phase 2",
+   "postcode": "CH62 3PN",
+   "town": "Wirral International Business Park",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 3922.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/the-croft-unit-3c-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
+  },
+  {
+   "property_id": "NW-00370",
+   "name": "11-13 Kingsway North, Warrington, Cheshire",
+   "postcode": "WA1 3NL",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington Central",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold, Freehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/11-13-kingsway-north-warrington-cheshire/"
+  }
+ ],
+ "new_joint_agents": [],
+ "by_county": {
+  "Merseyside": 2,
+  "North Wales": 2,
+  "Cheshire": 1
+ },
+ "by_agent": {
+  "LM6": 1,
+  "Legat Owen": 3,
+  "B8 Real Estate": 1
+ },
+ "newly_covered_sources": [],
+ "sources_not_ok": [
+  {
+   "agent": "CBRE",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Williams Sillitoe",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "agent": "Colliers",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
+  }
+ ],
+ "total_available": 990,
+ "total_available_sqft": 46676677.0
+}

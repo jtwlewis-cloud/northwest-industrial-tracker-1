@@ -1,6 +1,6 @@
 # North West Industrial & Logistics Availability – Run Report
 
-Run 27 · 2026-12-06
+Run 28 · 2026-12-07
 
 ## 1. Website coverage
 
@@ -13,12 +13,12 @@ Run 27 · 2026-12-06
 | Cushman & Wakefield | Success | 259 | 6 | 0 | 6 NW industrial listings from 259 scanned |
 | Avison Young | Success | 699 | 46 | 0 | 46 NW industrial listings from 699 scanned |
 | Williams Sillitoe | Blocked | 0 | 0 | 0 | Website blocked automated access – not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-sear |
-| B8 Real Estate | Success | 348 | 340 | 330 | 340 NW industrial listings from 348 scanned |
+| B8 Real Estate | Success | 349 | 341 | 331 | 341 NW industrial listings from 349 scanned |
 | DTRE | Success | 466 | 105 | 99 | 105 NW industrial listings from 466 scanned |
 | CPP (Commercial Property Partners) | Success | 247 | 52 | 51 | 52 NW industrial listings from 247 scanned |
-| BC Real Estate | Partial | 76 | 68 | 59 | 68 NW industrial listings from 76 scanned; 1 page errors |
+| BC Real Estate | Success | 76 | 69 | 60 | 69 NW industrial listings from 76 scanned |
 | Davies Harrison | Success | 27 | 18 | 16 | 18 NW industrial listings from 27 scanned |
-| Legat Owen | Success | 222 | 200 | 0 | 200 NW industrial listings from 222 scanned |
+| Legat Owen | Success | 225 | 201 | 0 | 201 NW industrial listings from 225 scanned |
 | Lambert Smith Hampton | Success | 336 | 2 | 0 | 2 NW industrial listings from 336 scanned |
 | Savills | Success | 133 | 125 | 122 | 125 NW industrial listings from 133 scanned |
 | Knight Frank | Success | 743 | 55 | 0 | 55 NW industrial listings from 743 scanned |
@@ -36,34 +36,34 @@ Run 27 · 2026-12-06
 
 ## 2. Property totals
 
-- Agent listings collected (NW industrial, after exclusions): **1,316**
-- Unique properties after de-duplication: **1,084**
-- Advertised available (excluding under offer): **989** properties, **46,725,846 sq ft** (max available area per property, no double counting)
+- Agent listings collected (NW industrial, after exclusions): **1,319**
+- Unique properties after de-duplication: **1,085**
+- Advertised available (excluding under offer): **990** properties, **46,676,677 sq ft** (max available area per property, no double counting)
 
 | Availability status | Properties | sq ft |
 |---|---:|---:|
-| Available Now | 222 | 10,358,050 |
-| Available at a Future Date | 87 | 2,377,204 |
+| Available Now | 222 | 10,359,900 |
+| Available at a Future Date | 88 | 2,372,204 |
 | Under Construction | 43 | 2,064,785 |
-| Proposed / Design and Build | 70 | 12,900,124 |
+| Proposed / Design and Build | 70 | 12,820,979 |
 | Under Offer | 95 | 1,397,646 |
-| Availability Unconfirmed | 567 | 19,025,683 |
+| Availability Unconfirmed | 567 | 19,058,809 |
 
 | County | Properties | Available sq ft |
 |---|---:|---:|
 | Greater Manchester | 385 | 13,638,618 |
-| Merseyside | 199 | 8,297,576 |
-| Cheshire | 239 | 12,339,075 |
+| Merseyside | 200 | 8,333,426 |
+| Cheshire | 238 | 12,367,201 |
 | Lancashire | 135 | 6,869,917 |
 | Cumbria | 5 | 48,809 |
-| North Wales | 121 | 5,531,851 |
+| North Wales | 122 | 5,418,706 |
 
 ## 3. Duplicate records
 
 - Properties marketed by more than one of the 19 agents searched (merged into one row): **167**
-- Listing pairs merged: 279 (of which flagged because sizes differ: 22)
-- Ambiguous pairs left separate and flagged for manual checking: **367**
-- Records excluded from floor-space totals to avoid double counting: 71
+- Listing pairs merged: 281 (of which flagged because sizes differ: 22)
+- Ambiguous pairs left separate and flagged for manual checking: **375**
+- Records excluded from floor-space totals to avoid double counting: 73
 - Records with conflicting information between agents (flagged): 155
 
 Most common joint instructions:
@@ -84,30 +84,29 @@ Most common joint instructions:
 | Field | Not disclosed | % |
 |---|---:|---:|
 | Full postcode | 38 | 4% |
-| Floor area | 31 | 3% |
+| Floor area | 30 | 3% |
 | Eaves height | 458 | 42% |
 | Dock-level doors | 925 | 85% |
-| Level-access doors | 774 | 71% |
-| Yard depth | 950 | 88% |
-| Site area | 992 | 92% |
-| Power supply | 574 | 53% |
-| EPC rating | 793 | 73% |
-| BREEAM rating | 916 | 85% |
-| Sprinklers | 1059 | 98% |
+| Level-access doors | 775 | 71% |
+| Yard depth | 951 | 88% |
+| Site area | 994 | 92% |
+| Power supply | 576 | 53% |
+| EPC rating | 791 | 73% |
+| BREEAM rating | 914 | 84% |
+| Sprinklers | 1060 | 98% |
 | Availability date | 724 | 67% |
-| Rent £psf | 871 | 80% |
-| Freehold price | 960 | 89% |
-| Warehouse area | 989 | 91% |
-| Office area | 996 | 92% |
+| Rent £psf | 870 | 80% |
+| Freehold price | 960 | 88% |
+| Warehouse area | 990 | 91% |
+| Office area | 997 | 92% |
 | PDF brochure link | 60 | 6% |
 | Agent contacts | 1 | 0% |
 
 ## 5. Changes since previous search
 
-- Re-listed: 2
-- New: 2
+- Re-listed: 5
 - Changed: 1
-- Removed: 5
+- Removed: 4
 
 ## 6. Exclusions applied
 
@@ -120,7 +119,6 @@ Most common joint instructions:
 | B8 Real Estate | Outside North West coverage | 2 |
 | BC Real Estate | Land / open storage without a building or design-and-build proposal | 4 |
 | BC Real Estate | Outside North West coverage | 3 |
-| BC Real Estate | Detail page could not be processed | 1 |
 | CPP (Commercial Property Partners) | Outside North West coverage | 195 |
 | Cushman & Wakefield | Outside North West coverage | 253 |
 | DTRE | Outside North West coverage | 359 |
@@ -137,7 +135,7 @@ Most common joint instructions:
 | Lambert Smith Hampton | Outside North West coverage | 276 |
 | Lambert Smith Hampton | Not industrial | 58 |
 | Legat Owen | Outside North West coverage | 12 |
-| Legat Owen | Land / open storage without a building or design-and-build proposal | 9 |
+| Legat Owen | Land / open storage without a building or design-and-build proposal | 11 |
 | Legat Owen | Investment sale without occupier availability | 1 |
 | Savills | Land / open storage without a building or design-and-build proposal | 5 |
 | Savills | Outside North West coverage | 3 |
