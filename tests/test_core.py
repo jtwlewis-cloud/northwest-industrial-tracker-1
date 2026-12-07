@@ -76,7 +76,9 @@ def test_spread_decomposition():
     assert s.change_bp == 13.5 and s.property_contrib_bp == 12.5 and s.gilt_contrib_bp == 1.0
 
 
-def test_gate_handles_bst_and_gmt():
+def test_gate_handles_bst_and_gmt(tmp_path, monkeypatch):
+    import monitor.__main__ as mm
+    monkeypatch.setattr(mm, "REPORTS_DIR", tmp_path)   # independent of real reports
     lon = ZoneInfo("Europe/London")
     assert should_run_now(datetime(2026, 7, 6, 7, 52, tzinfo=lon))[0]          # summer, 06:52 UTC cron
     assert not should_run_now(datetime(2026, 12, 7, 6, 52, tzinfo=lon))[0]     # winter, too early
