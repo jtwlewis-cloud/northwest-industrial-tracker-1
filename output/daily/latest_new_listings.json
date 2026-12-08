@@ -1,129 +1,37 @@
 {
- "sweep_date": "2026-12-07",
+ "sweep_date": "2026-12-08",
  "sweep_time": "05:08",
- "compared_with": "2026-12-04 05:09",
- "run_id": 28,
- "baseline_run_id": 24,
- "new_count": 3,
- "new_sqft": 78163.0,
- "returned_count": 2,
- "removed_count": 5,
- "removed_sqft": 52489.0,
- "new_existing_sqft": 16229.0,
- "new_pipeline_sqft": 78163.0,
+ "compared_with": "2026-12-07 05:08",
+ "run_id": 29,
+ "baseline_run_id": 28,
+ "new_count": 1,
+ "new_sqft": 5959.0,
+ "returned_count": 4,
+ "removed_count": 6,
+ "removed_sqft": 261580.0,
+ "new_existing_sqft": 9881.0,
+ "new_pipeline_sqft": 118145.0,
  "new": [
   {
-   "property_id": "NW-01133",
-   "name": "STEALTH Unit 2 Northern Gateway",
-   "postcode": "CH5 2RD",
-   "town": "Deeside",
+   "property_id": "NW-01221",
+   "name": "Units 7 And 8",
+   "postcode": "CH5 2QD",
+   "town": "Sandycroft",
    "county": "North Wales",
    "submarket": "Deeside",
-   "max_sqft": 42500.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Available at a Future Date",
-   "build": "Existing",
-   "tenure": "Leasehold / Freehold",
-   "terms": "\u00a39.25 psf",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/stealth-unit-2-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
-  },
-  {
-   "property_id": "NW-01096",
-   "name": "Crosslink Depot, 91-95",
-   "postcode": "L3 3BN",
-   "town": "",
-   "county": "Merseyside",
-   "submarket": "Liverpool",
-   "max_sqft": 23663.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Under Construction",
-   "build": "New Build",
-   "tenure": "Leasehold / Freehold",
-   "terms": "\u00a3105,000 pa",
-   "agents": [
-    "LM6"
-   ],
-   "url": "https://lm6.co.uk/property/crosslink-depot-91-95-liverpool-l3/11879/"
-  },
-  {
-   "property_id": "NW-01134",
-   "name": "STEALTH Unit 3 Northern Gateway",
-   "postcode": "CH5 2RD",
-   "town": "Deeside",
-   "county": "North Wales",
-   "submarket": "Deeside",
-   "max_sqft": 12000.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Available at a Future Date",
-   "build": "Existing",
-   "tenure": "Leasehold / Freehold",
-   "terms": "\u00a310.50 psf",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/stealth-unit-3-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
-  }
- ],
- "returned": [
-  {
-   "property_id": "NW-00070",
-   "name": "Melford Court, Hardwick Grange, Warrington, Cheshire",
-   "postcode": "WA1 4RZ",
-   "town": "Warrington",
-   "county": "Cheshire",
-   "submarket": "Warrington Central",
-   "max_sqft": 10457.0,
-   "size_band": "10,000\u201325,000 sq ft",
+   "max_sqft": 5959.0,
+   "size_band": "Under 10,000 sq ft",
    "availability": "Availability Unconfirmed",
    "build": "Existing \u2013 Refurbished",
    "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/melford-court-hardwick-grange-warrington-cheshire/"
-  },
-  {
-   "property_id": "NW-00242",
-   "name": "The Croft - Unit 4A Phase 2",
-   "postcode": "CH62 3PN",
-   "town": "Wirral International Business Park",
-   "county": "Merseyside",
-   "submarket": "Bromborough / Wirral",
-   "max_sqft": 5772.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Available Now",
-   "build": "Existing",
-   "tenure": "Leasehold / Freehold",
-   "terms": "",
+   "terms": "\u00a38.50 psf",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/the-croft-unit-4a-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
+   "url": "https://legatowen.co.uk/property/units-7-and-8-engineer-park-sandycroft-deeside-ch5-2qd/"
   }
  ],
- "removed": [
-  {
-   "property_id": "NW-00739",
-   "name": "Warehouse Facility, Heysham Road",
-   "postcode": "L30 6TU",
-   "town": "",
-   "county": "Merseyside",
-   "submarket": "Netherton / Aintree",
-   "max_sqft": 39569.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Freehold",
-   "terms": "Rent on application",
-   "agents": [
-    "LM6"
-   ],
-   "url": "https://lm6.co.uk/property/warehouse-facility-heysham-road-aintree-l30/10680/"
-  },
+ "returned": [
   {
    "property_id": "NW-00219",
    "name": "Crewe 5 Indurent",
@@ -141,24 +49,6 @@
     "Legat Owen"
    ],
    "url": "https://legatowen.co.uk/property/crewe-5-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
-  },
-  {
-   "property_id": "NW-00577",
-   "name": "Unit A The Court, Kestrel Road, Trafford Park, Greater Manchester",
-   "postcode": "M17 1SF",
-   "town": "Trafford Park",
-   "county": "Greater Manchester",
-   "submarket": "Trafford Park",
-   "max_sqft": 3998.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold, Freehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/unit-a-the-court-kestrel-road-trafford-park-greater-manchester/"
   },
   {
    "property_id": "NW-00240",
@@ -195,17 +85,167 @@
     "B8 Real Estate"
    ],
    "url": "https://www.b8re.com/properties/11-13-kingsway-north-warrington-cheshire/"
+  },
+  {
+   "property_id": "NW-01161",
+   "name": "Unit 2B Gateway",
+   "postcode": "CH5 2RA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 113145.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-2b-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
   }
  ],
- "new_joint_agents": [],
+ "removed": [
+  {
+   "property_id": "NW-00217",
+   "name": "Crewe 145 Indurent",
+   "postcode": "CW2 5PG",
+   "town": "Crewe",
+   "county": "Cheshire",
+   "submarket": "Crewe",
+   "max_sqft": 143000.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/crewe-145-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
+  },
+  {
+   "property_id": "NW-01133",
+   "name": "STEALTH Unit 2 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 42500.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a39.25 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/stealth-unit-2-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  },
+  {
+   "property_id": "NW-01166",
+   "name": "Unit 3 Gateway",
+   "postcode": "CH5 2RA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 37000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-3-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
+  },
+  {
+   "property_id": "NW-00298",
+   "name": "Units H J & K Westport Complex",
+   "postcode": "L20 8EW",
+   "town": "Liverpool",
+   "county": "Merseyside",
+   "submarket": "Bootle / Liverpool Docks",
+   "max_sqft": 16623.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a3100,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/units-h-j-k-westport-complex-bankhall-lane-liverpool-merseyside-l20-8ew/"
+  },
+  {
+   "property_id": "NW-01134",
+   "name": "STEALTH Unit 3 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 12000.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a310.50 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/stealth-unit-3-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  },
+  {
+   "property_id": "NW-00070",
+   "name": "Melford Court, Hardwick Grange, Warrington, Cheshire",
+   "postcode": "WA1 4RZ",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington Central",
+   "max_sqft": 10457.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/melford-court-hardwick-grange-warrington-cheshire/"
+  }
+ ],
+ "new_joint_agents": [
+  {
+   "property_id": "NW-01205",
+   "name": "Unit 2 Zone 2, Deeside Industrial Park, Deeside, Flintshire",
+   "postcode": "CH5 2NU",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 14470.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate",
+    "Legat Owen"
+   ],
+   "url": "https://www.b8re.com/properties/unit-2-zone-2-deeside-industrial-park-deeside-flintshire/",
+   "added_agents": [
+    "Legat Owen"
+   ]
+  }
+ ],
  "by_county": {
-  "Merseyside": 2,
   "North Wales": 2,
-  "Cheshire": 1
+  "Cheshire": 2,
+  "Merseyside": 1
  },
  "by_agent": {
-  "LM6": 1,
-  "Legat Owen": 3,
+  "Legat Owen": 4,
   "B8 Real Estate": 1
  },
  "newly_covered_sources": [],
@@ -226,6 +266,6 @@
    "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
   }
  ],
- "total_available": 990,
- "total_available_sqft": 46676677.0
+ "total_available": 989,
+ "total_available_sqft": 46728623.0
 }
