@@ -1,344 +1,72 @@
 {
- "sweep_date": "2026-12-09",
+ "sweep_date": "2026-12-10",
  "sweep_time": "05:08",
- "compared_with": "2026-12-08 05:08",
- "run_id": 30,
- "baseline_run_id": 29,
- "new_count": 4,
- "new_sqft": 32434.0,
- "returned_count": 3,
- "removed_count": 16,
- "removed_sqft": 709791.0,
- "new_existing_sqft": 47445.0,
- "new_pipeline_sqft": 156612.0,
+ "compared_with": "2026-12-09 05:08",
+ "run_id": 31,
+ "baseline_run_id": 30,
+ "new_count": 2,
+ "new_sqft": 6059.0,
+ "returned_count": 9,
+ "removed_count": 4,
+ "removed_sqft": 69822.0,
+ "new_existing_sqft": 213126.0,
+ "new_pipeline_sqft": 438425.0,
  "new": [
   {
-   "property_id": "NW-01222",
-   "name": "Unit 1 Stadium Court",
-   "postcode": "CH62 3QG",
-   "town": "Bromborough",
-   "county": "Merseyside",
-   "submarket": "Bromborough / Wirral",
-   "max_sqft": 17588.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "\u00a3155,000 pa",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-1-stadium-court-a41-wirral-international-business-park-bromborough-wirral-ch62-3qg/"
-  },
-  {
-   "property_id": "NW-01225",
-   "name": "Unit 50-50a",
-   "postcode": "BB3 0QE",
-   "town": "Albert Mill",
-   "county": "Lancashire",
-   "submarket": "Darwen",
-   "max_sqft": 9230.0,
+   "property_id": "NW-01226",
+   "name": "Unit 3 Central Trading Estate",
+   "postcode": "CH4 8SX",
+   "town": "Saltney",
+   "county": "North Wales",
+   "submarket": "Flintshire",
+   "max_sqft": 3862.0,
    "size_band": "Under 10,000 sq ft",
    "availability": "Availability Unconfirmed",
    "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "\u00a350,000 Per Annum",
-   "agents": [
-    "Taylor Weaver"
-   ],
-   "url": "https://www.taylorweaver.co.uk/property/details/6004/unit-50-50a-albert-mill-albert-place-lower-darwen-darwen-lancashire-bb3-0qe-industrial"
-  },
-  {
-   "property_id": "NW-01223",
-   "name": "Project House",
-   "postcode": "M23 9GF",
-   "town": "Manchester",
-   "county": "Greater Manchester",
-   "submarket": "Wythenshawe / Manchester Airport",
-   "max_sqft": 4004.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold / Freehold",
-   "terms": "\u00a330,000 pa",
-   "agents": [
-    "Avison Young"
-   ],
-   "url": "https://www.avisonyoung.co.uk/properties/449123-project-house-for-sale"
-  },
-  {
-   "property_id": "NW-01224",
-   "name": "Unit 8, Clarendon Court",
-   "postcode": "WA2 8QP",
-   "town": "Warrington",
-   "county": "Cheshire",
-   "submarket": "Warrington North (M62 J9)",
-   "max_sqft": 1612.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Available at a Future Date",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a316,700 pa",
-   "agents": [
-    "Indurent (landlord)"
-   ],
-   "url": "https://www.indurent.com/industrial-estates/clarendon-court/unit-8/"
-  }
- ],
- "returned": [
-  {
-   "property_id": "NW-00217",
-   "name": "Crewe 145 Indurent",
-   "postcode": "CW2 5PG",
-   "town": "Crewe",
-   "county": "Cheshire",
-   "submarket": "Crewe",
-   "max_sqft": 143000.0,
-   "size_band": "100,000\u2013250,000 sq ft",
-   "availability": "Available at a Future Date",
-   "build": "Existing",
    "tenure": "Leasehold",
    "terms": "",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/crewe-145-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
+   "url": "https://legatowen.co.uk/property/unit-3-central-trading-estate-marley-way-saltney-chester-ch4-8sx/"
   },
   {
-   "property_id": "NW-00298",
-   "name": "Units H J & K Westport Complex",
-   "postcode": "L20 8EW",
-   "town": "Liverpool",
+   "property_id": "NW-01227",
+   "name": "Unit 13 &14, Arrowe Park",
+   "postcode": "CH49 1SX",
+   "town": "",
    "county": "Merseyside",
-   "submarket": "Bootle / Liverpool Docks",
-   "max_sqft": 16623.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Availability Unconfirmed",
+   "submarket": "Wirral",
+   "max_sqft": 2197.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
    "build": "Existing",
    "tenure": "Leasehold",
-   "terms": "\u00a3100,000 pa",
+   "terms": "\u00a328,500 per annum",
    "agents": [
-    "Legat Owen"
+    "LM6"
    ],
-   "url": "https://legatowen.co.uk/property/units-h-j-k-westport-complex-bankhall-lane-liverpool-merseyside-l20-8ew/"
-  },
-  {
-   "property_id": "NW-01134",
-   "name": "STEALTH Unit 3 Northern Gateway",
-   "postcode": "CH5 2RD",
-   "town": "Deeside",
-   "county": "North Wales",
-   "submarket": "Deeside",
-   "max_sqft": 12000.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Available at a Future Date",
-   "build": "Existing",
-   "tenure": "Leasehold / Freehold",
-   "terms": "\u00a310.50 psf",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/stealth-unit-3-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+   "url": "https://lm6.co.uk/property/unit-13-and-14-arrowe-park-wirral-ch49/8304/"
   }
  ],
- "removed": [
+ "returned": [
   {
-   "property_id": "NW-00776",
-   "name": "Widnes 258",
-   "postcode": "WA8 0RN",
-   "town": "",
-   "county": "Cheshire",
-   "submarket": "Widnes",
-   "max_sqft": 257500.0,
-   "size_band": "Over 250,000 sq ft",
-   "availability": "Available Now",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "Rent on application",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l303263"
-  },
-  {
-   "property_id": "NW-00752",
-   "name": "Sambro International",
-   "postcode": "BL9 9UE",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Bury",
-   "max_sqft": 184422.0,
-   "size_band": "100,000\u2013250,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "Rent on application",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l150433"
-  },
-  {
-   "property_id": "NW-00750",
-   "name": "Trafford 150, Longbridge Road, Manchester, M17 1SN",
-   "postcode": "M17 1SN",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Trafford Park",
-   "max_sqft": 148240.0,
-   "size_band": "100,000\u2013250,000 sq ft",
-   "availability": "Available Now",
-   "build": "New Build",
-   "tenure": "Leasehold",
-   "terms": "Rent on application",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l13094"
-  },
-  {
-   "property_id": "NW-00791",
-   "name": "Unit 1, 2 & 3 Millbrook Industrial Estate",
-   "postcode": "M23 9WT",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Wythenshawe / Manchester Airport",
-   "max_sqft": 26221.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Available Now",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "Rent on application",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l352586"
-  },
-  {
-   "property_id": "NW-00795",
-   "name": "Unit 12-15 Stakehill Industrial Estate, Middleton, M24 2FL",
-   "postcode": "M24 2FL",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Middleton / Stakehill",
-   "max_sqft": 23480.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "Rent on application",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l378950"
-  },
-  {
-   "property_id": "NW-00754",
-   "name": "Unit 1",
-   "postcode": "SK6 2SP",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Stockport",
-   "max_sqft": 20653.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "Rent on application",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l152788"
-  },
-  {
-   "property_id": "NW-00781",
-   "name": "Unit E8",
-   "postcode": "L24 9GQ",
-   "town": "",
-   "county": "Merseyside",
-   "submarket": "Speke / Halewood",
-   "max_sqft": 11915.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Under Offer",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "Rent on application",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l328445"
-  },
-  {
-   "property_id": "NW-00743",
-   "name": "Unit 3",
+   "property_id": "NW-00070",
+   "name": "Unit 39-40 Melford Court, Hardwick Grange, Warrington, Cheshire",
    "postcode": "WA1 4RZ",
-   "town": "",
+   "town": "Warrington",
    "county": "Cheshire",
    "submarket": "Warrington Central",
-   "max_sqft": 8542.0,
-   "size_band": "Under 10,000 sq ft",
+   "max_sqft": 10457.0,
+   "size_band": "10,000\u201325,000 sq ft",
    "availability": "Availability Unconfirmed",
    "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "Rent on application",
+   "tenure": "Type",
+   "terms": "",
    "agents": [
-    "Savills"
+    "B8 Real Estate"
    ],
-   "url": "https://search.savills.com/property-detail/gb0393l337019"
-  },
-  {
-   "property_id": "NW-00766",
-   "name": "Unit 8, Gemini Trade Park, Warrington, WA5 7YF",
-   "postcode": "WA5 7YF",
-   "town": "",
-   "county": "Cheshire",
-   "submarket": "Warrington West (Omega / M62 J8)",
-   "max_sqft": 6526.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a311.00",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l226756"
-  },
-  {
-   "property_id": "NW-00775",
-   "name": "4B Eagle Park Drive, Warrington, WA2 8JA",
-   "postcode": "WA2 8JA",
-   "town": "",
-   "county": "Cheshire",
-   "submarket": "Warrington North (M62 J9)",
-   "max_sqft": 6370.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "\u00a312.50",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l295037"
-  },
-  {
-   "property_id": "NW-00824",
-   "name": "Unit 4 Littlers Point",
-   "postcode": "M17 1LT",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Trafford Park",
-   "max_sqft": 4933.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "\u00a341,950 Per Annum",
-   "agents": [
-    "Fisher German"
-   ],
-   "url": "https://www.fishergerman.co.uk/commercial-property-lettings/industrial-industriallogistics-industrial-storage-livework-unit-motortrade-trade-counter-industrial-warehouse-workshops-to-rent-in-unit-4-littlers-point-second-avenue-trafford-park-manchester-greater-manchester-m17-1lt/51282"
+   "url": "https://www.b8re.com/properties/unit-39-40-melford-court-hardwick-grange-warrington-cheshire/"
   },
   {
    "property_id": "NW-00241",
@@ -359,114 +87,284 @@
    "url": "https://legatowen.co.uk/property/the-croft-unit-3d-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
   },
   {
-   "property_id": "NW-01146",
-   "name": "Unit 11 Prestatyn Business Park",
-   "postcode": "LL19 7HT",
-   "town": "Prestatyn",
-   "county": "North Wales",
-   "submarket": "Denbighshire",
-   "max_sqft": 2999.0,
+   "property_id": "NW-00457",
+   "name": "MP350, Challenge Way, Wigan, Greater Manchester",
+   "postcode": "WN5 0LD",
+   "town": "Wigan",
+   "county": "Greater Manchester",
+   "submarket": "Wigan West / Orrell",
+   "max_sqft": 395653.0,
+   "size_band": "Over 250,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Type",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/mp350-challenge-way-wigan-greater-manchester/"
+  },
+  {
+   "property_id": "NW-00473",
+   "name": "PLP Astley, Astley Business Park, Wigan, Greater Manchester",
+   "postcode": "M28 1FJ",
+   "town": "Wigan",
+   "county": "Greater Manchester",
+   "submarket": "Worsley / Walkden",
+   "max_sqft": 145548.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Available Now",
+   "build": "New Build",
+   "tenure": "Leasehold",
+   "terms": "\u00a3120m",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/plp-astley-astley-business-park-wigan-greater-manchester/"
+  },
+  {
+   "property_id": "NW-00485",
+   "name": "The Croft, Phase 2, Welton Road, Bromborough, Merseyside",
+   "postcode": "CH62 3PN",
+   "town": "Bromborough",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 5772.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "New Build",
+   "tenure": "Leasehold",
+   "terms": "On application",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/the-croft-phase-2-welton-road-bromborough-merseyside/"
+  },
+  {
+   "property_id": "NW-00531",
+   "name": "Townley Park, Middleton, Greater Manchester",
+   "postcode": "M24 2UF",
+   "town": "Middleton",
+   "county": "Greater Manchester",
+   "submarket": "Middleton / Stakehill",
+   "max_sqft": 11514.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Type",
+   "terms": "On application",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/unit-2c-townley-business-park-middleton-greater-manchester/"
+  },
+  {
+   "property_id": "NW-00607",
+   "name": "Units 8 & 10 Grisedale Road, Old Hall Industrial Estate, Bromborough, Merseyside",
+   "postcode": "CH62 3QD",
+   "town": "Bromborough",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 6932.0,
    "size_band": "Under 10,000 sq ft",
    "availability": "Available Now",
    "build": "Existing \u2013 Refurbished",
    "tenure": "Leasehold",
+   "terms": "On application",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/units-8-10-grisedale-road-old-hall-industrial-estate-wirral-merseyside/"
+  },
+  {
+   "property_id": "NW-00611",
+   "name": "Velocity (Units A1 - A6), Stirling Road, Speke, Merseyside",
+   "postcode": "L24 1YH",
+   "town": "Speke",
+   "county": "Merseyside",
+   "submarket": "Speke / Halewood",
+   "max_sqft": 28657.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "New Build",
+   "tenure": "Leasehold, Freehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/velocity-units-a1-a6-stirling-road-speke-merseyside/"
+  },
+  {
+   "property_id": "NW-01166",
+   "name": "Unit 3 Gateway",
+   "postcode": "CH5 2RA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 37000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold / Freehold",
    "terms": "",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/unit-11-prestatyn-business-park-north-wales-a55-warren-road-prestatyn-denbighshire-ll19-7ht/"
-  },
+   "url": "https://legatowen.co.uk/property/unit-3-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
+  }
+ ],
+ "removed": [
   {
-   "property_id": "NW-01164",
-   "name": "Unit 3, Bromfield Industrial Estate",
-   "postcode": "CH7 1NU",
-   "town": "Mold",
-   "county": "North Wales",
-   "submarket": "Mold / Buckley",
-   "max_sqft": 1872.0,
-   "size_band": "Under 10,000 sq ft",
+   "property_id": "NW-00723",
+   "name": "Secure Unit Bridle Way",
+   "postcode": "L30 4UT",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "Netherton / Aintree",
+   "max_sqft": 29750.0,
+   "size_band": "25,000\u201350,000 sq ft",
    "availability": "Availability Unconfirmed",
    "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a310.50 psf",
    "agents": [
-    "Legat Owen"
+    "LM6"
    ],
-   "url": "https://legatowen.co.uk/property/unit-3-cambrian-business-park-bromfield-industrial-estate-mold-flintshire-ch7-1nu/"
+   "url": "https://lm6.co.uk/property/secure-unit-bridle-way-bootle-l30/11810/"
   },
   {
-   "property_id": "NW-00799",
-   "name": "Unit A12 Barton Business Park, Manchester, M30 0QR",
-   "postcode": "M30 0QR",
-   "town": "",
+   "property_id": "NW-00448",
+   "name": "Lyntown Trading Estate, Lynwell Road, Eccles, Greater Manchester",
+   "postcode": "M30 9QG",
+   "town": "Eccles",
    "county": "Greater Manchester",
    "submarket": "Eccles / Barton",
-   "max_sqft": 1192.0,
-   "size_band": "Under 10,000 sq ft",
+   "max_sqft": 20000.0,
+   "size_band": "10,000\u201325,000 sq ft",
    "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "Rent on application",
-   "agents": [
-    "Savills"
-   ],
-   "url": "https://search.savills.com/property-detail/gb0458l388649"
-  },
-  {
-   "property_id": "NW-00468",
-   "name": "Otterwood Square, Martland Mill Industrial Estate, Wigan, Greater Manchester",
-   "postcode": "WN5 0LF",
-   "town": "Wigan",
-   "county": "Greater Manchester",
-   "submarket": "Wigan West / Orrell",
-   "max_sqft": 967.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
+   "build": "Existing \u2013 Refurbished",
    "tenure": "Leasehold",
    "terms": "",
    "agents": [
     "B8 Real Estate"
    ],
-   "url": "https://www.b8re.com/properties/otterwood-square-martland-mill-industrial-estate-wigan-greater-manchester/"
+   "url": "https://www.b8re.com/properties/lyntown-trading-estate-lynwell-road-eccles-greater-manchester/"
+  },
+  {
+   "property_id": "NW-01134",
+   "name": "STEALTH Unit 3 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 12000.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a310.50 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/stealth-unit-3-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  },
+  {
+   "property_id": "NW-00767",
+   "name": "Unit 6",
+   "postcode": "M45 8FJ",
+   "town": "",
+   "county": "Greater Manchester",
+   "submarket": "Bury",
+   "max_sqft": 8072.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "Rent on application",
+   "agents": [
+    "Savills"
+   ],
+   "url": "https://search.savills.com/property-detail/gb0458l232697"
   }
  ],
  "new_joint_agents": [
   {
-   "property_id": "NW-00007",
-   "name": "Crewe 145 & 210, Panattoni Park - Phase 1, Panattoni Park",
-   "postcode": "CW2 5PG",
-   "town": "Crewe",
-   "county": "Cheshire",
-   "submarket": "Crewe",
-   "max_sqft": 208300.0,
-   "size_band": "100,000\u2013250,000 sq ft",
-   "availability": "Available at a Future Date",
+   "property_id": "NW-00057",
+   "name": "Magazine 2, Riverbank Road, Bromborough, Merseyside",
+   "postcode": "CH62 3JQ",
+   "town": "Bromborough",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 32128.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a310.00 psf",
+   "agents": [
+    "B8 Real Estate",
+    "Legat Owen"
+   ],
+   "url": "https://www.b8re.com/properties/magazine-2-riverbank-road-bromborough-merseyside-2/",
+   "added_agents": [
+    "B8 Real Estate"
+   ]
+  },
+  {
+   "property_id": "NW-00063",
+   "name": "Turbine 6, Turbine Road, Birkenhead, Merseyside",
+   "postcode": "CH41 9BA",
+   "town": "Birkenhead",
+   "county": "Merseyside",
+   "submarket": "Birkenhead",
+   "max_sqft": 15593.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Type",
+   "terms": "On application",
+   "agents": [
+    "B8 Real Estate",
+    "Legat Owen"
+   ],
+   "url": "https://www.b8re.com/properties/turbine-6-turbine-road-birkenhead-merseyside/",
+   "added_agents": [
+    "B8 Real Estate"
+   ]
+  },
+  {
+   "property_id": "NW-01194",
+   "name": "Wrexham 1M, Wrexham Industrial Estate, Wrexham, Wales",
+   "postcode": "LL13 9UT",
+   "town": "Wrexham",
+   "county": "North Wales",
+   "submarket": "Wrexham Industrial Estate",
+   "max_sqft": 934059.0,
+   "size_band": "Over 250,000 sq ft",
+   "availability": "Proposed / Design and Build",
    "build": "Design & Build",
    "tenure": "Leasehold",
    "terms": "",
    "agents": [
-    "DTRE",
+    "B8 Real Estate",
     "Legat Owen"
    ],
-   "url": "https://dtre.com/search/properties/145500-crewe-145-210-panattoni-park-phase-1-panattoni-park-crewe",
+   "url": "https://www.b8re.com/properties/wrexham-industrial-estate-wrexham-wales/",
    "added_agents": [
-    "Legat Owen"
+    "B8 Real Estate"
    ]
   }
  ],
  "by_county": {
-  "Merseyside": 2,
-  "Greater Manchester": 1,
-  "Cheshire": 2,
-  "Lancashire": 1,
-  "North Wales": 1
+  "North Wales": 2,
+  "Merseyside": 5,
+  "Cheshire": 1,
+  "Greater Manchester": 3
  },
  "by_agent": {
-  "Legat Owen": 4,
-  "Avison Young": 1,
-  "Indurent (landlord)": 1,
-  "Taylor Weaver": 1
+  "Legat Owen": 3,
+  "LM6": 1,
+  "B8 Real Estate": 7
  },
  "newly_covered_sources": [],
  "sources_not_ok": [
@@ -486,6 +384,6 @@
    "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
   }
  ],
- "total_available": 980,
- "total_available_sqft": 46147232.0
+ "total_available": 986,
+ "total_available_sqft": 46620987.0
 }

@@ -1,21 +1,19 @@
-## New North West industrial listings – sweep 2026-12-09 05:08 UTC
-Compared with the sweep of 2026-12-08 05:08 UTC.
+## New North West industrial listings – sweep 2026-12-10 05:08 UTC
+Compared with the sweep of 2026-12-09 05:08 UTC.
 
-- **New to market:** 4 properties, 32,434 sq ft (existing 47,445 / pipeline 156,612)
-- **Returned to market:** 3
-- **Removed (let, sold or withdrawn):** 16 properties, 709,791 sq ft
-- **Advertised available now:** 980 properties, 46,147,232 sq ft
+- **New to market:** 2 properties, 6,059 sq ft (existing 213,126 / pipeline 438,425)
+- **Returned to market:** 9
+- **Removed (let, sold or withdrawn):** 4 properties, 69,822 sq ft
+- **Advertised available now:** 986 properties, 46,620,987 sq ft
 
 | Property | Location | sq ft | Status | Agents |
 |---|---|---:|---|---|
-| [Unit 1 Stadium Court](https://legatowen.co.uk/property/unit-1-stadium-court-a41-wirral-international-business-park-bromborough-wirral-ch62-3qg/) | Bromborough / Wirral, Merseyside | 17,588 | Availability Unconfirmed | Legat Owen |
-| [Unit 50-50a](https://www.taylorweaver.co.uk/property/details/6004/unit-50-50a-albert-mill-albert-place-lower-darwen-darwen-lancashire-bb3-0qe-industrial) | Darwen, Lancashire | 9,230 | Availability Unconfirmed | Taylor Weaver |
-| [Project House](https://www.avisonyoung.co.uk/properties/449123-project-house-for-sale) | Wythenshawe / Manchester Airport, Greater Manchester | 4,004 | Availability Unconfirmed | Avison Young |
-| [Unit 8, Clarendon Court](https://www.indurent.com/industrial-estates/clarendon-court/unit-8/) | Warrington North (M62 J9), Cheshire | 1,612 | Available at a Future Date | Indurent (landlord) |
+| [Unit 3 Central Trading Estate](https://legatowen.co.uk/property/unit-3-central-trading-estate-marley-way-saltney-chester-ch4-8sx/) | Flintshire, North Wales | 3,862 | Availability Unconfirmed | Legat Owen |
+| [Unit 13 &14, Arrowe Park](https://lm6.co.uk/property/unit-13-and-14-arrowe-park-wirral-ch49/8304/) | Wirral, Merseyside | 2,197 | Available Now | LM6 |
 
-**Returned to market:** Crewe 145 Indurent (143,000 sq ft, Legat Owen); Units H J & K Westport Complex (16,623 sq ft, Legat Owen); STEALTH Unit 3 Northern Gateway (12,000 sq ft, Legat Owen)
-**Removed:** Widnes 258 (257,500 sq ft, Savills); Sambro International (184,422 sq ft, Savills); Trafford 150, Longbridge Road, Manchester, M17 1SN (148,240 sq ft, Savills); Unit 1, 2 & 3 Millbrook Industrial Estate (26,221 sq ft, Savills); Unit 12-15 Stakehill Industrial Estate, Middleton, M24 2FL (23,480 sq ft, Savills); Unit 1 (20,653 sq ft, Savills); Unit E8 (11,915 sq ft, Savills); Unit 3 (8,542 sq ft, Savills); Unit 8, Gemini Trade Park, Warrington, WA5 7YF (6,526 sq ft, Savills); 4B Eagle Park Drive, Warrington, WA2 8JA (6,370 sq ft, Savills) … and 6 more
-**New joint agents:** Crewe 145 & 210, Panattoni Park - Phase 1, Panattoni Park (+Legat Owen)
+**Returned to market:** Unit 39-40 Melford Court, Hardwick Grange, Warrington, Cheshire (10,457 sq ft, B8 Real Estate); The Croft - Unit 3D Phase 2 (3,959 sq ft, Legat Owen); MP350, Challenge Way, Wigan, Greater Manchester (395,653 sq ft, B8 Real Estate); PLP Astley, Astley Business Park, Wigan, Greater Manchester (145,548 sq ft, B8 Real Estate); The Croft, Phase 2, Welton Road, Bromborough, Merseyside (5,772 sq ft, B8 Real Estate); Townley Park, Middleton, Greater Manchester (11,514 sq ft, B8 Real Estate); Units 8 & 10 Grisedale Road, Old Hall Industrial Estate, Bromborough, Merseyside (6,932 sq ft, B8 Real Estate); Velocity (Units A1 - A6), Stirling Road, Speke, Merseyside (28,657 sq ft, B8 Real Estate); Unit 3 Gateway (37,000 sq ft, Legat Owen)
+**Removed:** Secure Unit Bridle Way (29,750 sq ft, LM6); Lyntown Trading Estate, Lynwell Road, Eccles, Greater Manchester (20,000 sq ft, B8 Real Estate); STEALTH Unit 3 Northern Gateway (12,000 sq ft, Legat Owen); Unit 6 (8,072 sq ft, Savills)
+**New joint agents:** Magazine 2, Riverbank Road, Bromborough, Merseyside (+B8 Real Estate); Turbine 6, Turbine Road, Birkenhead, Merseyside (+B8 Real Estate); Wrexham 1M, Wrexham Industrial Estate, Wrexham, Wales (+B8 Real Estate)
 **Sources not fully checked:** Williams Sillitoe – Blocked
 
 Full schedule: North West Industrial & Logistics Availability.xlsx (tracker branch claude/magical-ride-4nijqh).
