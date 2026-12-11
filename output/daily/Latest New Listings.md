@@ -1,19 +1,18 @@
-## New North West industrial listings – sweep 2026-12-10 05:08 UTC
-Compared with the sweep of 2026-12-09 05:08 UTC.
+## New North West industrial listings – sweep 2026-12-11 05:11 UTC
+Compared with the sweep of 2026-12-10 05:08 UTC.
 
-- **New to market:** 2 properties, 6,059 sq ft (existing 213,126 / pipeline 438,425)
-- **Returned to market:** 9
-- **Removed (let, sold or withdrawn):** 4 properties, 69,822 sq ft
-- **Advertised available now:** 986 properties, 46,620,987 sq ft
+- **New to market:** 2 properties, 9,651 sq ft (existing 28,762 / pipeline 60,260)
+- **Returned to market:** 5
+- **Removed (let, sold or withdrawn):** 7 properties, 351,375 sq ft
+- **Advertised available now:** 988 properties, 46,533,457 sq ft
 
 | Property | Location | sq ft | Status | Agents |
 |---|---|---:|---|---|
-| [Unit 3 Central Trading Estate](https://legatowen.co.uk/property/unit-3-central-trading-estate-marley-way-saltney-chester-ch4-8sx/) | Flintshire, North Wales | 3,862 | Availability Unconfirmed | Legat Owen |
-| [Unit 13 &14, Arrowe Park](https://lm6.co.uk/property/unit-13-and-14-arrowe-park-wirral-ch49/8304/) | Wirral, Merseyside | 2,197 | Available Now | LM6 |
+| [Unit 11A, Indurent Trident Business Park](https://www.indurent.com/industrial-estates/indurent-trident-business-park/unit-11a/) | Warrington East / Birchwood (Omega / M62 J11), Cheshire | 5,760 | Available at a Future Date | Indurent (landlord) |
+| [Unit 11, Lumina Business Park, Bromborough, Merseyside](https://www.b8re.com/properties/unit-11-lumina-business-park-bromborough-merseyside/) | Bromborough / Wirral, Merseyside | 3,891 | Availability Unconfirmed | B8 Real Estate |
 
-**Returned to market:** Unit 39-40 Melford Court, Hardwick Grange, Warrington, Cheshire (10,457 sq ft, B8 Real Estate); The Croft - Unit 3D Phase 2 (3,959 sq ft, Legat Owen); MP350, Challenge Way, Wigan, Greater Manchester (395,653 sq ft, B8 Real Estate); PLP Astley, Astley Business Park, Wigan, Greater Manchester (145,548 sq ft, B8 Real Estate); The Croft, Phase 2, Welton Road, Bromborough, Merseyside (5,772 sq ft, B8 Real Estate); Townley Park, Middleton, Greater Manchester (11,514 sq ft, B8 Real Estate); Units 8 & 10 Grisedale Road, Old Hall Industrial Estate, Bromborough, Merseyside (6,932 sq ft, B8 Real Estate); Velocity (Units A1 - A6), Stirling Road, Speke, Merseyside (28,657 sq ft, B8 Real Estate); Unit 3 Gateway (37,000 sq ft, Legat Owen)
-**Removed:** Secure Unit Bridle Way (29,750 sq ft, LM6); Lyntown Trading Estate, Lynwell Road, Eccles, Greater Manchester (20,000 sq ft, B8 Real Estate); STEALTH Unit 3 Northern Gateway (12,000 sq ft, Legat Owen); Unit 6 (8,072 sq ft, Savills)
-**New joint agents:** Magazine 2, Riverbank Road, Bromborough, Merseyside (+B8 Real Estate); Turbine 6, Turbine Road, Birkenhead, Merseyside (+B8 Real Estate); Wrexham 1M, Wrexham Industrial Estate, Wrexham, Wales (+B8 Real Estate)
+**Returned to market:** Lyntown Trading Estate, Lynwell Road, Eccles, Greater Manchester (20,000 sq ft, B8 Real Estate); STEALTH Unit 2 Northern Gateway (42,500 sq ft, Legat Owen); STEALTH Unit 3 Northern Gateway (12,000 sq ft, Legat Owen); Unit 11 Prestatyn Business Park (2,999 sq ft, Legat Owen); Unit 3, Bromfield Industrial Estate (1,872 sq ft, Legat Owen)
+**Removed:** Crewe 145 Indurent (143,000 sq ft, Legat Owen); Unit 2B Gateway (113,145 sq ft, Legat Owen); Express Way 104, Tenth Avenue, Deeside Industrial Estate, Deeside, Flintshire (52,372 sq ft, B8 Real Estate); Unit 13 Abenbury Way (36,890 sq ft, Legat Owen); Unit 5B, Novus Park (2,989 sq ft, Indurent (landlord)); Unit 7 (2,979 sq ft, Legat Owen); Secure Open Storage, Leigh Trading Estate, Leigh, Greater Manchester (size n/d sq ft, B8 Real Estate)
 **Sources not fully checked:** Williams Sillitoe – Blocked
 
 Full schedule: North West Industrial & Logistics Availability.xlsx (tracker branch claude/magical-ride-4nijqh).

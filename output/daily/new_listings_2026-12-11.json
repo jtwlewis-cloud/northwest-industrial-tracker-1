@@ -1,0 +1,304 @@
+{
+ "sweep_date": "2026-12-11",
+ "sweep_time": "05:11",
+ "compared_with": "2026-12-10 05:08",
+ "run_id": 32,
+ "baseline_run_id": 31,
+ "new_count": 2,
+ "new_sqft": 9651.0,
+ "returned_count": 5,
+ "removed_count": 7,
+ "removed_sqft": 351375.0,
+ "new_existing_sqft": 28762.0,
+ "new_pipeline_sqft": 60260.0,
+ "new": [
+  {
+   "property_id": "NW-01230",
+   "name": "Unit 11A, Indurent Trident Business Park",
+   "postcode": "WA3 6AX",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington East / Birchwood (Omega / M62 J11)",
+   "max_sqft": 5760.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a334,600 pa",
+   "agents": [
+    "Indurent (landlord)"
+   ],
+   "url": "https://www.indurent.com/industrial-estates/indurent-trident-business-park/unit-11a/"
+  },
+  {
+   "property_id": "NW-01229",
+   "name": "Unit 11, Lumina Business Park, Bromborough, Merseyside",
+   "postcode": "CH62 3PT",
+   "town": "Bromborough",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 3891.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/unit-11-lumina-business-park-bromborough-merseyside/"
+  }
+ ],
+ "returned": [
+  {
+   "property_id": "NW-00448",
+   "name": "Lyntown Trading Estate, Lynwell Road, Eccles, Greater Manchester",
+   "postcode": "M30 9QG",
+   "town": "Eccles",
+   "county": "Greater Manchester",
+   "submarket": "Eccles / Barton",
+   "max_sqft": 20000.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/lyntown-trading-estate-lynwell-road-eccles-greater-manchester/"
+  },
+  {
+   "property_id": "NW-01133",
+   "name": "STEALTH Unit 2 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 42500.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a39.25 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/stealth-unit-2-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  },
+  {
+   "property_id": "NW-01134",
+   "name": "STEALTH Unit 3 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 12000.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a310.50 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/stealth-unit-3-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  },
+  {
+   "property_id": "NW-01146",
+   "name": "Unit 11 Prestatyn Business Park",
+   "postcode": "LL19 7HT",
+   "town": "Prestatyn",
+   "county": "North Wales",
+   "submarket": "Denbighshire",
+   "max_sqft": 2999.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-11-prestatyn-business-park-north-wales-a55-warren-road-prestatyn-denbighshire-ll19-7ht/"
+  },
+  {
+   "property_id": "NW-01164",
+   "name": "Unit 3, Bromfield Industrial Estate",
+   "postcode": "CH7 1NU",
+   "town": "Mold",
+   "county": "North Wales",
+   "submarket": "Mold / Buckley",
+   "max_sqft": 1872.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-3-cambrian-business-park-bromfield-industrial-estate-mold-flintshire-ch7-1nu/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-00217",
+   "name": "Crewe 145 Indurent",
+   "postcode": "CW2 5PG",
+   "town": "Crewe",
+   "county": "Cheshire",
+   "submarket": "Crewe",
+   "max_sqft": 143000.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/crewe-145-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
+  },
+  {
+   "property_id": "NW-01161",
+   "name": "Unit 2B Gateway",
+   "postcode": "CH5 2RA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 113145.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-2b-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
+  },
+  {
+   "property_id": "NW-01197",
+   "name": "Express Way 104, Tenth Avenue, Deeside Industrial Estate, Deeside, Flintshire",
+   "postcode": "CH5 2UA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 52372.0,
+   "size_band": "50,000\u2013100,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/express-way-104-tenth-avenue-deeside-industrial-estate-deeside-flintshire/"
+  },
+  {
+   "property_id": "NW-01147",
+   "name": "Unit 13 Abenbury Way",
+   "postcode": "LL13 9UZ",
+   "town": "Wrexham",
+   "county": "North Wales",
+   "submarket": "Wrexham Industrial Estate",
+   "max_sqft": 36890.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-13-abenbury-way-north-wales-wrexham-industrial-estate-wrexham-wrexham-ll13-9uz/"
+  },
+  {
+   "property_id": "NW-00987",
+   "name": "Unit 5B, Novus Park",
+   "postcode": "WA16 8FB",
+   "town": "Knutsford",
+   "county": "Cheshire",
+   "submarket": "Cheshire East",
+   "max_sqft": 2989.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "",
+   "terms": "\u00a347,100 pa",
+   "agents": [
+    "Indurent (landlord)"
+   ],
+   "url": "https://www.indurent.com/industrial-estates/novus-park/unit-5b/"
+  },
+  {
+   "property_id": "NW-01183",
+   "name": "Unit 7",
+   "postcode": "CH5 2QD",
+   "town": "Sandycroft",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 2979.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "\u00a38.50 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-7-engineer-park-sandycroft-deeside-ch5-2qd/"
+  },
+  {
+   "property_id": "NW-00478",
+   "name": "Secure Open Storage, Leigh Trading Estate, Leigh, Greater Manchester",
+   "postcode": "WN7 3BD",
+   "town": "Leigh",
+   "county": "Greater Manchester",
+   "submarket": "Wigan",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/secure-open-storage-leigh-trading-estate-leigh-greater-manchester/"
+  }
+ ],
+ "new_joint_agents": [],
+ "by_county": {
+  "Merseyside": 1,
+  "Cheshire": 1,
+  "Greater Manchester": 1,
+  "North Wales": 4
+ },
+ "by_agent": {
+  "B8 Real Estate": 2,
+  "Indurent (landlord)": 1,
+  "Legat Owen": 4
+ },
+ "newly_covered_sources": [],
+ "sources_not_ok": [
+  {
+   "agent": "CBRE",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Williams Sillitoe",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "agent": "Colliers",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
+  }
+ ],
+ "total_available": 988,
+ "total_available_sqft": 46533457.0
+}
