@@ -76,3 +76,5 @@ run_id,report_date,started_at,finished_at,status,inserted,revised,failures,failu
 20261210T062646Z,2026-12-10,2026-12-10T06:26:46+00:00,2026-12-10T06:27:41+00:00,partial,15,0,3,"US_CPI_YOY: base month for Oct 2026 missing in FRED; 12m rate not verified | US_CORE_CPI_YOY: base month for Oct 2026 missing in FRED; 12m rate not verified | No licensed price feed configured for London/Euronext listings (SGRO.L, BBOX.L, LMP.L, BLND.L, LAND.L, DLN.L, GPE.L, WDP.BR, CTPNV.AS); only cited closes in data/manual_prices.csv are used"
 20261210T062840Z,2026-12-10,2026-12-10T06:28:40+00:00,2026-12-10T06:28:40+00:00,ok (offline),2,0,0,
 20261210T062946Z,2026-12-10,2026-12-10T06:29:46+00:00,2026-12-10T06:29:46+00:00,ok (offline),0,0,0,
+20261211T062647Z,2026-12-11,2026-12-11T06:26:47+00:00,2026-12-11T06:28:25+00:00,partial,15,0,1,"No licensed price feed configured for London/Euronext listings (SGRO.L, BBOX.L, LMP.L, BLND.L, LAND.L, DLN.L, GPE.L, WDP.BR, CTPNV.AS); only cited closes in data/manual_prices.csv are used"
+20261211T062955Z,2026-12-11,2026-12-11T06:29:55+00:00,2026-12-11T06:29:56+00:00,ok (offline),0,0,0,
