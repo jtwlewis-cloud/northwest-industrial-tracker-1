@@ -81,11 +81,16 @@ LOG = [
   "Successful", "Effective dates and improvement indicators for shortlisted comparables", "None"),
  ("Site access", "Network policy", "landregistry.data.gov.uk, EPC register, VOA, legislation, Cheshire East hosts", "n/a",
   "Resolved", "Hosts initially blocked; added to the environment allow-list with user approval", "moderngov.cheshireeast.gov.uk, elan-homes.co.uk, nationwide.co.uk, BNA not added"),
+ ("Subject characteristics", "Owner (direct information, Dec 2026)", "Bedrooms; garage", "n/a",
+  "Successful", "4 bedrooms; integral garage; owner states 120 m2 EPC area includes the garage", "Owner statement, not inspected. EPC area basis conflicts with SAP convention (unheated integral garages normally excluded) - floorplan needed"),
+ ("Subject characteristics", "EPC register - assessor details, Nos 6, 8, 9", "Certificates 2068-7098-7307-6390-8234 etc.", "https://find-energy-certificate.service.gov.uk/energy-certificate/2068-7098-7307-6390-8234",
+  "Successful", "All three on-construction SAP EPCs by the same Elmhurst-accredited practice (Nos 6 and 8 same assessor); floor-area basis consistent within the scheme", "Certificates do not state garage treatment explicitly"),
 ]
 
 GAPS = [
  ("Original house type, floor plans and sales brochure for No. 6", "High", "Elan Homes sales brochure / reservation pack; owner's purchase documents; Cheshire East planning file (approved house-type drawings)", "Owner; Elan Homes; Cheshire East (portal down at time of research)"),
- ("Bedrooms, bathrooms, garage, plot size of No. 6", "High", "Owner confirmation; title plan (HMLR, £7); purchase particulars", "Owner / HMLR"),
+ ("Bathrooms and plot size of No. 6 (4 bedrooms and integral garage confirmed by owner, Dec 2026)", "Medium", "Owner confirmation; title plan (HMLR, £7); purchase particulars", "Owner / HMLR"),
+ ("Whether the 120 m2 EPC area includes the integral garage (owner says yes; SAP normally excludes an unheated garage)", "Medium", "Elan floorplan / brochure with room dimensions; owner measurement of the garage", "Owner / Elan Homes"),
  ("Verified GIA of No. 6 and comparables", "Medium", "On-site measurement to RICS Code of Measuring Practice; EPC area used as proxy", "Owner / surveyor"),
  ("Any alterations to No. 6 since completion", "High", "Owner confirmation; Building Control records", "Owner / Cheshire East Building Control"),
  ("Developer and planning consent for Nos 12 and 14 (Band E bungalows)", "High", "Planning history (likely 21/1496M or successor); developer; sale prices once registered", "Cheshire East planning; HMLR PPD (updates monthly)"),

@@ -151,10 +151,10 @@ def build_report():
         ["Type / tenure", "Detached house, freehold", "Verified (EPC, HMLR)"],
         ["Developer / scheme", "Elan Homes (agents' particulars for Nos 8 and others state 'built by Elan Homes in 2020'). Scheme name and consent not confirmed - Elan's Moor Lane schemes were marketed as 'The Larches' and 'Lindow Fields'; Cheshire East 16/1560M (Ned Yates Nurseries, 14 dwellings, Elan Homes) is a candidate", "Developer: reasonable assumption; scheme: unverified"],
         ["Completion", "c. late 2019 - early 2020 (band effective 11 Jan 2020; EPC 26 Mar 2020; sold new 26 Jun 2020)", "Verified (dates)"],
-        ["Floor area", "120 m2 / 1,292 sq ft EPC total floor area. No verified GIA; EPC area used consistently for all comparisons", "Verified (EPC measure)"],
+        ["Floor area", "120 m2 / 1,292 sq ft EPC total floor area. No verified GIA; EPC area used consistently for all comparisons. Owner states the 120 m2 includes the integral garage; under SAP conventions an unheated integral garage is normally excluded, so the basis needs checking against the Elan floorplan (see Section 7)", "Verified (EPC measure); garage basis disputed"],
         ["EPC", "B (84), potential A (93)", "Verified"],
-        ["Bedrooms / bathrooms / storeys", "Not available from public records (two storeys assumed)", "Unavailable"],
-        ["Garage / parking / plot", "Not available from public records", "Unavailable"],
+        ["Bedrooms / bathrooms / storeys", "4 bedrooms (owner, Dec 2026); bathrooms not confirmed; two storeys assumed", "Bedrooms: owner-confirmed"],
+        ["Garage / parking / plot", "Integral garage (owner, Dec 2026); parking and plot not confirmed", "Garage: owner-confirmed"],
         ["Original sales particulars / floor plans / house type name", "Not obtained (Elan brochure and planning drawings not accessible; Cheshire East portal under maintenance)", "Unavailable"],
         ["Purchase", "£505,495, 26 June 2020, new build, standard price paid (category A)", "Verified (HMLR)"],
         ["Alterations", "VOA improvement indicator 'No'; planning history not checked", "Partly verified"],
@@ -203,7 +203,7 @@ def build_report():
             ["Era", "Built 2019-20 (Elan)"] + [t["era"].replace(" (VOA list entry date)", "*") for t in top5[:4]],
             ["Distance", "-"] + [f'{t["dist_m"]} m' for t in top5[:4]],
             ["Latest HMLR sale", "£505,495 (Jun 2020, new)"] + [f'{gbp(t["last_sale_price"])} ({str(t["last_sale_date"])[:7]})' if t.get("last_sale_price") else "-" for t in top5[:4]],
-            ["Bedrooms / garage / plot", "Not verified"] + ["Not verified"] * len(top5[:4])]
+            ["Bedrooms / garage / plot", "4 bed; integral garage (owner)"] + ["Not verified"] * len(top5[:4])]
     table(d, hdr, rows, size=8)
     p(d, "* era inferred from VOA list-entry date (unverified). Photographs, floor plans and sales particulars of comparables are not reproduced: they are third-party copyright and were not obtained; see Evidence Gaps.", size=8.5, italic=True)
     d.add_heading("6.4 Larger or more valuable dwellings in Band E (inconsistency evidence)", 2)
@@ -245,6 +245,7 @@ def build_report():
          f"That puts the E/F boundary at about {gbp(SR['implied_EF_threshold_jun2020'])} in June 2020 new-build prices; the subject (£505,495) is {SR['subject_margin_over_EF_threshold_pct']}% above it, equivalent to c.{gbp(SR['subject_implied_1991'])} in 1991. The overlap (a cheaper house in G than the dearest in F) shows size, not price alone, drove the split.", size=9.5)
     p(d, f"Method 3 - 1991 rate bracket. If the 148 m2 No. 8 is worth no more than £160,000 and the 164 m2 No. 4 more than £160,000, the implied 1991 rate lies between £{RB['min_rate_per_m2_implied_by_G']:,} and £{RB['max_rate_per_m2_implied_by_F']:,}/m2, giving the subject {gbp(RB['subject_value_at_min_rate'])}-{gbp(RB['subject_value_at_max_rate'])}. "
          "This straddles £120,000, but assumes value is strictly proportional to area; smaller houses normally carry a higher rate per m2, which pushes the subject towards the upper figure.", size=9.5)
+    p(d, f"Garage and floor-area basis. The owner states that the 120 m2 includes the integral garage. If so, the living area would be c.103 m2 (assuming a single integral garage of c.17 m2 - an assumption), and Method 3 applied to 103 m2 would give c.{gbp(RB['subject_value_at_min_rate']*103/120)}-{gbp(RB['subject_value_at_max_rate']*103/120)}. That adjustment is only valid if the comparables' areas are on a different basis, and the evidence points the other way: the EPCs for Nos 6, 8 and 9 are all on-construction SAP assessments by the same Elmhurst-accredited practice (Nos 6 and 8 by the same assessor), so whatever garage treatment applies to No. 6 applies equally to Nos 8 and 9. Within the scheme the comparison with No. 9 (121 m2, Band F) is like-for-like either way. SAP conventions normally exclude an unheated integral garage, which suggests the 120 m2 is living area only. Methods 1, 2 and 4 rest on price, not area, and are unaffected.", size=9.5)
     p(d, f"Method 4 - relative market positioning (post-1995 data; not qualifying evidence). Band E detached houses resold 2018-23 within the survey: median time-adjusted price {gbp(RR['bandE_median_adj'])} (n={RR['bandE_count']}); Band F: {gbp(RR['bandF_median_adj'])} (n={RR['bandF_count']}). "
          f"The subject's £505,495 (including any new-build premium) sits between the two; {len(RR['bandE_at_or_above_subject'])} Band E houses sold at or above it.", size=9.5)
     table(d, ["Scenario", "Indicative 1991 value", "Band", "Basis"], [
@@ -278,7 +279,7 @@ def build_report():
     p(d, "Risk that Band F is confirmed: high. Risk of an increase to Band G: very low (the VOA can correct an under-assessment, but No. 9 at the same size is F; any increase would normally take effect only from the date of alteration under reg 11(8)). Third-party risk: relying on Nos 12, 14 or 36 Sunnybank Drive may prompt the VOA to review those entries.")
 
     d.add_heading("12. Evidence limitations", 1)
-    for t in ["No inspection; accommodation, garage, plot, specification and condition of the subject and comparables are unverified.",
+    for t in ["No inspection. Subject: 4 bedrooms and integral garage confirmed by the owner; bathrooms, plot, specification, condition and whether the EPC area includes the garage are unverified. Comparables' accommodation is unverified.",
               "EPC 'total floor area' is not a RICS GIA; older houses' EPCs may post-date extensions.",
               "Build era for some comparables inferred from VOA list-entry dates.",
               "Postcode-centroid distances; all dwellings in a postcode share one point.",
@@ -302,7 +303,7 @@ def build_report():
     p(d, f"The current Band F assessment is consistent with the VOA's banding of the same Elan scheme, including an identical-sized house (No. 9), and with the prevailing tone for recent detached houses of 120-150 m2 in South Wilmslow. The value cross-checks place the subject's April 1991 value at about {gbp(BASE)} in the base case - within Band F, c.{gbp(BASE-120000)} above the Band E ceiling. "
          "Lower-band evidence exists (Nos 12 and 14; a minority of recently banded larger houses in Band E) but is either a different property type or of unverified history, and is likely to be treated as anomalous.")
     rich(d, [("Assessment: WEAK. ", True), ("Recommendation: obtain further evidence before deciding; do not submit the band review in its current form.", True)])
-    for t in ["Owner to confirm accommodation, garage, plot and that no alterations have been made; and confirm the date they became liable (if within six months, a formal proposal with appeal rights is available).",
+    for t in ["Owner to provide the Elan floorplan/brochure (to settle whether the 120 m2 includes the integral garage), confirm bathrooms, plot and that no alterations have been made (including no garage conversion); and confirm the date they became liable (if within six months, a formal proposal with appeal rights is available).",
               "Check planning histories for 94 Wingfield Avenue, 1 South Oak Lane, 22 Princess Road, 81A Gravel Lane, 36 Sunnybank Drive and 18 Beech Grove: if they are new or replacement houses of comparable specification, the case strengthens.",
               "Monitor HMLR for the first market sales of Nos 12 and 14 Riflemans Close; a sale at or above the subject's indexed value while banded E would be the strongest same-street inconsistency evidence.",
               "Ask the VOA (informally or via the review) for the comparables and sales evidence used to band Nos 6 and 9.",
@@ -352,7 +353,7 @@ def build_exec():
               f"The subject's price sits between median Band E ({gbp(RR['bandE_median_adj'])}) and Band F ({gbp(RR['bandF_median_adj'])}) resale values nearby."]:
         bl(d, t)
     d.add_heading("Next steps", 2)
-    for t in ["Owner: confirm accommodation, garage, plot, no alterations, and the date you became liable.",
+    for t in ["Owner: provide the Elan floorplan (does the 120 m2 include the garage?); confirm bathrooms, plot, no alterations, and the date you became liable.",
               "Verify planning history/specification of the Band E houses relied on; watch for sales of Nos 12 and 14.",
               "Re-assess; if evidence firms up, submit the prepared band review (documents 05 and 06). Do not submit without owner approval."]:
         bl(d, t)
@@ -364,7 +365,7 @@ def build_review():
     p(d, "OWNER'S NOTE - NOT FOR SUBMISSION", bold=True, size=13, color=(0xC0, 0x00, 0x00))
     for t in ["This is a draft for your review. Nothing has been submitted. Remove this page before sending.",
               "Our assessment of the case is WEAK. We recommend obtaining the further evidence listed in 10_Further_Information_Required.md before submitting.",
-              "Before sending, confirm or correct every item in [square brackets], in particular: bedrooms, bathrooms, garage, parking, and that the house has not been altered or extended.",
+              "Before sending, confirm or correct every item in [square brackets], in particular: bathrooms, parking, plot, and that the house has not been altered or extended. Do not state that the 120 m2 includes the garage unless the Elan floorplan confirms it: the EPC methodology normally excludes an unheated integral garage, and a VOA caseworker may check.",
               "If you (or a tenant) became the Council Tax payer at 6 Riflemans Close within the last six months, you have a legal right to make a formal proposal (with appeal rights) instead - tell us and we will adapt the request.",
               "The letter acknowledges that No. 9 (same size) is Band F. Omitting it would not help: the VOA will consider it in any event.",
               "Relying on Nos 12/14 Riflemans Close and 36 Sunnybank Drive may prompt the VOA to review those properties' bands.",
@@ -377,7 +378,7 @@ def build_review():
     paras = [
         "I am the owner and Council Tax payer of the above dwelling. It is shown in the valuation list in Band F with effect from 11 January 2020. I ask the Listing Officer to review the band and to alter the list to Band E under regulation 3(1)(b) of the Council Tax (Alteration of Lists and Appeals) (England) Regulations 2009, on the basis that Band E should have been determined when the dwelling was first entered. I understand I do not currently have a right to make a formal proposal.",
         "1. Basis of valuation. The band depends on the amount the dwelling might reasonably have been expected to realise on the open market on 1 April 1991 on the assumptions in regulation 6 of the Council Tax (Situation and Valuation of Dwellings) Regulations 1992. Band E applies where that value is over £88,000 and does not exceed £120,000.",
-        "2. The dwelling. A detached house built by Elan Homes and completed in 2019-20, with an EPC total floor area of 120 m2 (1,292 sq ft) (EPC 2068-7098-7307-6390-8234). [Accommodation: X bedrooms, X bathrooms; garage/parking: ...; plot: ...]. It has not been extended or altered since completion [owner to confirm]. It is the smallest of the Elan detached houses on Riflemans Close.",
+        "2. The dwelling. A detached house built by Elan Homes and completed in 2019-20, with an EPC total floor area of 120 m2 (1,292 sq ft) (EPC 2068-7098-7307-6390-8234). It has four bedrooms [X bathrooms] and an integral garage [parking: ...; plot: ...]. It has not been extended or altered since completion [owner to confirm]. It is the smallest of the Elan detached houses on Riflemans Close.",
         "3. Lower-band comparables. The following detached dwellings, in the same street and the same South Wilmslow residential area, are in Band E although they are of similar or greater size:",
     ]
     for t in paras: p(d, t)
@@ -411,7 +412,7 @@ Current band: F (effective 11 January 2020)   Band requested: E
 I am the: [owner and Council Tax payer]
 
 Reason for challenge (summary):
-The band should reflect the value at 1 April 1991. 6 Riflemans Close is a detached house built in 2019-20 (Elan Homes), EPC floor area 120 m2 (1,292 sq ft), [X] bedrooms, [garage/parking], unaltered since built. Similar or larger detached homes in the same street and nearby are in Band E:
+The band should reflect the value at 1 April 1991. 6 Riflemans Close is a detached house built in 2019-20 (Elan Homes), EPC floor area 120 m2 (1,292 sq ft), four bedrooms, integral garage, unaltered since built. Similar or larger detached homes in the same street and nearby are in Band E:
 
 {t5}
 
@@ -431,7 +432,7 @@ def build_log_md():
         for i, r in enumerate(LOG, 1): w.writerow([i, ACCESSED] + list(r))
     md = ["# Further information required - 6 Riflemans Close, Wilmslow SK9 6DU", "", f"Prepared {TODAY}. Overall assessment: **WEAK**. These items determine whether a band review is worth submitting.", ""]
     md += ["## From the owner (priority)", "",
-           "1. Bedrooms, bathrooms, reception rooms; garage (integral/detached/none); driveway spaces; approximate plot size.",
+           "1. Received Dec 2026: 4 bedrooms, integral garage. Still needed: bathrooms, reception rooms, driveway spaces, approximate plot size; and the Elan floorplan showing whether the 120 m2 EPC area includes the garage (SAP conventions normally exclude an unheated integral garage).",
            "2. Confirmation that the house is unaltered since completion (no extension, loft or garage conversion, conservatory).",
            "3. The date you became liable for Council Tax at the property, and whether anyone else (e.g. a tenant) is now the taxpayer. If the taxpayer changed within the last six months, a **formal proposal** (with appeal rights) is available.",
            "4. Elan Homes sales brochure / reservation pack: house type name, floor plans, specification.",
