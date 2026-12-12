@@ -105,6 +105,12 @@ LOG = [
   "Successful", "Wilmslow repeat-sales index: detached 1995-2020 x4.94 vs CE HPI x3.95 (1.25x); 2010-22 YoY table; controls at/below CE HPI", "Calendar-year averages; 1991-95 Wilmslow movement unknown; some improvement bias"),
  ("Comparables", "Owner report - 12 Riflemans Close sale", "No. 12 sale price", "n/a; HMLR re-checked 12 Dec 2026 (not yet registered)",
   "Owner-reported (unverified)", "No. 12 (131 m2 bungalow, Band E) sold for £750,000; date not stated", "Not verified; HMLR shows only the 2025 category B transfers (£482,500 and £610,000) - must be evidenced before use"),
+ ("FOI / VOA data", "VOA FOI disclosure log (pre-2015, National Archives web archive)", "disclosureLog.html (user-supplied link)", "https://webarchive.nationalarchives.gov.uk/ukgwa/20141002132555/http://www.voa.gov.uk/corporate/About/Policy/disclosureLog.html",
+  "Blocked", "None - archive serves a CAPTCHA to automated access (not circumvented)", "Owner can view it in a browser"),
+ ("FOI / VOA data", "VOA FOI disclosure log 2015-2025 (GOV.UK collection, content API)", "All 73 entries; keywords 1991/sale/price/evidence/band", "https://www.gov.uk/government/collections/valuation-office-agency-freedom-of-information-disclosure-log",
+  "Successful", "No entry disclosing 1991 sales or prices; only 6 of 73 entries still resolvable (2015-18 entries withdrawn)", "Older entries not retrievable"),
+ ("FOI / VOA data", "ICO decision notices; VOA data catalogue (web search)", "VOA FOI 1991 sales council tax s.44", "https://ico.org.uk/action-weve-taken/decision-notices/2015/03/fs50563305/",
+  "Successful", "ICO repeatedly upholds VOA refusals of banding/sales evidence under FOIA s.44(1)(a); VOA catalogue lists 1991-era domestic sales prices as held but unpublished", "Search summaries; decision notices not read in full"),
 ]
 
 GAPS = [
