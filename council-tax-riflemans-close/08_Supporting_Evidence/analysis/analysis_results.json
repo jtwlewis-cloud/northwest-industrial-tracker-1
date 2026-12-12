@@ -1,0 +1,1951 @@
+{
+ "subject": {
+  "address": "6 Riflemans Close, Wilmslow, Cheshire SK9 6DU",
+  "postcode": "SK9 6DU",
+  "band": "F",
+  "band_effective": "11 January 2020",
+  "improvement_indicator": "No",
+  "voa_ref": "20115916500609",
+  "epc_area_m2": 120.0,
+  "epc_type": "Detached house",
+  "epc_rating": "B (84)",
+  "epc_date": "26 March 2020",
+  "sale_price": 505495,
+  "sale_date": "2020-06-26",
+  "sale_new_build": true,
+  "developer": "Elan Homes (per agents' particulars for neighbouring houses; not confirmed for No. 6 specifically)"
+ },
+ "indices": {
+  "ce_detached_1995_01": 21.9,
+  "ce_detached_2020_06": 80.2,
+  "ce_detached_latest": [
+   "2026-09",
+   112.1
+  ],
+  "england_1991_04": 18.3,
+  "england_1995_01": 17.6,
+  "uk_1991_04": 20.1,
+  "uk_1995_01": 19.6,
+  "bridges": {
+   "England (UK HPI, Apr-91 18.3 / Jan-95 17.6)": 1.0397727272727273,
+   "United Kingdom (UK HPI, Apr-91 20.1 / Jan-95 19.6)": 1.0255102040816326,
+   "North West sensitivity (assumed 0.93 - unverified, see notes)": 0.93
+  }
+ },
+ "indexation_grid": [
+  {
+   "bridge": "England (UK HPI, Apr-91 18.3 / Jan-95 17.6)",
+   "bridge_factor": 1.03977,
+   "new_build_premium_removed": 0.0,
+   "factor_total": 0.28393,
+   "indicative_1991_value": 143524,
+   "band": "F"
+  },
+  {
+   "bridge": "England (UK HPI, Apr-91 18.3 / Jan-95 17.6)",
+   "bridge_factor": 1.03977,
+   "new_build_premium_removed": 0.1,
+   "factor_total": 0.25554,
+   "indicative_1991_value": 129172,
+   "band": "F"
+  },
+  {
+   "bridge": "England (UK HPI, Apr-91 18.3 / Jan-95 17.6)",
+   "bridge_factor": 1.03977,
+   "new_build_premium_removed": 0.15,
+   "factor_total": 0.24134,
+   "indicative_1991_value": 121996,
+   "band": "F"
+  },
+  {
+   "bridge": "United Kingdom (UK HPI, Apr-91 20.1 / Jan-95 19.6)",
+   "bridge_factor": 1.02551,
+   "new_build_premium_removed": 0.0,
+   "factor_total": 0.28003,
+   "indicative_1991_value": 141555,
+   "band": "F"
+  },
+  {
+   "bridge": "United Kingdom (UK HPI, Apr-91 20.1 / Jan-95 19.6)",
+   "bridge_factor": 1.02551,
+   "new_build_premium_removed": 0.1,
+   "factor_total": 0.25203,
+   "indicative_1991_value": 127400,
+   "band": "F"
+  },
+  {
+   "bridge": "United Kingdom (UK HPI, Apr-91 20.1 / Jan-95 19.6)",
+   "bridge_factor": 1.02551,
+   "new_build_premium_removed": 0.15,
+   "factor_total": 0.23803,
+   "indicative_1991_value": 120322,
+   "band": "F"
+  },
+  {
+   "bridge": "North West sensitivity (assumed 0.93 - unverified, see notes)",
+   "bridge_factor": 0.93,
+   "new_build_premium_removed": 0.0,
+   "factor_total": 0.25395,
+   "indicative_1991_value": 128372,
+   "band": "F"
+  },
+  {
+   "bridge": "North West sensitivity (assumed 0.93 - unverified, see notes)",
+   "bridge_factor": 0.93,
+   "new_build_premium_removed": 0.1,
+   "factor_total": 0.22856,
+   "indicative_1991_value": 115535,
+   "band": "E"
+  },
+  {
+   "bridge": "North West sensitivity (assumed 0.93 - unverified, see notes)",
+   "bridge_factor": 0.93,
+   "new_build_premium_removed": 0.15,
+   "factor_total": 0.21586,
+   "indicative_1991_value": 109116,
+   "band": "E"
+  }
+ ],
+ "break_even_2020_price_for_band_E": {
+  "England (UK HPI, Apr-91 18.3 / Jan-95 17.6)": 422642,
+  "United Kingdom (UK HPI, Apr-91 20.1 / Jan-95 19.6)": 428520,
+  "North West sensitivity (assumed 0.93 - unverified, see notes)": 472529
+ },
+ "street": [
+  {
+   "no": "1",
+   "address": "1 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "C",
+   "band_effective": "1 June 2020",
+   "improvement_indicator": "No",
+   "epc_type": "Semi-detached house",
+   "epc_area_m2": 64.0,
+   "epc_area_sqft": 689,
+   "epc_date": "30 October 2019",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8601-7430-6129-1770-5976",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/d49d9213-9c30-43d7-f8ad-6278f9063b8f",
+   "sales": [
+    {
+     "date": "2020-01-13",
+     "price": 154000,
+     "type": "S",
+     "new": "Y",
+     "cat": "B"
+    }
+   ],
+   "first_price": 154000,
+   "first_date": "2020-01-13",
+   "first_new": "Y",
+   "first_cat": "B",
+   "first_price_adj_jun2020": 154966,
+   "first_price_psf": 224.0,
+   "first_price_adj_psf": 225.0,
+   "indicative_1991_uk_bridge": 43396
+  },
+  {
+   "no": "2",
+   "address": "2 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "G",
+   "band_effective": "25 September 2020",
+   "improvement_indicator": "Yes",
+   "epc_type": "Detached house",
+   "epc_area_m2": 165.0,
+   "epc_area_sqft": 1776,
+   "epc_date": "22 July 2020",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8607-0426-7732-4527-7303",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/bac0cf35-9154-9bf8-0180-1c5cd38fedc1",
+   "sales": [
+    {
+     "date": "2020-09-25",
+     "price": 605000,
+     "type": "D",
+     "new": "Y",
+     "cat": "A"
+    },
+    {
+     "date": "2024-08-21",
+     "price": 775000,
+     "type": "D",
+     "new": "N",
+     "cat": "A"
+    }
+   ],
+   "first_price": 605000,
+   "first_date": "2020-09-25",
+   "first_new": "Y",
+   "first_cat": "A",
+   "first_price_adj_jun2020": 571508,
+   "first_price_psf": 341.0,
+   "first_price_adj_psf": 322.0,
+   "indicative_1991_uk_bridge": 160041
+  },
+  {
+   "no": "3",
+   "address": "3 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "C",
+   "band_effective": "1 October 2020",
+   "improvement_indicator": "No",
+   "epc_type": "Semi-detached house",
+   "epc_area_m2": 64.0,
+   "epc_area_sqft": 689,
+   "epc_date": "30 October 2019",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/7708-1915-7320-6871-4934",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/76694013-0048-685e-9e05-4177a0e78cda",
+   "sales": [
+    {
+     "date": "2020-01-13",
+     "price": 154000,
+     "type": "S",
+     "new": "Y",
+     "cat": "B"
+    }
+   ],
+   "first_price": 154000,
+   "first_date": "2020-01-13",
+   "first_new": "Y",
+   "first_cat": "B",
+   "first_price_adj_jun2020": 154966,
+   "first_price_psf": 224.0,
+   "first_price_adj_psf": 225.0,
+   "indicative_1991_uk_bridge": 43396
+  },
+  {
+   "no": "4",
+   "address": "4 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "G",
+   "band_effective": "27 March 2020",
+   "improvement_indicator": "No",
+   "epc_type": "Detached house",
+   "epc_area_m2": 164.0,
+   "epc_area_sqft": 1765,
+   "epc_date": "12 March 2020",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8608-1426-7732-8597-4703",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/3d2a1bd1-5977-3750-09bc-f5774d16c296",
+   "sales": [
+    {
+     "date": "2020-03-27",
+     "price": 699995,
+     "type": "D",
+     "new": "Y",
+     "cat": "A"
+    }
+   ],
+   "first_price": 699995,
+   "first_date": "2020-03-27",
+   "first_new": "Y",
+   "first_cat": "A",
+   "first_price_adj_jun2020": 701745,
+   "first_price_psf": 397.0,
+   "first_price_adj_psf": 398.0,
+   "indicative_1991_uk_bridge": 196512
+  },
+  {
+   "no": "5",
+   "address": "5 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "C",
+   "band_effective": "8 December 2019",
+   "improvement_indicator": "No",
+   "epc_type": "Semi-detached house",
+   "epc_area_m2": 70.0,
+   "epc_area_sqft": 753,
+   "epc_date": "1 November 2019",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9169-3879-7597-9401-7635",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/9f0fcafc-4689-917c-e1ef-238e7840aeda",
+   "sales": [
+    {
+     "date": "2019-12-20",
+     "price": 191750,
+     "type": "S",
+     "new": "Y",
+     "cat": "B"
+    }
+   ],
+   "first_price": 191750,
+   "first_date": "2019-12-20",
+   "first_new": "Y",
+   "first_cat": "B",
+   "first_price_adj_jun2020": 191035,
+   "first_price_psf": 255.0,
+   "first_price_adj_psf": 254.0,
+   "indicative_1991_uk_bridge": 53496
+  },
+  {
+   "no": "6",
+   "address": "6 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "F",
+   "band_effective": "11 January 2020",
+   "improvement_indicator": "No",
+   "epc_type": "Detached house",
+   "epc_area_m2": 120.0,
+   "epc_area_sqft": 1292,
+   "epc_date": "26 March 2020",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2068-7098-7307-6390-8234",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/671d45e4-4182-b27d-1aa4-0194cc41117d",
+   "sales": [
+    {
+     "date": "2020-06-26",
+     "price": 505495,
+     "type": "D",
+     "new": "Y",
+     "cat": "A"
+    }
+   ],
+   "first_price": 505495,
+   "first_date": "2020-06-26",
+   "first_new": "Y",
+   "first_cat": "A",
+   "first_price_adj_jun2020": 505495,
+   "first_price_psf": 391.0,
+   "first_price_adj_psf": 391.0,
+   "indicative_1991_uk_bridge": 141555
+  },
+  {
+   "no": "7",
+   "address": "7 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "C",
+   "band_effective": "16 January 2020",
+   "improvement_indicator": "No",
+   "epc_type": "Semi-detached house",
+   "epc_area_m2": 70.0,
+   "epc_area_sqft": 753,
+   "epc_date": "5 November 2019",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/9869-3875-7597-9401-6615",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/263ad2a9-a2a3-c4d5-c483-4082480af16d",
+   "sales": [
+    {
+     "date": "2020-01-13",
+     "price": 191750,
+     "type": "S",
+     "new": "Y",
+     "cat": "B"
+    }
+   ],
+   "first_price": 191750,
+   "first_date": "2020-01-13",
+   "first_new": "Y",
+   "first_cat": "B",
+   "first_price_adj_jun2020": 192953,
+   "first_price_psf": 255.0,
+   "first_price_adj_psf": 256.0,
+   "indicative_1991_uk_bridge": 54033
+  },
+  {
+   "no": "8",
+   "address": "8 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "F",
+   "band_effective": "31 August 2020",
+   "improvement_indicator": "No",
+   "epc_type": "Detached house",
+   "epc_area_m2": 148.0,
+   "epc_area_sqft": 1593,
+   "epc_date": "20 July 2020",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/2808-5056-7383-6070-4204",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/22faea9c-0709-1105-f5e4-e962ce16ca2f",
+   "sales": [
+    {
+     "date": "2020-08-14",
+     "price": 599995,
+     "type": "D",
+     "new": "Y",
+     "cat": "A"
+    }
+   ],
+   "first_price": 599995,
+   "first_date": "2020-08-14",
+   "first_new": "Y",
+   "first_cat": "A",
+   "first_price_adj_jun2020": 581857,
+   "first_price_psf": 377.0,
+   "first_price_adj_psf": 365.0,
+   "indicative_1991_uk_bridge": 162939
+  },
+  {
+   "no": "9",
+   "address": "9 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "F",
+   "band_effective": "16 December 2019",
+   "improvement_indicator": "Yes",
+   "epc_type": "Detached house",
+   "epc_area_m2": 121.0,
+   "epc_area_sqft": 1302,
+   "epc_date": "5 December 2019",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0758-9956-7382-6571-4914",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/4e5b8d47-725c-d616-0ac8-8dd3e9d3399f",
+   "sales": [
+    {
+     "date": "2019-12-16",
+     "price": 514995,
+     "type": "D",
+     "new": "Y",
+     "cat": "A"
+    }
+   ],
+   "first_price": 514995,
+   "first_date": "2019-12-16",
+   "first_new": "Y",
+   "first_cat": "A",
+   "first_price_adj_jun2020": 513076,
+   "first_price_psf": 396.0,
+   "first_price_adj_psf": 394.0,
+   "indicative_1991_uk_bridge": 143678
+  },
+  {
+   "no": "10",
+   "address": "10 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "G",
+   "band_effective": "28 August 2020",
+   "improvement_indicator": "No",
+   "epc_type": "Detached house",
+   "epc_area_m2": 164.0,
+   "epc_area_sqft": 1765,
+   "epc_date": "3 August 2020",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0878-6056-7388-6870-4224",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/7671cee8-7ba6-b0f4-dae3-5875f2708340",
+   "sales": [
+    {
+     "date": "2020-08-28",
+     "price": 714995,
+     "type": "D",
+     "new": "Y",
+     "cat": "A"
+    }
+   ],
+   "first_price": 714995,
+   "first_date": "2020-08-28",
+   "first_new": "Y",
+   "first_cat": "A",
+   "first_price_adj_jun2020": 693381,
+   "first_price_psf": 405.0,
+   "first_price_adj_psf": 393.0,
+   "indicative_1991_uk_bridge": 194170
+  },
+  {
+   "no": "11",
+   "address": "11 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "G",
+   "band_effective": "23 July 2020",
+   "improvement_indicator": "No",
+   "epc_type": "Detached house",
+   "epc_area_m2": 168.0,
+   "epc_area_sqft": 1808,
+   "epc_date": "12 March 2020",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/8530-7437-6580-3752-6296",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/a232502d-8796-5292-2cc8-e2fa7978cd2f",
+   "sales": [
+    {
+     "date": "2020-06-05",
+     "price": 674995,
+     "type": "D",
+     "new": "Y",
+     "cat": "A"
+    }
+   ],
+   "first_price": 674995,
+   "first_date": "2020-06-05",
+   "first_new": "Y",
+   "first_cat": "A",
+   "first_price_adj_jun2020": 674995,
+   "first_price_psf": 373.0,
+   "first_price_adj_psf": 373.0,
+   "indicative_1991_uk_bridge": 189021
+  },
+  {
+   "no": "12",
+   "address": "12 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "E",
+   "band_effective": "26 June 2026",
+   "improvement_indicator": "No",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 131.0,
+   "epc_area_sqft": 1410,
+   "epc_date": "21 May 2026",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/0310-3919-8650-2726-3241",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/f9fbb8c9-dc50-40b2-a426-227b4c94c1a1",
+   "sales": [
+    {
+     "date": "2025-03-20",
+     "price": 482500,
+     "type": "O",
+     "new": "N",
+     "cat": "B"
+    },
+    {
+     "date": "2025-03-20",
+     "price": 610000,
+     "type": "O",
+     "new": "N",
+     "cat": "B"
+    }
+   ],
+   "first_price": 482500,
+   "first_date": "2025-03-20",
+   "first_new": "N",
+   "first_cat": "B",
+   "first_price_adj_jun2020": 366097,
+   "first_price_psf": 342.0,
+   "first_price_adj_psf": 260.0,
+   "indicative_1991_uk_bridge": 102519
+  },
+  {
+   "no": "14",
+   "address": "14 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "E",
+   "band_effective": "7 October 2026",
+   "improvement_indicator": "No",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 131.0,
+   "epc_area_sqft": 1410,
+   "epc_date": "21 May 2026",
+   "epc_url": "https://find-energy-certificate.service.gov.uk/energy-certificate/1736-9735-1600-0119-2222",
+   "voa_url": "https://www.tax.service.gov.uk/check-council-tax-band/property/f17af4fe-8cc1-4e1c-9750-58a90d082f2b",
+   "sales": [
+    {
+     "date": "2021-03-15",
+     "price": 167000,
+     "type": "O",
+     "new": "N",
+     "cat": "B"
+    }
+   ],
+   "first_price": 167000,
+   "first_date": "2021-03-15",
+   "first_new": "N",
+   "first_cat": "B",
+   "first_price_adj_jun2020": 154124,
+   "first_price_psf": 118.0,
+   "first_price_adj_psf": 109.0,
+   "indicative_1991_uk_bridge": 43160
+  }
+ ],
+ "scheme_relativity": {
+  "note": "Elan new-build detached houses, first (new-build, category A) sales, indexed to June 2020 on UK HPI Cheshire East detached.",
+  "highest_F_adj": 581857,
+  "lowest_G_adj": 571508,
+  "implied_FG_boundary_jun2020": 576682,
+  "boundary_range": [
+   571508,
+   581857
+  ],
+  "implied_ratio_1991_per_2020": 0.27745,
+  "implied_ratio_range": [
+   0.27498,
+   0.27996
+  ],
+  "implied_EF_threshold_jun2020": 432512,
+  "implied_EF_threshold_range": [
+   428631,
+   436393
+  ],
+  "subject_implied_1991": 140249,
+  "subject_margin_over_EF_threshold_pct": 16.9,
+  "overlap_note": "Where highest F price exceeds lowest G price, size/spec (not price alone) drove the VOA's split; the boundary is a range not a point."
+ },
+ "rate_bracket": {
+  "largest_F_house": [
+   "8",
+   148.0
+  ],
+  "smallest_G_house": [
+   "4",
+   164.0
+  ],
+  "max_rate_per_m2_implied_by_F": 1081,
+  "min_rate_per_m2_implied_by_G": 976,
+  "subject_value_at_min_rate": 117073,
+  "subject_value_at_max_rate": 129730,
+  "caveat": "Assumes value is proportional to floor area. In practice smaller houses command a higher rate per m2, so the true subject value sits towards (or above) the upper figure."
+ },
+ "area_summary": {
+  "dwellings_compiled": 3987,
+  "detached_with_epc": 848,
+  "band_counts_detached_100_145m2": {
+   "F": 138,
+   "E": 117,
+   "G": 24,
+   "D": 14,
+   "C": 1
+  },
+  "band_counts_detached_100_145m2_newbuild2015plus": {
+   "F": 19,
+   "E": 8,
+   "G": 2
+  },
+  "band_by_size_newbuild": [
+   {
+    "address": "29 Arlington Crescent, Wilmslow, SK9 6BH",
+    "band": "F",
+    "epc_area_m2": 92.0,
+    "first_sale_price": 356500.0,
+    "first_sale_date": "2016-04-22"
+   },
+   {
+    "address": "1 Cumber Lane, Wilmslow, SK9 6DX",
+    "band": "F",
+    "epc_area_m2": 93.0,
+    "first_sale_price": 445000.0,
+    "first_sale_date": "2023-11-22"
+   },
+   {
+    "address": "72A Chapel Lane, Wilmslow, SK9 5JH",
+    "band": "E",
+    "epc_area_m2": 94.0,
+    "first_sale_price": 415000.0,
+    "first_sale_date": "2018-08-13"
+   },
+   {
+    "address": "43 Fulshaw Park South, Wilmslow, SK9 1QP",
+    "band": "G",
+    "epc_area_m2": 96.0,
+    "first_sale_price": 620000.0,
+    "first_sale_date": "2019-05-24"
+   },
+   {
+    "address": "45 Chesham Road, Wilmslow, SK9 6EZ",
+    "band": "G",
+    "epc_area_m2": 99.0,
+    "first_sale_price": 600000.0,
+    "first_sale_date": "2024-09-30"
+   },
+   {
+    "address": "50 Buckingham Road, Wilmslow, SK9 5LB",
+    "band": "F",
+    "epc_area_m2": 99.0,
+    "first_sale_price": 315000.0,
+    "first_sale_date": "2010-09-29"
+   },
+   {
+    "address": "Buttercup Cottage, 60C Knutsford Road, Alderley Edge, SK9 7SF",
+    "band": "E",
+    "epc_area_m2": 107.0,
+    "first_sale_price": NaN,
+    "first_sale_date": ""
+   },
+   {
+    "address": "Acresfield, Carr Lane, Alderley Edge, SK9 7SL",
+    "band": "E",
+    "epc_area_m2": 113.0,
+    "first_sale_price": NaN,
+    "first_sale_date": ""
+   },
+   {
+    "address": "1 South Oak Lane, Wilmslow, SK9 6AR",
+    "band": "E",
+    "epc_area_m2": 116.0,
+    "first_sale_price": 150000.0,
+    "first_sale_date": "2002-12-04"
+   },
+   {
+    "address": "32 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "F",
+    "epc_area_m2": 117.0,
+    "first_sale_price": 709995.0,
+    "first_sale_date": "2024-10-11"
+   },
+   {
+    "address": "9 Riflemans Close, Wilmslow, SK9 6DU",
+    "band": "F",
+    "epc_area_m2": 121.0,
+    "first_sale_price": 514995.0,
+    "first_sale_date": "2019-12-16"
+   },
+   {
+    "address": "15 Links Road, Wilmslow, SK9 6HQ",
+    "band": "F",
+    "epc_area_m2": 121.0,
+    "first_sale_price": 650000.0,
+    "first_sale_date": "2020-12-09"
+   },
+   {
+    "address": "25 Sunnybank Drive, Wilmslow, SK9 6DY",
+    "band": "F",
+    "epc_area_m2": 123.0,
+    "first_sale_price": 375000.0,
+    "first_sale_date": "2004-05-18"
+   },
+   {
+    "address": "27 Sunnybank Drive, Wilmslow, SK9 6DY",
+    "band": "F",
+    "epc_area_m2": 123.0,
+    "first_sale_price": 750000.0,
+    "first_sale_date": "2021-01-28"
+   },
+   {
+    "address": "94 Wingfield Avenue, Wilmslow, SK9 6AL",
+    "band": "E",
+    "epc_area_m2": 123.0,
+    "first_sale_price": 248000.0,
+    "first_sale_date": "2007-11-30"
+   },
+   {
+    "address": "The Studio, 44B Knutsford Road, Alderley Edge, SK9 7SF",
+    "band": "F",
+    "epc_area_m2": 124.0,
+    "first_sale_price": NaN,
+    "first_sale_date": ""
+   },
+   {
+    "address": "18 Beech Grove, Wilmslow, SK9 5EU",
+    "band": "E",
+    "epc_area_m2": 125.0,
+    "first_sale_price": 230000.0,
+    "first_sale_date": "2003-02-26"
+   },
+   {
+    "address": "12 Riflemans Close, Wilmslow, SK9 6DU",
+    "band": "E",
+    "epc_area_m2": 131.0,
+    "first_sale_price": 482500.0,
+    "first_sale_date": "2025-03-20"
+   },
+   {
+    "address": "14 Riflemans Close, Wilmslow, SK9 6DU",
+    "band": "E",
+    "epc_area_m2": 131.0,
+    "first_sale_price": 167000.0,
+    "first_sale_date": "2021-03-15"
+   },
+   {
+    "address": "72 Chapel Lane, Wilmslow, SK9 5JH",
+    "band": "F",
+    "epc_area_m2": 135.0,
+    "first_sale_price": 320000.0,
+    "first_sale_date": "2019-10-21"
+   },
+   {
+    "address": "10 Clifton Drive, Wilmslow, SK9 6JW",
+    "band": "F",
+    "epc_area_m2": 139.0,
+    "first_sale_price": 480000.0,
+    "first_sale_date": "2017-10-31"
+   },
+   {
+    "address": "106 Moor Lane, Wilmslow, SK9 6BX",
+    "band": "F",
+    "epc_area_m2": 139.0,
+    "first_sale_price": 560996.0,
+    "first_sale_date": "2019-12-05"
+   },
+   {
+    "address": "104 Moor Lane, Wilmslow, SK9 6BX",
+    "band": "F",
+    "epc_area_m2": 139.0,
+    "first_sale_price": 560996.0,
+    "first_sale_date": "2019-11-14"
+   },
+   {
+    "address": "12 Priory Road, Wilmslow, SK9 5PS",
+    "band": "G",
+    "epc_area_m2": 140.0,
+    "first_sale_price": 540000.0,
+    "first_sale_date": "2013-04-19"
+   },
+   {
+    "address": "5C Chapel Lane, Wilmslow, SK9 5HZ",
+    "band": "F",
+    "epc_area_m2": 140.0,
+    "first_sale_price": 663000.0,
+    "first_sale_date": "2019-09-06"
+   },
+   {
+    "address": "9 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "F",
+    "epc_area_m2": 142.0,
+    "first_sale_price": 844995.0,
+    "first_sale_date": "2025-01-10"
+   },
+   {
+    "address": "10 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "F",
+    "epc_area_m2": 142.0,
+    "first_sale_price": 864995.0,
+    "first_sale_date": "2024-12-12"
+   },
+   {
+    "address": "30 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "F",
+    "epc_area_m2": 142.0,
+    "first_sale_price": 847995.0,
+    "first_sale_date": "2025-01-24"
+   },
+   {
+    "address": "13 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "F",
+    "epc_area_m2": 142.0,
+    "first_sale_price": 849995.0,
+    "first_sale_date": "2024-10-04"
+   },
+   {
+    "address": "1 Ashdene Road, Wilmslow, SK9 6LH",
+    "band": "F",
+    "epc_area_m2": 142.0,
+    "first_sale_price": 410000.0,
+    "first_sale_date": "2013-09-06"
+   },
+   {
+    "address": "4 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "F",
+    "epc_area_m2": 142.0,
+    "first_sale_price": 899995.0,
+    "first_sale_date": "2025-07-04"
+   },
+   {
+    "address": "22 Princess Road, Wilmslow, SK9 6LD",
+    "band": "E",
+    "epc_area_m2": 142.0,
+    "first_sale_price": 200000.0,
+    "first_sale_date": "2017-04-27"
+   },
+   {
+    "address": "11 College Close, Wilmslow, SK9 5PY",
+    "band": "G",
+    "epc_area_m2": 142.0,
+    "first_sale_price": 173500.0,
+    "first_sale_date": "1999-05-28"
+   },
+   {
+    "address": "9 Beechfield Avenue, Wilmslow, SK9 6LX",
+    "band": "F",
+    "epc_area_m2": 144.0,
+    "first_sale_price": 100000.0,
+    "first_sale_date": "1995-05-31"
+   },
+   {
+    "address": "9 Ashdene Road, Wilmslow, SK9 6LH",
+    "band": "F",
+    "epc_area_m2": 144.0,
+    "first_sale_price": 570000.0,
+    "first_sale_date": "2020-09-04"
+   },
+   {
+    "address": "81A Gravel Lane, Wilmslow, SK9 6LS",
+    "band": "E",
+    "epc_area_m2": 146.0,
+    "first_sale_price": 217000.0,
+    "first_sale_date": "2015-07-17"
+   },
+   {
+    "address": "Allium Lodge, 14 Beech Lane, Wilmslow, SK9 5ER",
+    "band": "F",
+    "epc_area_m2": 146.0,
+    "first_sale_price": 755000.0,
+    "first_sale_date": "2025-07-25"
+   },
+   {
+    "address": "12 Links Road, Wilmslow, SK9 6HQ",
+    "band": "F",
+    "epc_area_m2": 147.0,
+    "first_sale_price": 550000.0,
+    "first_sale_date": "2023-12-05"
+   },
+   {
+    "address": "19 Green Villa Park, Wilmslow, SK9 6EJ",
+    "band": "G",
+    "epc_area_m2": 147.0,
+    "first_sale_price": 430000.0,
+    "first_sale_date": "2008-10-17"
+   },
+   {
+    "address": "36 Sunnybank Drive, Wilmslow, SK9 6DY",
+    "band": "E",
+    "epc_area_m2": 148.0,
+    "first_sale_price": 901000.0,
+    "first_sale_date": "2022-06-15"
+   },
+   {
+    "address": "8 Riflemans Close, Wilmslow, SK9 6DU",
+    "band": "F",
+    "epc_area_m2": 148.0,
+    "first_sale_price": 599995.0,
+    "first_sale_date": "2020-08-14"
+   },
+   {
+    "address": "76C Knutsford Road, Wilmslow, SK9 6JD",
+    "band": "F",
+    "epc_area_m2": 149.0,
+    "first_sale_price": 100000.0,
+    "first_sale_date": "2020-08-28"
+   },
+   {
+    "address": "11 Edgeway, Wilmslow, SK9 1NH",
+    "band": "G",
+    "epc_area_m2": 149.0,
+    "first_sale_price": 755000.0,
+    "first_sale_date": "2019-03-06"
+   },
+   {
+    "address": "7 Church Road, Wilmslow, SK9 6HH",
+    "band": "F",
+    "epc_area_m2": 150.0,
+    "first_sale_price": 470000.0,
+    "first_sale_date": "2018-04-19"
+   },
+   {
+    "address": "4 Riflemans Close, Wilmslow, SK9 6DU",
+    "band": "G",
+    "epc_area_m2": 164.0,
+    "first_sale_price": 699995.0,
+    "first_sale_date": "2020-03-27"
+   },
+   {
+    "address": "10 Riflemans Close, Wilmslow, SK9 6DU",
+    "band": "G",
+    "epc_area_m2": 164.0,
+    "first_sale_price": 714995.0,
+    "first_sale_date": "2020-08-28"
+   },
+   {
+    "address": "2 Riflemans Close, Wilmslow, SK9 6DU",
+    "band": "G",
+    "epc_area_m2": 165.0,
+    "first_sale_price": 605000.0,
+    "first_sale_date": "2020-09-25"
+   },
+   {
+    "address": "11 Riflemans Close, Wilmslow, SK9 6DU",
+    "band": "G",
+    "epc_area_m2": 168.0,
+    "first_sale_price": 674995.0,
+    "first_sale_date": "2020-06-05"
+   },
+   {
+    "address": "5 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "G",
+    "epc_area_m2": 176.0,
+    "first_sale_price": 949995.0,
+    "first_sale_date": "2025-03-19"
+   },
+   {
+    "address": "7 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "G",
+    "epc_area_m2": 176.0,
+    "first_sale_price": 954995.0,
+    "first_sale_date": "2025-05-08"
+   },
+   {
+    "address": "11 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 186.0,
+    "first_sale_price": 769950.0,
+    "first_sale_date": "2019-05-20"
+   },
+   {
+    "address": "13 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 186.0,
+    "first_sale_price": 799995.0,
+    "first_sale_date": "2019-05-31"
+   },
+   {
+    "address": "5 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 187.0,
+    "first_sale_price": 799995.0,
+    "first_sale_date": "2019-06-28"
+   },
+   {
+    "address": "102 Moor Lane, Wilmslow, SK9 6BX",
+    "band": "G",
+    "epc_area_m2": 187.0,
+    "first_sale_price": 749995.0,
+    "first_sale_date": "2019-12-17"
+   },
+   {
+    "address": "8 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 187.0,
+    "first_sale_price": 799995.0,
+    "first_sale_date": "2018-12-20"
+   },
+   {
+    "address": "1 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "G",
+    "epc_area_m2": 193.0,
+    "first_sale_price": 1124995.0,
+    "first_sale_date": "2024-09-20"
+   },
+   {
+    "address": "3 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 203.0,
+    "first_sale_price": 799995.0,
+    "first_sale_date": "2019-01-10"
+   },
+   {
+    "address": "6 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 203.0,
+    "first_sale_price": 824995.0,
+    "first_sale_date": "2018-11-02"
+   },
+   {
+    "address": "4 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 204.0,
+    "first_sale_price": 849995.0,
+    "first_sale_date": "2018-07-27"
+   },
+   {
+    "address": "2 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 204.0,
+    "first_sale_price": 874995.0,
+    "first_sale_date": "2019-03-08"
+   },
+   {
+    "address": "7 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 204.0,
+    "first_sale_price": 693315.0,
+    "first_sale_date": "2018-10-23"
+   },
+   {
+    "address": "9 Yates Grove, Wilmslow, SK9 6GJ",
+    "band": "G",
+    "epc_area_m2": 204.0,
+    "first_sale_price": 849995.0,
+    "first_sale_date": "2018-09-28"
+   },
+   {
+    "address": "11 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "G",
+    "epc_area_m2": 204.0,
+    "first_sale_price": 1224995.0,
+    "first_sale_date": "2025-01-24"
+   },
+   {
+    "address": "3 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "G",
+    "epc_area_m2": 258.0,
+    "first_sale_price": 1449995.0,
+    "first_sale_date": "2024-12-19"
+   },
+   {
+    "address": "8 Newmarket Avenue, Wilmslow, SK9 1GD",
+    "band": "G",
+    "epc_area_m2": 258.0,
+    "first_sale_price": 1449995.0,
+    "first_sale_date": "2025-05-15"
+   },
+   {
+    "address": "10 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 280.0,
+    "first_sale_price": 1750000.0,
+    "first_sale_date": "2025-11-03"
+   },
+   {
+    "address": "12 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 280.0,
+    "first_sale_price": 1845000.0,
+    "first_sale_date": "2024-08-15"
+   },
+   {
+    "address": "7 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 280.0,
+    "first_sale_price": 1700000.0,
+    "first_sale_date": "2025-11-11"
+   },
+   {
+    "address": "6 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 280.0,
+    "first_sale_price": 1800000.0,
+    "first_sale_date": "2025-10-24"
+   },
+   {
+    "address": "2 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 280.0,
+    "first_sale_price": 1850000.0,
+    "first_sale_date": "2025-05-30"
+   },
+   {
+    "address": "13 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 280.0,
+    "first_sale_price": 1875000.0,
+    "first_sale_date": "2025-07-08"
+   },
+   {
+    "address": "5 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 280.0,
+    "first_sale_price": 1845000.0,
+    "first_sale_date": "2024-07-18"
+   },
+   {
+    "address": "8 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 280.0,
+    "first_sale_price": 1725000.0,
+    "first_sale_date": "2025-09-26"
+   },
+   {
+    "address": "3 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 281.0,
+    "first_sale_price": 1800000.0,
+    "first_sale_date": "2025-08-18"
+   },
+   {
+    "address": "1 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 301.0,
+    "first_sale_price": 1900000.0,
+    "first_sale_date": "2024-10-09"
+   },
+   {
+    "address": "14 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 301.0,
+    "first_sale_price": 1850000.0,
+    "first_sale_date": "2025-07-15"
+   },
+   {
+    "address": "4 Lowood Place, Wilmslow, SK9 6GN",
+    "band": "G",
+    "epc_area_m2": 301.0,
+    "first_sale_price": 1900000.0,
+    "first_sale_date": "2024-10-31"
+   }
+  ]
+ },
+ "resale_relativity": {
+  "subject_price_jun2020": 505495,
+  "bandE_count": 79,
+  "bandE_median_adj": 437455.0,
+  "bandE_max_adj": 858715.0,
+  "bandE_at_or_above_subject": [
+   {
+    "address": "18 Beech Grove, Wilmslow, SK9 5EU",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 125.0,
+    "last_sale_date": "2022-02-21",
+    "last_sale_price": 650000.0,
+    "last_sale_adj_jun2020": 567865.0
+   },
+   {
+    "address": "16 Croft Road, Wilmslow, SK9 6JJ",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 121.0,
+    "last_sale_date": "2022-01-28",
+    "last_sale_price": 650000.0,
+    "last_sale_adj_jun2020": 563568.0
+   },
+   {
+    "address": "19 Meadow Way, Wilmslow, SK9 6JL",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 114.0,
+    "last_sale_date": "2023-01-20",
+    "last_sale_price": 635000.0,
+    "last_sale_adj_jun2020": 509270.0
+   },
+   {
+    "address": "7 Chatsworth Road, Wilmslow, SK9 6EE",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 131.0,
+    "last_sale_date": "2019-01-11",
+    "last_sale_price": 505000.0,
+    "last_sale_adj_jun2020": 507531.0
+   },
+   {
+    "address": "21 Chapel Lane, Wilmslow, SK9 5HZ",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 114.0,
+    "last_sale_date": "2021-03-26",
+    "last_sale_price": 590000.0,
+    "last_sale_adj_jun2020": 544511.0
+   },
+   {
+    "address": "36 Sunnybank Drive, Wilmslow, SK9 6DY",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 148.0,
+    "last_sale_date": "2022-06-15",
+    "last_sale_price": 901000.0,
+    "last_sale_adj_jun2020": 761435.0
+   },
+   {
+    "address": "33 St John'S Road, Wilmslow, SK9 6HJ",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 136.0,
+    "last_sale_date": "2020-08-28",
+    "last_sale_price": 750000.0,
+    "last_sale_adj_jun2020": 727328.0
+   },
+   {
+    "address": "17 Church Road, Wilmslow, SK9 6HH",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 99.0,
+    "last_sale_date": "2022-06-27",
+    "last_sale_price": 630000.0,
+    "last_sale_adj_jun2020": 532413.0
+   },
+   {
+    "address": "24 Meadow Way, Wilmslow, SK9 6JL",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 143.0,
+    "last_sale_date": "2019-12-20",
+    "last_sale_price": 650000.0,
+    "last_sale_adj_jun2020": 647578.0
+   },
+   {
+    "address": "70 Buckingham Road, Wilmslow, SK9 5LB",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 140.0,
+    "last_sale_date": "2021-02-24",
+    "last_sale_price": 600000.0,
+    "last_sale_adj_jun2020": 554378.0
+   },
+   {
+    "address": "28 Arlington Crescent, Wilmslow, SK9 6BJ",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 199.0,
+    "last_sale_date": "2021-07-09",
+    "last_sale_price": 700000.0,
+    "last_sale_adj_jun2020": 643070.0
+   },
+   {
+    "address": "13 Eden Close, Wilmslow, SK9 6BG",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 200.0,
+    "last_sale_date": "2021-02-05",
+    "last_sale_price": 738500.0,
+    "last_sale_adj_jun2020": 682347.0
+   },
+   {
+    "address": "45 Wingfield Avenue, Wilmslow, SK9 6AJ",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 202.0,
+    "last_sale_date": "2021-03-08",
+    "last_sale_price": 590000.0,
+    "last_sale_adj_jun2020": 544511.0
+   },
+   {
+    "address": "63 Knutsford Road, Alderley Edge, SK9 7SH",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 144.0,
+    "last_sale_date": "2021-06-03",
+    "last_sale_price": 950000.0,
+    "last_sale_adj_jun2020": 850335.0
+   },
+   {
+    "address": "12 Regent Bank, Wilmslow, SK9 6LE",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 177.0,
+    "last_sale_date": "2021-11-15",
+    "last_sale_price": 736000.0,
+    "last_sale_adj_jun2020": 645812.0
+   },
+   {
+    "address": "79 Knutsford Road, Alderley Edge, SK9 7SH",
+    "band": "E",
+    "epc_type": "Detached house",
+    "epc_area_m2": 175.0,
+    "last_sale_date": "2023-10-09",
+    "last_sale_price": 1075000.0,
+    "last_sale_adj_jun2020": 858715.0
+   }
+  ],
+  "bandF_count": 79,
+  "bandF_median_adj": 581857.0
+ },
+ "adverse_newbuild": [
+  {
+   "address": "106 Moor Lane, Wilmslow, SK9 6BX",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 139.0,
+   "era": "built c.2019 (HMLR new-build sale)",
+   "dist_m": 221,
+   "first_sale_date": "2019-12-05",
+   "first_sale_price": 560996.0,
+   "band_effective": "22 November 2019"
+  },
+  {
+   "address": "104 Moor Lane, Wilmslow, SK9 6BX",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 139.0,
+   "era": "built c.2019 (HMLR new-build sale)",
+   "dist_m": 221,
+   "first_sale_date": "2019-11-14",
+   "first_sale_price": 560996.0,
+   "band_effective": "8 November 2019"
+  },
+  {
+   "address": "9 Beechfield Avenue, Wilmslow, SK9 6LX",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 144.0,
+   "era": "built c.2026 (VOA list entry date)",
+   "dist_m": 321,
+   "first_sale_date": "1995-05-31",
+   "first_sale_price": 100000.0,
+   "band_effective": "16 October 2026"
+  },
+  {
+   "address": "25 Sunnybank Drive, Wilmslow, SK9 6DY",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 123.0,
+   "era": "built c.2021 (VOA list entry date)",
+   "dist_m": 433,
+   "first_sale_date": "2004-05-18",
+   "first_sale_price": 375000.0,
+   "band_effective": "11 January 2021"
+  },
+  {
+   "address": "27 Sunnybank Drive, Wilmslow, SK9 6DY",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 123.0,
+   "era": "built c.2021 (VOA list entry date)",
+   "dist_m": 433,
+   "first_sale_date": "2021-01-28",
+   "first_sale_price": 750000.0,
+   "band_effective": "28 January 2021"
+  },
+  {
+   "address": "10 Clifton Drive, Wilmslow, SK9 6JW",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 139.0,
+   "era": "built c.2019 (VOA list entry date)",
+   "dist_m": 553,
+   "first_sale_date": "2017-10-31",
+   "first_sale_price": 480000.0,
+   "band_effective": "4 May 2019"
+  },
+  {
+   "address": "19 Green Villa Park, Wilmslow, SK9 6EJ",
+   "band": "G",
+   "epc_type": "Detached house",
+   "epc_area_m2": 147.0,
+   "era": "built c.2022 (VOA list entry date)",
+   "dist_m": 586,
+   "first_sale_date": "2008-10-17",
+   "first_sale_price": 430000.0,
+   "band_effective": "20 November 2022"
+  },
+  {
+   "address": "9 Ashdene Road, Wilmslow, SK9 6LH",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 144.0,
+   "era": "built c.2020 (VOA list entry date)",
+   "dist_m": 718,
+   "first_sale_date": "2020-09-04",
+   "first_sale_price": 570000.0,
+   "band_effective": "16 December 2020"
+  },
+  {
+   "address": "1 Ashdene Road, Wilmslow, SK9 6LH",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 142.0,
+   "era": "built c.2020 (VOA list entry date)",
+   "dist_m": 718,
+   "first_sale_date": "2013-09-06",
+   "first_sale_price": 410000.0,
+   "band_effective": "8 November 2020"
+  },
+  {
+   "address": "7 Church Road, Wilmslow, SK9 6HH",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 150.0,
+   "era": "built c.2020 (VOA list entry date)",
+   "dist_m": 751,
+   "first_sale_date": "2018-04-19",
+   "first_sale_price": 470000.0,
+   "band_effective": "16 August 2020"
+  },
+  {
+   "address": "76C Knutsford Road, Wilmslow, SK9 6JD",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 149.0,
+   "era": "built c.2023 (VOA list entry date)",
+   "dist_m": 754,
+   "first_sale_date": "2020-08-28",
+   "first_sale_price": 100000.0,
+   "band_effective": "19 May 2023"
+  },
+  {
+   "address": "15 Links Road, Wilmslow, SK9 6HQ",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 121.0,
+   "era": "built c.2026 (VOA list entry date)",
+   "dist_m": 867,
+   "first_sale_date": "2020-12-09",
+   "first_sale_price": 650000.0,
+   "band_effective": "5 March 2026"
+  },
+  {
+   "address": "12 Links Road, Wilmslow, SK9 6HQ",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 147.0,
+   "era": "built c.2024 (VOA list entry date)",
+   "dist_m": 867,
+   "first_sale_date": "2023-12-05",
+   "first_sale_price": 550000.0,
+   "band_effective": "24 December 2024"
+  },
+  {
+   "address": "72 Chapel Lane, Wilmslow, SK9 5JH",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 135.0,
+   "era": "built c.2023 (VOA list entry date)",
+   "dist_m": 890,
+   "first_sale_date": "2019-10-21",
+   "first_sale_price": 320000.0,
+   "band_effective": "22 March 2023"
+  },
+  {
+   "address": "5C Chapel Lane, Wilmslow, SK9 5HZ",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 140.0,
+   "era": "built c.2019 (VOA list entry date)",
+   "dist_m": 1143,
+   "first_sale_date": "2019-09-06",
+   "first_sale_price": 663000.0,
+   "band_effective": "30 August 2019"
+  },
+  {
+   "address": "The Studio, 44B Knutsford Road, Alderley Edge, SK9 7SF",
+   "band": "F",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 124.0,
+   "era": "built c.2018 (VOA list entry date)",
+   "dist_m": 1160,
+   "first_sale_date": null,
+   "first_sale_price": null,
+   "band_effective": "24 April 2018"
+  },
+  {
+   "address": "4 Newmarket Avenue, Wilmslow, SK9 1GD",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 142.0,
+   "era": "built c.2025 (HMLR new-build sale)",
+   "dist_m": 1242,
+   "first_sale_date": "2025-07-04",
+   "first_sale_price": 899995.0,
+   "band_effective": "4 July 2025"
+  },
+  {
+   "address": "32 Newmarket Avenue, Wilmslow, SK9 1GD",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 117.0,
+   "era": "built c.2024 (HMLR new-build sale)",
+   "dist_m": 1242,
+   "first_sale_date": "2024-10-11",
+   "first_sale_price": 709995.0,
+   "band_effective": "11 October 2024"
+  },
+  {
+   "address": "10 Newmarket Avenue, Wilmslow, SK9 1GD",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 142.0,
+   "era": "built c.2024 (HMLR new-build sale)",
+   "dist_m": 1242,
+   "first_sale_date": "2024-12-12",
+   "first_sale_price": 864995.0,
+   "band_effective": "12 February 2025"
+  },
+  {
+   "address": "13 Newmarket Avenue, Wilmslow, SK9 1GD",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 142.0,
+   "era": "built c.2024 (HMLR new-build sale)",
+   "dist_m": 1242,
+   "first_sale_date": "2024-10-04",
+   "first_sale_price": 849995.0,
+   "band_effective": "4 October 2024"
+  },
+  {
+   "address": "9 Newmarket Avenue, Wilmslow, SK9 1GD",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 142.0,
+   "era": "built c.2025 (HMLR new-build sale)",
+   "dist_m": 1242,
+   "first_sale_date": "2025-01-10",
+   "first_sale_price": 844995.0,
+   "band_effective": "23 January 2025"
+  },
+  {
+   "address": "30 Newmarket Avenue, Wilmslow, SK9 1GD",
+   "band": "F",
+   "epc_type": "Detached house",
+   "epc_area_m2": 142.0,
+   "era": "built c.2025 (HMLR new-build sale)",
+   "dist_m": 1242,
+   "first_sale_date": "2025-01-24",
+   "first_sale_price": 847995.0,
+   "band_effective": "24 January 2025"
+  },
+  {
+   "address": "Allium Lodge, 14 Beech Lane, Wilmslow, SK9 5ER",
+   "band": "F",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 146.0,
+   "era": "built c.2021 (VOA list entry date)",
+   "dist_m": 1252,
+   "first_sale_date": "2025-07-25",
+   "first_sale_price": 755000.0,
+   "band_effective": "28 October 2021"
+  },
+  {
+   "address": "12 Priory Road, Wilmslow, SK9 5PS",
+   "band": "G",
+   "epc_type": "Detached house",
+   "epc_area_m2": 140.0,
+   "era": "built c.2016 (VOA list entry date)",
+   "dist_m": 1341,
+   "first_sale_date": "2013-04-19",
+   "first_sale_price": 540000.0,
+   "band_effective": "18 July 2016"
+  },
+  {
+   "address": "11 College Close, Wilmslow, SK9 5PY",
+   "band": "G",
+   "epc_type": "Detached house",
+   "epc_area_m2": 142.0,
+   "era": "built c.2023 (VOA list entry date)",
+   "dist_m": 1376,
+   "first_sale_date": "1999-05-28",
+   "first_sale_price": 173500.0,
+   "band_effective": "25 January 2023"
+  },
+  {
+   "address": "11 Edgeway, Wilmslow, SK9 1NH",
+   "band": "G",
+   "epc_type": "Detached house",
+   "epc_area_m2": 149.0,
+   "era": "built c.2020 (VOA list entry date)",
+   "dist_m": 1601,
+   "first_sale_date": "2019-03-06",
+   "first_sale_price": 755000.0,
+   "band_effective": "11 May 2020"
+  }
+ ],
+ "lowband_newbuild": [
+  {
+   "address": "12 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "E",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 131.0,
+   "era": "built c.2026 (VOA list entry date)",
+   "dist_m": 0,
+   "first_sale_date": "2025-03-20",
+   "first_sale_price": 482500.0,
+   "band_effective": "26 June 2026"
+  },
+  {
+   "address": "14 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "E",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 131.0,
+   "era": "built c.2026 (VOA list entry date)",
+   "dist_m": 0,
+   "first_sale_date": "2021-03-15",
+   "first_sale_price": 167000.0,
+   "band_effective": "7 October 2026"
+  },
+  {
+   "address": "81A Gravel Lane, Wilmslow, SK9 6LS",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 146.0,
+   "era": "built c.2016 (VOA list entry date)",
+   "dist_m": 392,
+   "first_sale_date": "2015-07-17",
+   "first_sale_price": 217000.0,
+   "band_effective": "10 October 2016"
+  },
+  {
+   "address": "36 Sunnybank Drive, Wilmslow, SK9 6DY",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 148.0,
+   "era": "built c.2022 (VOA list entry date)",
+   "dist_m": 433,
+   "first_sale_date": "2022-06-15",
+   "first_sale_price": 901000.0,
+   "band_effective": "7 August 2022"
+  },
+  {
+   "address": "94 Wingfield Avenue, Wilmslow, SK9 6AL",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 123.0,
+   "era": "built c.2022 (VOA list entry date)",
+   "dist_m": 612,
+   "first_sale_date": "2007-11-30",
+   "first_sale_price": 248000.0,
+   "band_effective": "30 August 2022"
+  },
+  {
+   "address": "1 South Oak Lane, Wilmslow, SK9 6AR",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 116.0,
+   "era": "built c.2021 (VOA list entry date)",
+   "dist_m": 725,
+   "first_sale_date": "2002-12-04",
+   "first_sale_price": 150000.0,
+   "band_effective": "28 November 2021"
+  },
+  {
+   "address": "22 Princess Road, Wilmslow, SK9 6LD",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 142.0,
+   "era": "built c.2018 (VOA list entry date)",
+   "dist_m": 797,
+   "first_sale_date": "2017-04-27",
+   "first_sale_price": 200000.0,
+   "band_effective": "24 May 2018"
+  },
+  {
+   "address": "Buttercup Cottage, 60C Knutsford Road, Alderley Edge, SK9 7SF",
+   "band": "E",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 107.0,
+   "era": "built c.2024 (VOA list entry date)",
+   "dist_m": 1160,
+   "first_sale_date": null,
+   "first_sale_price": null,
+   "band_effective": "27 September 2024"
+  },
+  {
+   "address": "18 Beech Grove, Wilmslow, SK9 5EU",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 125.0,
+   "era": "built c.2020 (VOA list entry date)",
+   "dist_m": 1280,
+   "first_sale_date": "2003-02-26",
+   "first_sale_price": 230000.0,
+   "band_effective": "25 October 2020"
+  },
+  {
+   "address": "Acresfield, Carr Lane, Alderley Edge, SK9 7SL",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 113.0,
+   "era": "built c.2022 (VOA list entry date)",
+   "dist_m": 1467,
+   "first_sale_date": null,
+   "first_sale_price": null,
+   "band_effective": "27 March 2022"
+  }
+ ],
+ "larger_or_more_valuable_in_lower_band": [
+  {
+   "address": "14 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "E",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 131.0,
+   "era": "built c.2026 (VOA list entry date)",
+   "dist_m": 0,
+   "last_sale_date": "2021-03-15",
+   "last_sale_price": 167000.0,
+   "last_sale_category": "B",
+   "last_sale_adj_jun2020": 154124.0,
+   "band_effective": "7 October 2026",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "12 Riflemans Close, Wilmslow, SK9 6DU",
+   "band": "E",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 131.0,
+   "era": "built c.2026 (VOA list entry date)",
+   "dist_m": 0,
+   "last_sale_date": "2025-03-20",
+   "last_sale_price": 610000.0,
+   "last_sale_category": "B",
+   "last_sale_adj_jun2020": 462838.0,
+   "band_effective": "26 June 2026",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "81A Gravel Lane, Wilmslow, SK9 6LS",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 146.0,
+   "era": "built c.2016 (VOA list entry date)",
+   "dist_m": 392,
+   "last_sale_date": "2015-07-17",
+   "last_sale_price": 217000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 259752.0,
+   "band_effective": "10 October 2016",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "13 Eden Close, Wilmslow, SK9 6BG",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 200.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 420,
+   "last_sale_date": "2021-02-05",
+   "last_sale_price": 738500.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 682347.0,
+   "band_effective": null,
+   "improvement_indicator": null
+  },
+  {
+   "address": "36 Sunnybank Drive, Wilmslow, SK9 6DY",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 148.0,
+   "era": "built c.2022 (VOA list entry date)",
+   "dist_m": 433,
+   "last_sale_date": "2022-06-15",
+   "last_sale_price": 901000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 761435.0,
+   "band_effective": "7 August 2022",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "5 Capesthorne Road, Wilmslow, SK9 6LU",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 176.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 438,
+   "last_sale_date": "2026-03-13",
+   "last_sale_price": 720500.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 545133.0,
+   "band_effective": null,
+   "improvement_indicator": null
+  },
+  {
+   "address": "16 Croft Road, Wilmslow, SK9 6JJ",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 121.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 483,
+   "last_sale_date": "2022-01-28",
+   "last_sale_price": 650000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 563568.0,
+   "band_effective": "1 April 1993",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "22 Rostherne Road, Wilmslow, SK9 6JE",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 147.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 545,
+   "last_sale_date": "2026-02-04",
+   "last_sale_price": 822000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 627254.0,
+   "band_effective": "1 April 1993",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "6 Clifton Drive, Wilmslow, SK9 6JW",
+   "band": "E",
+   "epc_type": "Detached bungalow",
+   "epc_area_m2": 133.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 553,
+   "last_sale_date": "2025-03-21",
+   "last_sale_price": 705000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 534920.0,
+   "band_effective": "1 April 1993",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "24 Meadow Way, Wilmslow, SK9 6JL",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 143.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 570,
+   "last_sale_date": "2019-12-20",
+   "last_sale_price": 650000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 647578.0,
+   "band_effective": "1 April 1993",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "45 Wingfield Avenue, Wilmslow, SK9 6AJ",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 202.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 579,
+   "last_sale_date": "2021-03-08",
+   "last_sale_price": 590000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 544511.0,
+   "band_effective": null,
+   "improvement_indicator": null
+  },
+  {
+   "address": "94 Wingfield Avenue, Wilmslow, SK9 6AL",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 123.0,
+   "era": "built c.2022 (VOA list entry date)",
+   "dist_m": 612,
+   "last_sale_date": "2021-09-29",
+   "last_sale_price": 450000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 418192.0,
+   "band_effective": "30 August 2022",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "5 Church Road, Wilmslow, SK9 6HH",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 136.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 751,
+   "last_sale_date": "2025-11-07",
+   "last_sale_price": 815000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 598562.0,
+   "band_effective": "1 April 1993",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "22 Princess Road, Wilmslow, SK9 6LD",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 142.0,
+   "era": "built c.2018 (VOA list entry date)",
+   "dist_m": 797,
+   "last_sale_date": "2021-09-20",
+   "last_sale_price": 489950.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 455319.0,
+   "band_effective": "24 May 2018",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "18 St John'S Road, Wilmslow, SK9 6HJ",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 176.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 846,
+   "last_sale_date": "2024-05-24",
+   "last_sale_price": 887000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 708540.0,
+   "band_effective": null,
+   "improvement_indicator": null
+  },
+  {
+   "address": "33 St John'S Road, Wilmslow, SK9 6HJ",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 136.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 846,
+   "last_sale_date": "2020-08-28",
+   "last_sale_price": 750000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 727328.0,
+   "band_effective": "1 April 1993",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "12 Regent Bank, Wilmslow, SK9 6LE",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 177.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 851,
+   "last_sale_date": "2021-11-15",
+   "last_sale_price": 736000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 645812.0,
+   "band_effective": null,
+   "improvement_indicator": null
+  },
+  {
+   "address": "70 Buckingham Road, Wilmslow, SK9 5LB",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 140.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 875,
+   "last_sale_date": "2021-02-24",
+   "last_sale_price": 600000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 554378.0,
+   "band_effective": "1 April 1993",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "63 Knutsford Road, Alderley Edge, SK9 7SH",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 144.0,
+   "era": "pre-1994 / unknown",
+   "dist_m": 1267,
+   "last_sale_date": "2021-06-03",
+   "last_sale_price": 950000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 850335.0,
+   "band_effective": "1 April 1993",
+   "improvement_indicator": "No"
+  },
+  {
+   "address": "18 Beech Grove, Wilmslow, SK9 5EU",
+   "band": "E",
+   "epc_type": "Detached house",
+   "epc_area_m2": 125.0,
+   "era": "built c.2020 (VOA list entry date)",
+   "dist_m": 1280,
+   "last_sale_date": "2022-02-21",
+   "last_sale_price": 650000.0,
+   "last_sale_category": "A",
+   "last_sale_adj_jun2020": 567865.0,
+   "band_effective": "25 October 2020",
+   "improvement_indicator": "No"
+  }
+ ]
+}
