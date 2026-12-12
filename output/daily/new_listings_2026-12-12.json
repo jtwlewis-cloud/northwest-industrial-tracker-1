@@ -1,0 +1,285 @@
+{
+ "sweep_date": "2026-12-12",
+ "sweep_time": "05:11",
+ "compared_with": "2026-12-11 05:11",
+ "run_id": 33,
+ "baseline_run_id": 32,
+ "new_count": 2,
+ "new_sqft": 12593.0,
+ "returned_count": 4,
+ "removed_count": 7,
+ "removed_sqft": 546799.0,
+ "new_existing_sqft": 15572.0,
+ "new_pipeline_sqft": 256145.0,
+ "new": [
+  {
+   "property_id": "NW-01231",
+   "name": "Unit 5 Canalside",
+   "postcode": "CH3 9BD",
+   "town": "Tattenhall",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 8453.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a376,077 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-5-canalside-tattenhall-road-tattenhall-chester-ch3-9bd/"
+  },
+  {
+   "property_id": "NW-01232",
+   "name": "Unit 3 The Forge, Bedford Street, Parr Industrial Estate, St Helens, Merseyside",
+   "postcode": "WA9 1PN",
+   "town": "St Helens",
+   "county": "Merseyside",
+   "submarket": "St Helens",
+   "max_sqft": 4140.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "New Build",
+   "tenure": "Leasehold",
+   "terms": "On application",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/the-forge-bedford-street-st-helens-merseyside/"
+  }
+ ],
+ "returned": [
+  {
+   "property_id": "NW-00217",
+   "name": "Crewe 145 Indurent",
+   "postcode": "CW2 5PG",
+   "town": "Crewe",
+   "county": "Cheshire",
+   "submarket": "Crewe",
+   "max_sqft": 143000.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/crewe-145-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
+  },
+  {
+   "property_id": "NW-00478",
+   "name": "Secure Open Storage, Leigh Trading Estate, Leigh, Greater Manchester",
+   "postcode": "WN7 3BD",
+   "town": "Leigh",
+   "county": "Greater Manchester",
+   "submarket": "Wigan",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/secure-open-storage-leigh-trading-estate-leigh-greater-manchester/"
+  },
+  {
+   "property_id": "NW-01161",
+   "name": "Unit 2B Gateway",
+   "postcode": "CH5 2RA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 113145.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-2b-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
+  },
+  {
+   "property_id": "NW-01183",
+   "name": "Unit 7",
+   "postcode": "CH5 2QD",
+   "town": "Sandycroft",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 2979.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "\u00a38.50 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-7-engineer-park-sandycroft-deeside-ch5-2qd/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-01169",
+   "name": "Unit 4 Gateway",
+   "postcode": "CH5 2RA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 491247.0,
+   "size_band": "Over 250,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-4-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
+  },
+  {
+   "property_id": "NW-00288",
+   "name": "Unit 9 Mouldsworth Hall",
+   "postcode": "CH3 8AR",
+   "town": "Mouldsworth",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 20408.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-9-mouldsworth-hall-smithy-lane-mouldsworth-chester-cheshire-ch3-8ar/"
+  },
+  {
+   "property_id": "NW-00367",
+   "name": "Bahama Road, Haydock, Merseyside",
+   "postcode": "WA11 9XB",
+   "town": "Haydock",
+   "county": "Merseyside",
+   "submarket": "Haydock / St Helens (M6 J23)",
+   "max_sqft": 13251.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold, Freehold",
+   "terms": "\u00a373,500",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/1-bahama-road-st-helens-merseyside/"
+  },
+  {
+   "property_id": "NW-00632",
+   "name": "Manchester Road, Ashton-Under-Lyne, Greater Manchester, OL7 0DA",
+   "postcode": "OL7 0DA",
+   "town": "",
+   "county": "Greater Manchester",
+   "submarket": "Tameside",
+   "max_sqft": 10746.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "On application",
+   "agents": [
+    "CPP (Commercial Property Partners)"
+   ],
+   "url": "https://www.commercialpropertypartners.co.uk/properties/manchester-road-ashton-under-lyne-greater-manchester"
+  },
+  {
+   "property_id": "NW-01153",
+   "name": "Unit 1b Wrexham Midpoint",
+   "postcode": "LL13 7TF",
+   "town": "Wrexham",
+   "county": "North Wales",
+   "submarket": "Wrexham Industrial Estate",
+   "max_sqft": 6697.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a340,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-1b-wrexham-midpoint-dolydd-road-wrexham-wrexham-ll13-7tf/"
+  },
+  {
+   "property_id": "NW-01179",
+   "name": "Unit 6",
+   "postcode": "CH5 2QD",
+   "town": "Sandycroft",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 2916.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "\u00a38.50 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-6-engineer-park-sandycroft-deeside-ch5-2qd/"
+  },
+  {
+   "property_id": "NW-00291",
+   "name": "Unit 9d Valley Business Park",
+   "postcode": "CH41 7ED",
+   "town": "Birkenhead",
+   "county": "Merseyside",
+   "submarket": "Birkenhead",
+   "max_sqft": 1534.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "\u00a316,874 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-9d-valley-business-park-m53-valley-road-birkenhead-wirral-ch41-7ed/"
+  }
+ ],
+ "new_joint_agents": [],
+ "by_county": {
+  "Cheshire": 2,
+  "Merseyside": 1,
+  "Greater Manchester": 1,
+  "North Wales": 2
+ },
+ "by_agent": {
+  "Legat Owen": 4,
+  "B8 Real Estate": 2
+ },
+ "newly_covered_sources": [],
+ "sources_not_ok": [
+  {
+   "agent": "CBRE",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Williams Sillitoe",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "agent": "Colliers",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
+  }
+ ],
+ "total_available": 989,
+ "total_available_sqft": 46127218.0
+}
