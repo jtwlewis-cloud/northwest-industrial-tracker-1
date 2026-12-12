@@ -97,6 +97,8 @@ LOG = [
   "Successful", "No. 9 is a Brandon Special with a c.150 sq ft extension (consistent with VOA improvement indicator Yes)", "Owner statement; extension size not verified"),
  ("Indexation", "HMLR PPD repeat sales (survey cache, 327 postcodes)", "Detached, cat. A, first sale 1995-2000, second 2017-23", "11_Research_Scripts/repeat_sales.py",
   "Successful", "Local/CE-index growth: median 1.149 (n=92); 1.107 with VOA indicator No (n=15)", "Improvements between sales bias local growth upwards; small filtered sample"),
+ ("Comparables", "HMLR PPD / VOA / EPC - Moorfield Drive SK9 6DL (owner suggestion)", "Moorfield Drive", "survey cache; area_comparables_compiled.csv",
+  "Successful", "15 dwellings: 11 E, 3 F, 1 G. E with EPC: Nos 1 (125 m2), 3 (112), 9 (115), 10 (166). 1995 sales: No. 8 (E) £106,000; No. 11 (F) £116,500", "Post-1993 sales; most houses lack EPCs; build/extension history unverified"),
 ]
 
 GAPS = [
