@@ -99,6 +99,8 @@ LOG = [
   "Successful", "Local/CE-index growth: median 1.149 (n=92); 1.107 with VOA indicator No (n=15)", "Improvements between sales bias local growth upwards; small filtered sample"),
  ("Comparables", "HMLR PPD / VOA / EPC - Moorfield Drive SK9 6DL (owner suggestion)", "Moorfield Drive", "survey cache; area_comparables_compiled.csv",
   "Successful", "15 dwellings: 11 E, 3 F, 1 G. E with EPC: Nos 1 (125 m2), 3 (112), 9 (115), 10 (166). 1995 sales: No. 8 (E) £106,000; No. 11 (F) £116,500", "Post-1993 sales; most houses lack EPCs; build/extension history unverified"),
+ ("Comparables", "Rightmove house-prices pages, Moorfield Drive (Zoopla not reachable from research environment)", "SK9 6DL", "https://www.rightmove.co.uk/house-prices/sk9-6dl.html",
+  "Successful", "Archived listing details: Nos 1, 3, 12 four-bed detached with garages; No. 9 four-bed link-detached; No. 3 marketed 1,601 sq ft; No. 4 six-bed", "Agent marketing, not verified; sold prices are HMLR data already held"),
 ]
 
 GAPS = [
