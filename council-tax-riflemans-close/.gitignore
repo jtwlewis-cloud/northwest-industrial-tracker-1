@@ -1,1 +1,4 @@
 __pycache__/
+
+# control-town PPD downloads (reproducible: 11_Research_Scripts/fetch_town_ppd.py)
+08_Supporting_Evidence/land_registry/control_towns/

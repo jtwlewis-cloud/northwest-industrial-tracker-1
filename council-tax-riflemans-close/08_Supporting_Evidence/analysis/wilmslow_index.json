@@ -1,0 +1,47 @@
+{
+ "period": "2009 to 2022 (year-on-year changes 2010-2022)",
+ "repeat_sales_pairs": {
+  "all": 9725,
+  "detached": 2883
+ },
+ "cumulative_growth_pct": {
+  "wilmslow_repeat_all": 74.5,
+  "wilmslow_repeat_detached": 94.3,
+  "cheshire_east_all": 61.0,
+  "cheshire_east_detached": 63.6
+ },
+ "annual_average_growth_pct": {
+  "wilmslow_repeat_all": 4.37,
+  "wilmslow_repeat_detached": 5.24,
+  "cheshire_east_all": 3.73,
+  "cheshire_east_detached": 3.86
+ },
+ "long_run_1995_2020": {
+  "wilmslow_repeat_detached": 4.944,
+  "cheshire_east_detached": 3.955,
+  "excess_factor": 1.25,
+  "control_town_check": "Same method gives Macclesfield/Crewe at or below the CE HPI (mean factor 0.922), so the method does not overstate growth; Wilmslow's excess is not a method artefact. No further adjustment applied."
+ },
+ "notes": [
+  "PPD category A (standard market) sales only; town = WILMSLOW as recorded by HMLR (includes some surrounding addresses with a Wilmslow postal town).",
+  "Repeat-sales pairs exclude new-build second sales, changes of property type, holds under 6 months and implied growth over +/-50% a year.",
+  "Repeat sales include the effect of improvements/extensions between sales, which biases growth slightly upwards.",
+  "Annual figures compare calendar-year averages, not December-to-December."
+ ],
+ "control_towns_same_method": {
+  "macclesfield": {
+   "cum_all_pct": 62.4,
+   "cum_detached_pct": 70.7,
+   "detached_pairs": 5028,
+   "detached_1995_2020_vs_CE": 0.986,
+   "all_1995_2020_vs_CE": 0.947
+  },
+  "crewe": {
+   "cum_all_pct": 49.6,
+   "cum_detached_pct": 58.9,
+   "detached_pairs": 7314,
+   "detached_1995_2020_vs_CE": 0.858,
+   "all_1995_2020_vs_CE": 0.874
+  }
+ }
+}

@@ -12,6 +12,9 @@ for w in 0 1 2; do python3 area_survey.py "$CACHE" 1700 $w 3 & done; wait
 python3 compile_comparables.py "$CACHE" ../08_Supporting_Evidence/area_survey/area_comparables_compiled.csv
 python3 analysis.py ..
 python3 repeat_sales.py "$CACHE"
+python3 fetch_town_ppd.py WILMSLOW ../08_Supporting_Evidence/land_registry
+for t in MACCLESFIELD CREWE; do python3 fetch_town_ppd.py $t ../08_Supporting_Evidence/land_registry/control_towns; done
+python3 wilmslow_index.py 2010 2022
 python3 select_top5.py
 python3 build_map.py
 python3 build_xlsx.py

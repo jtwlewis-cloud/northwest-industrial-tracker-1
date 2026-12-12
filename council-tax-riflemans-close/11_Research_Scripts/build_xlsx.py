@@ -1,3 +1,4 @@
+import json
 """Build 02_Comparable_Evidence.xlsx (formula-driven) from the analysis outputs."""
 import os, json, csv
 import pandas as pd
@@ -430,4 +431,31 @@ order = ["Executive Summary", "Subject Property", "Immediate Development Banding
 wb._sheets = [wb[n] for n in order]
 for ws in wb.worksheets:
     ws.sheet_view.showGridLines = False if ws.title in ("Executive Summary",) else True
+# ================================================================ Wilmslow price index (owner request)
+wi = wb.create_sheet("Wilmslow HPI")
+title(wi, "Wilmslow house price growth 2010-2022, year on year (calendar-year averages)",
+      "Wilmslow: repeat-sales index built from HMLR Price Paid Data (town = Wilmslow, category A). Cheshire East: UK HPI. No official index exists below local-authority level.")
+wt = pd.read_csv(os.path.join(EV, "analysis", "wilmslow_index.csv"))
+hdrs = ["Year", "Wilmslow sales (all)", "Wilmslow sales (detached)", "Wilmslow detached YoY % (repeat sales)", "Cheshire East detached YoY % (UK HPI)",
+        "Wilmslow all types YoY % (repeat sales)", "Cheshire East all types YoY % (UK HPI)", "Wilmslow median detached £", "Wilmslow median all £"]
+header(wi, 5, hdrs, [8, 12, 12, 18, 18, 18, 18, 16, 14])
+for i, r in enumerate(wt.itertuples(), start=6):
+    vals = [r.year, r.wilmslow_sales_all, r.wilmslow_sales_detached, r.wilmslow_repeat_sales_detached_yoy_pct, r.cheshire_east_hpi_detached_yoy_pct,
+            r.wilmslow_repeat_sales_all_yoy_pct, r.cheshire_east_hpi_all_yoy_pct, r.wilmslow_median_detached, r.wilmslow_median_all]
+    for j, v in enumerate(vals, start=1):
+        c = wi.cell(row=i, column=j, value=v)
+        if j in (8, 9): c.number_format = '"£"#,##0'
+r0, r1 = 6, 5 + len(wt)
+wi.cell(row=r1 + 1, column=1, value="Compound").font = Font(bold=True)
+for j in (4, 5, 6, 7):
+    col = get_column_letter(j)
+    wi.cell(row=r1 + 1, column=j, value=f"=ROUND((EXP(SUMPRODUCT(LN(1+{col}{r0}:{col}{r1}/100)))-1)*100,1)").font = Font(bold=True)
+wjs = json.load(open(os.path.join(EV, "analysis", "wilmslow_index.json")))
+notes = [f"1995-2020: Wilmslow detached x{wjs['long_run_1995_2020']['wilmslow_repeat_detached']} vs Cheshire East detached x{wjs['long_run_1995_2020']['cheshire_east_detached']} (Wilmslow {wjs['long_run_1995_2020']['excess_factor']}x as much). Most of the gap arose 1995-2000.",
+         f"Control: same method gives Macclesfield {wjs['control_towns_same_method']['macclesfield']['detached_1995_2020_vs_CE']} and Crewe {wjs['control_towns_same_method']['crewe']['detached_1995_2020_vs_CE']} relative to the CE index - the method does not overstate growth.",
+         f"Repeat-sales pairs: {wjs['repeat_sales_pairs']['detached']:,} detached, {wjs['repeat_sales_pairs']['all']:,} all types. Medians are not mix-adjusted.",
+         "Script: 11_Research_Scripts/wilmslow_index.py; levels 1995-2024 in 08_Supporting_Evidence/analysis/wilmslow_index_levels_1995_2024.csv"]
+for k, t in enumerate(notes):
+    wi.cell(row=r1 + 3 + k, column=1, value=t).font = Font(italic=True, size=9)
+
 out = os.path.join(P, "02_Comparable_Evidence.xlsx"); wb.save(out); print("saved", out)
