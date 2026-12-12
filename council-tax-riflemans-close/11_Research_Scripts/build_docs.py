@@ -30,6 +30,9 @@ def saving(y, scen):
 TOT_A = sum(saving(y, "A") for y in YEARS); TOT_B = sum(saving(y, "B") for y in YEARS)
 gbp = lambda v: f"£{v:,.0f}"; gbp2 = lambda v: f"£{v:,.2f}"
 ASSESS = "WEAK"
+RS = json.load(open(os.path.join(EV, "analysis", "repeat_sales_summary.json")))
+NET = 480221; UKF = 0.28003; ENF = 0.28393
+EXA = RS["all_pairs"]["median_excess"]; EXN = RS["improvement_indicator_No"]["median_excess"]
 TODAY = "12 December 2026"
 same5 = [t for t in top5]
 n_adv = len(ADV); n_lnb = len(LNB)
@@ -130,16 +133,16 @@ def build_report():
     rich(d, [("Overall assessment: ", True), (f"{ASSESS}. ", True), ("The evidence does not reliably demonstrate that the subject's value at 1 April 1991 was £120,000 or less. "
              "On the balance of the evidence, Band F is more likely than not to be confirmed if challenged.", False)])
     for b in [
-        [("The subject is not a pre-1991 house. ", True), ("It is a 120 m2 (EPC) detached house built by Elan Homes in 2019-20, entered in the list at Band F from 11 January 2020 and sold new on 26 June 2020 for £505,495 (HMLR).", False)],
-        [("The single most comparable dwelling is in Band F. ", True), ("No. 9 Riflemans Close - same scheme, same developer, 121 m2, sold new in December 2019 for £514,995 - is Band F. No. 8 (148 m2) is also F; the four largest houses (164-168 m2) are G.", False)],
+        [("The subject is not a pre-1991 house. ", True), ("It is an Elan 'Southwold' 4-bed detached house built in 2019-20 - 1,283 sq ft including its integral garage, c.1,147 sq ft of living space - entered at Band F from 11 January 2020 and sold new on 26 June 2020 for £505,495 (HMLR); net of £25,274 developer incentives, £480,221.", False)],
+        [("The closest comparable is in Band F, but it is larger. ", True), ("No. 9 Riflemans Close (Elan 'Brandon Special', 1,298 sq ft living space plus detached garage - c.13% more than the subject) sold new in December 2019 for £514,995, the subject's own asking price, and is Band F. No. 8 (148 m2) is also F; the four largest houses (164-168 m2) are G.", False)],
         [("Lower-band evidence exists but is mixed in quality. ", True), (f"Nos 12 and 14 Riflemans Close are 131 m2 detached bungalows entered at Band E in 2026 (different type and builder). Across c.1.7 km, {n_lnb} detached dwellings of 100-150 m2 entered or re-entered the list since 2015 at Band D/E, against {n_adv} similar dwellings banded F/G (excluding Riflemans Close). Several Band E houses are larger, and some sold for more, than the subject.", False)],
-        [("Value cross-checks point to Band F. ", True), (f"Indexing the subject's own 2020 price back to April 1991 gives {gbp(UKB)}-{gbp(ENB)} (UK HPI; secondary evidence only). The VOA's own F/G split within the scheme implies an E/F boundary of about {gbp(SR['implied_EF_threshold_jun2020'])} in June 2020 new-build prices; the subject sold {SR['subject_margin_over_EF_threshold_pct']}% above that. Only scenarios combining an unverified North West 1991-95 adjustment with a new-build-premium deduction fall below £120,000.", False)],
+        [("Value cross-checks point to Band F on the gross price, but the boundary on the net price. ", True), (f"On the verified net price with a local-growth adjustment from HMLR repeat sales, the indexed figure is {gbp(NET*UKF/EXA)}-{gbp(NET*ENF/EXN)}. Indexing the subject's own 2020 price back to April 1991 gives {gbp(UKB)}-{gbp(ENB)} (UK HPI; secondary evidence only). The VOA's own F/G split within the scheme implies an E/F boundary of about {gbp(SR['implied_EF_threshold_jun2020'])} in June 2020 new-build prices; the subject sold {SR['subject_margin_over_EF_threshold_pct']}% above that. Only scenarios combining an unverified North West 1991-95 adjustment with a new-build-premium deduction fall below £120,000.", False)],
         [("No 1989-93 transactional evidence was obtainable ", True), ("from public sources; this gap cannot be closed without archive research or disclosure by the VOA.", False)],
         [("Procedure: ", True), ("the six-month windows for a formal proposal appear to have expired (unless the current taxpayer became liable within the last six months), so the route is a discretionary band review, with no right of appeal to the Valuation Tribunal.", False)],
         [("Financial stake: ", True), (f"{gbp2(SAVE_NOW)} a year at 2026/27 Wilmslow rates; if corrected back to the original entry date the refund to the current owner could be of the order of {gbp(TOT_A)} (part-estimated). Not guaranteed.", False)],
     ]: bl(d, b)
-    rich(d, [("Recommendation: ", True), ("do not submit yet. Obtain further evidence first (Section 14), in particular: confirmation of the subject's accommodation and that it is unaltered; the planning history and specification of the recently banded Band E houses relied on; and sale prices for Nos 12 and 14. "
-             "If that work confirms several genuinely new, similar-size detached houses in Band E nearby, a band review is a low-cost, low-risk option with a modest prospect of success.", False)])
+    rich(d, [("Recommendation: ", True), ("the owner-side evidence is now complete and the case is closer to the line than first assessed. Complete the planning-history checks on the Band E houses relied on, then submit the band review once, on the strongest evidence. "
+             "A band review is a low-cost, low-risk option with a modest prospect of success.", False)])
 
     d.add_heading("2. Purpose and scope", 1)
     p(d, "To test objectively whether the existing Band F assessment of 6 Riflemans Close is correct, i.e. whether its hypothetical open-market value at 1 April 1991, on the statutory assumptions, would have exceeded £120,000; "
@@ -151,12 +154,12 @@ def build_report():
         ["Type / tenure", "Detached house, freehold", "Verified (EPC, HMLR)"],
         ["Developer / scheme", "Elan Homes (agents' particulars for Nos 8 and others state 'built by Elan Homes in 2020'). Scheme name and consent not confirmed - Elan's Moor Lane schemes were marketed as 'The Larches' and 'Lindow Fields'; Cheshire East 16/1560M (Ned Yates Nurseries, 14 dwellings, Elan Homes) is a candidate", "Developer: reasonable assumption; scheme: unverified"],
         ["Completion", "c. late 2019 - early 2020 (band effective 11 Jan 2020; EPC 26 Mar 2020; sold new 26 Jun 2020)", "Verified (dates)"],
-        ["Floor area", "120 m2 / 1,292 sq ft EPC total floor area. No verified GIA; EPC area used consistently for all comparisons. Owner states the 120 m2 includes the integral garage; under SAP conventions an unheated integral garage is normally excluded, so the basis needs checking against the Elan floorplan (see Section 7)", "Verified (EPC measure); garage basis disputed"],
+        ["Floor area", "Brochure total area 1,283 sq ft (119.2 m2) INCLUDING the integral garage (5.25 m x 2.40 m = 12.6 m2 / 136 sq ft); living accommodation excluding garage c.1,147 sq ft (106.6 m2). EPC total floor area 120 m2 matches the brochure gross figure, so the EPC appears to include the garage", "Brochure (owner-supplied, Elan Lindow Fields p.17); garage deduction calculated"],
         ["EPC", "B (84), potential A (93)", "Verified"],
-        ["Bedrooms / bathrooms / storeys", "4 bedrooms (owner, Dec 2026); bathrooms not confirmed; two storeys assumed", "Bedrooms: owner-confirmed"],
-        ["Garage / parking / plot", "Integral garage (owner, Dec 2026); parking and plot not confirmed", "Garage: owner-confirmed"],
-        ["House type / floor plans", "Elan 'Southwold' 4-bed detached with integral single garage (reservation agreement). No floor plan or published floor area obtained (Elan website and portals blocked to this research; Cheshire East portal under maintenance)", "House type: owner document; floor plan unavailable"],
-        ["Purchase", "£505,495, 26 June 2020, new build, standard price paid (category A). Reservation 8 Dec 2019 (plot 9, Lindow Field): headline £514,995 reduced to £505,495; Elan to contribute up to £15,274 towards SDLT and up to £10,000 towards deposit; Help to Buy. Net effective price c.£480,221 if contributions paid in full", "Price verified (HMLR); incentives from owner-supplied reservation documents (amounts paid to be confirmed)"],
+        ["Bedrooms / bathrooms / storeys", "4 bedrooms; en-suite, family bathroom and ground-floor cloakroom; two storeys (brochure floor plan)", "Owner / brochure"],
+        ["Garage / parking / plot", "Integral single garage (5.25 m x 2.40 m); driveway; plot not confirmed", "Brochure / reservation agreement"],
+        ["House type / floor plans", "Elan 'Southwold' 4-bed detached with integral single garage, plot 9 Lindow Fields. Ground floor: lounge 5.70 x 3.52 m, kitchen/dining/family 5.51 x 3.48 m, utility, cloakroom, garage. First floor: four bedrooms (largest 3.82 x 3.16 m), en-suite, bathroom", "Brochure (owner-supplied)"],
+        ["Purchase", "£505,495, 26 June 2020, new build (HMLR category A). Headline £514,995 reduced to £505,495; completion statement shows 'Incentives from Sellers' £25,274 (SDLT £15,274 + deposit £10,000) and a Help to Buy equity loan of £101,099 (20%). Net effective price £480,221", "Price verified (HMLR); incentives verified (owner's completion statement)"],
         ["Alterations", "VOA improvement indicator 'No'; planning history not checked", "Partly verified"],
     ], widths=[4, 9.5, 3], size=8.5)
 
@@ -199,11 +202,11 @@ def build_report():
     rows = [["Address", "6 Riflemans Close"] + [t["address"].split(",")[0] for t in top5[:4]],
             ["Band", "F"] + [t["band"] for t in top5[:4]],
             ["Type", "Detached house"] + [t["epc_type"] for t in top5[:4]],
-            ["EPC m2", "120"] + [str(int(t["epc_area_m2"])) for t in top5[:4]],
+            ["EPC m2", "120 (gross incl. garage; c.107 living)"] + [str(int(t["epc_area_m2"])) for t in top5[:4]],
             ["Era", "Built 2019-20 (Elan)"] + [t["era"].replace(" (VOA list entry date)", "*") for t in top5[:4]],
             ["Distance", "-"] + [f'{t["dist_m"]} m' for t in top5[:4]],
             ["Latest HMLR sale", "£505,495 (Jun 2020, new)"] + [f'{gbp(t["last_sale_price"])} ({str(t["last_sale_date"])[:7]})' if t.get("last_sale_price") else "-" for t in top5[:4]],
-            ["Bedrooms / garage / plot", "4 bed; integral garage (owner)"] + ["Not verified"] * len(top5[:4])]
+            ["Bedrooms / garage / plot", "4 bed; integral garage"] + ["Not verified"] * len(top5[:4])]
     table(d, hdr, rows, size=8)
     p(d, "* era inferred from VOA list-entry date (unverified). Photographs, floor plans and sales particulars of comparables are not reproduced: they are third-party copyright and were not obtained; see Evidence Gaps.", size=8.5, italic=True)
     d.add_heading("6.4 Larger or more valuable dwellings in Band E (inconsistency evidence)", 2)
@@ -222,7 +225,7 @@ def build_report():
 
     d.add_heading("7. Analysis of banding consistency", 1)
     for t in [
-        [("Within the scheme the bandings are internally consistent. ", True), ("Houses of 120-121 m2 (Nos 6 and 9) and 148 m2 (No. 8) are F; 164-168 m2 houses are G. The subject sits at the bottom of the F group, with an identical-sized neighbour in F. A VOA caseworker will treat No. 9 as the primary comparable.", False)],
+        [("Within the scheme the bandings are consistent in price terms, less so in size terms. ", True), ("Houses of 120-121 m2 EPC (Nos 6 and 9) and 148 m2 (No. 8) are F; 164-168 m2 houses are G. But the EPC figures are not like-for-like: No. 6 (Southwold) is 1,283 sq ft including its integral garage, c.1,147 sq ft of living space; No. 9 (Brandon Special) is 1,298 sq ft of living space plus a detached garage - about 13% more accommodation. The subject is the smallest house in the private scheme. A VOA caseworker will still treat No. 9 as the primary comparable: both had the same £514,995 asking price.", False)],
         [("Same-street Band E evidence is a different product. ", True), ("Nos 12 and 14 are larger (131 m2) but are bungalows, not part of the Elan scheme, built six years later, and were banded only in 2026. GOV.UK guidance asks for the same type. Their E bandings may also be reviewed by the VOA if relied on.", False)],
         [("Recent new-build tone in the wider area favours F. ", True), (f"Of detached dwellings of 100-150 m2 entered or re-entered since 2015 within c.1.7 km, {n_adv} (excluding Riflemans Close) are F or G - including 104 and 106 Moor Lane (139 m2, sold new £560,996, F, 221 m away), 25 and 27 Sunnybank Drive (123 m2, F) and 15 Links Road (121 m2, F) - against {n_lnb} at D/E (including Nos 12 and 14).", False)],
         [("There are genuine anomalies. ", True), ("36 Sunnybank Drive (148 m2, Band E, entered 2022) sold for £901,000 in June 2022 while its 123 m2 neighbours Nos 25 and 27 are F; 22 Princess Road (142 m2, entered 2018) and 81A Gravel Lane (146 m2, entered 2016) are E. These support an argument that the tone for modern detached houses of this size is not uniformly F - but they are a minority and their build history is unverified.", False)],
@@ -241,19 +244,21 @@ def build_report():
            [("England", res["indices"]["bridges"]["England (UK HPI, Apr-91 18.3 / Jan-95 17.6)"]), ("United Kingdom", res["indices"]["bridges"]["United Kingdom (UK HPI, Apr-91 20.1 / Jan-95 19.6)"]), ("North West (assumed)", 0.93)]],
           size=8.5)
     p(d, f"Break-even: on the UK bridge the subject would fall into Band E only if its June 2020 value had been {gbp(BE)} or less (it sold for £505,495). Removing a new-build premium is arguable: reg 6 values the dwelling in its state at the relevant date (new), so the base case makes no deduction.", size=9.5)
-    p(d, f"Incentives sensitivity. The reservation documents show the £505,495 was itself a £9,500 reduction from the £514,995 headline, and that Elan offered up to £15,274 towards SDLT (the full standard SDLT) and up to £10,000 towards the deposit. If paid in full, the net effective price was c.£480,221 (-5.0%). Indexed on the same basis: England bridge {gbp(480221*0.28393)}, UK bridge {gbp(480221*0.28003)}, North West sensitivity {gbp(480221*128372/505495)} - all still Band F; the net price remains {480221/BE-1:.1%} above the UK-bridge break-even of {gbp(BE)}. Only the unverified North West bridge combined with a new-build deduction brings it into Band E. The VOA compares against other new-build prices that will also have carried incentives, so this narrows the margin rather than changing the conclusion. The identical £514,995 headline for No. 9 (121 m2, Band F) indicates it is very probably the same Southwold house type, which reinforces it as the closest comparable.", size=9.5)
+    p(d, f"Incentives (verified). The completion statement shows the £505,495 price (itself reduced from a £514,995 headline) was supported by 'Incentives from Sellers' of £25,274 - the full SDLT of £15,274 plus £10,000 towards the deposit. The net effective price was therefore £480,221 (-5.0%). Indexed on the same basis: England bridge {gbp(NET*ENF)}, UK bridge {gbp(NET*UKF)}, North West sensitivity {gbp(NET*128372/505495)} - all still Band F; the net price is {NET/BE-1:.1%} above the UK-bridge break-even of {gbp(BE)}. The VOA compares against other new-build prices that will also have carried incentives (No. 9's are unknown), so this narrows the margin rather than settling it.", size=9.5)
+    p(d, f"Local growth test (repeat sales). Method 1 assumes South Wilmslow detached houses moved in line with the Cheshire East detached index after 1995. HMLR repeat sales of the same detached houses in the survey area (first sale 1995-2000, second 2017-23, market sales, no new builds) show local growth exceeded the index by a median factor of {RS['all_pairs']['median_excess']:.3f} (n={RS['all_pairs']['n']}; interquartile {RS['all_pairs']['lower_quartile']:.2f}-{RS['all_pairs']['upper_quartile']:.2f}), or {RS['improvement_indicator_No']['median_excess']:.3f} (n={RS['improvement_indicator_No']['n']}) where the VOA records no improvements. Repeat sales over 20 years overstate pure price growth where houses were extended, so the lower figure is the safer one. Applying it: net price, UK bridge {gbp(NET*UKF/EXN)}; net price, England bridge {gbp(NET*ENF/EXN)}; using the all-pairs factor {gbp(NET*UKF/EXA)}-{gbp(NET*ENF/EXA)}. On the gross £505,495 the adjusted figures are {gbp(505495*UKF/EXA)}-{gbp(505495*ENF/EXN)}. On net price with a local adjustment the indicative 1991 value is therefore at the Band E/F boundary (£117,000-£123,000) rather than £20,000 above it. This remains index-based evidence, which the VOA says it does not use.", size=9.5)
     p(d, f"Method 2 - relativity implied by the VOA's own bandings. Indexed to June 2020, the dearest Band F new-build sale in the scheme (No. 8, {gbp(SR['highest_F_adj'])}) and the cheapest Band G (No. 2, {gbp(SR['lowest_G_adj'])}) bracket the £160,000 boundary, implying 1991 value / 2020 price of about {SR['implied_ratio_1991_per_2020']:.3f}. "
          f"That puts the E/F boundary at about {gbp(SR['implied_EF_threshold_jun2020'])} in June 2020 new-build prices; the subject (£505,495) is {SR['subject_margin_over_EF_threshold_pct']}% above it, equivalent to c.{gbp(SR['subject_implied_1991'])} in 1991. The overlap (a cheaper house in G than the dearest in F) shows size, not price alone, drove the split.", size=9.5)
     p(d, f"Method 3 - 1991 rate bracket. If the 148 m2 No. 8 is worth no more than £160,000 and the 164 m2 No. 4 more than £160,000, the implied 1991 rate lies between £{RB['min_rate_per_m2_implied_by_G']:,} and £{RB['max_rate_per_m2_implied_by_F']:,}/m2, giving the subject {gbp(RB['subject_value_at_min_rate'])}-{gbp(RB['subject_value_at_max_rate'])}. "
          "This straddles £120,000, but assumes value is strictly proportional to area; smaller houses normally carry a higher rate per m2, which pushes the subject towards the upper figure.", size=9.5)
-    p(d, f"Garage and floor-area basis. The owner states that the 120 m2 includes the integral garage. If so, the living area would be c.103 m2 (assuming a single integral garage of c.17 m2 - an assumption), and Method 3 applied to 103 m2 would give c.{gbp(RB['subject_value_at_min_rate']*103/120)}-{gbp(RB['subject_value_at_max_rate']*103/120)}. That adjustment is only valid if the comparables' areas are on a different basis, and the evidence points the other way: the EPCs for Nos 6, 8 and 9 are all on-construction SAP assessments by the same Elmhurst-accredited practice (Nos 6 and 8 by the same assessor), so whatever garage treatment applies to No. 6 applies equally to Nos 8 and 9. Within the scheme the comparison with No. 9 (121 m2, Band F) is like-for-like either way. SAP conventions normally exclude an unheated integral garage, which suggests the 120 m2 is living area only. Methods 1, 2 and 4 rest on price, not area, and are unaffected.", size=9.5)
+    p(d, f"Floor-area basis. The Elan brochure gives the Southwold as 1,283 sq ft (119.2 m2) including the 5.25 x 2.40 m integral garage, so the EPC 120 m2 is a gross figure and living space is c.106.6 m2. The Brandon Special (No. 9) is 1,298 sq ft (120.6 m2) of living space with a detached garage outside that figure. No. 8's agent quoted 1,593 sq ft with an integral garage against an EPC of 148 m2 (1,593 sq ft) by the same assessor as No. 6, suggesting No. 8 is also measured gross; Method 3 therefore compares gross with gross and is retained unchanged. On living area alone (106.6 m2), Method 3 would give {gbp(RB['subject_value_at_min_rate']*106.6/120)}-{gbp(RB['subject_value_at_max_rate']*106.6/120)}, but only if every comparator were measured net of garages, which is not established. Methods 1, 2 and 4 rest on price and are unaffected.", size=9.5)
     p(d, f"Method 4 - relative market positioning (post-1995 data; not qualifying evidence). Band E detached houses resold 2018-23 within the survey: median time-adjusted price {gbp(RR['bandE_median_adj'])} (n={RR['bandE_count']}); Band F: {gbp(RR['bandF_median_adj'])} (n={RR['bandF_count']}). "
          f"The subject's £505,495 (including any new-build premium) sits between the two; {len(RR['bandE_at_or_above_subject'])} Band E houses sold at or above it.", size=9.5)
     table(d, ["Scenario", "Indicative 1991 value", "Band", "Basis"], [
         ["Low", gbp(LOW), "E" if LOW <= 120000 else "F", "Strict-proportionality rate bracket / unverified NW bridge"],
         ["Base", gbp(BASE), "F", "Average of UK-bridge indexation and VOA scheme relativity"],
-        ["High", gbp(HIGH), "F", "England bridge, no deduction"]], size=9)
-    p(d, f"Conclusion: the reasonable range straddles the £120,000 threshold only at its low end; the base case ({gbp(BASE)}) is c.{gbp(BASE-120000)} above it. These are not valuations acceptable to the VOA, which states it does not use house price indices.", bold=True, size=9.5)
+         ["High", gbp(HIGH), "F", "England bridge, no deduction"],
+         ["Adjusted (net price + local growth)", f"{gbp(NET*UKF/EXA)}-{gbp(NET*ENF/EXN)}", "E/F boundary", "Net of verified incentives; repeat-sales local adjustment (Section 7)"]], size=9)
+    p(d, f"Conclusion: on the gross price the range straddles £120,000 only at its low end (base {gbp(BASE)}). On the verified net price with a local-growth adjustment, the indicative value sits at the boundary ({gbp(NET*UKF/EXA)}-{gbp(NET*ENF/EXN)}). These are not valuations acceptable to the VOA, which states it does not use house price indices.", bold=True, size=9.5)
 
     d.add_heading("10. Sensitivity testing", 1)
     for t in [f"Every indexation cell using the England or UK bridge is Band F; with a 15% new-build deduction the UK-bridge figure ({gbp(G[('United', 0.15)])}) is only marginally above £120,000.",
@@ -264,7 +269,7 @@ def build_report():
 
     d.add_heading("11. Counterarguments", 1)
     d.add_heading("Against a reduction (likely VOA position)", 3)
-    for t in ["No. 9 is the same developer, scheme, date and size, and is Band F; No. 8 is F; this is the strongest comparable evidence available and it supports the current band.",
+    for t in ["No. 9 is the same developer, scheme and date, and is Band F at the same £514,995 asking price; No. 8 is F. This is the strongest comparable evidence and it supports the current band.",
               f"Recent new-build tone nearby is predominantly F for 120-150 m2 detached houses ({n_adv} examples).",
               "Nos 12 and 14 are bungalows of a different builder, character and date; an apparent under-assessment there would be corrected, not extended.",
               "Older Band E houses are of different age, design and specification; their current values reflect post-1993 improvements and changed relativities.",
@@ -273,14 +278,14 @@ def build_report():
     d.add_heading("For a reduction (owner's best case)", 3)
     for t in ["Two larger detached dwellings on the same street are Band E.",
               "Several modern or rebuilt detached houses of equal or greater size within 0.5-0.8 miles have been banded E since 2016 (e.g. 94 Wingfield Avenue, 1 South Oak Lane, 22 Princess Road, 81A Gravel Lane, 36 Sunnybank Drive), some selling for more than the subject.",
-              "The subject is the smallest Elan house and sits at the bottom of the F group; the rate-bracket analysis shows it could plausibly fall either side of £120,000.",
-              "The subject's price sits between the median Band E and Band F resale values nearby and includes a new-build premium; net of developer incentives (SDLT and deposit contributions) the effective price was c.£480,221."]:
+              "The subject is the smallest house in the private scheme: c.1,147 sq ft of living space against 1,298 sq ft at No. 9 (Band F) - about 13% less - and 1,593 sq ft gross at No. 8 (Band F).",
+              "Net of verified developer incentives the price was £480,221; with a local-growth adjustment the indexed 1991 value is £117,000-£123,000, at the E/F boundary."]:
         bl(d, t)
     d.add_heading("Risk assessment", 3)
-    p(d, "Risk that Band F is confirmed: high. Risk of an increase to Band G: very low (the VOA can correct an under-assessment, but No. 9 at the same size is F; any increase would normally take effect only from the date of alteration under reg 11(8)). Third-party risk: relying on Nos 12, 14 or 36 Sunnybank Drive may prompt the VOA to review those entries.")
+    p(d, "Risk that Band F is confirmed: high. Risk of an increase to Band G: very low (any increase would normally take effect only from the date of alteration under reg 11(8)). Third-party risk: relying on Nos 12, 14 or 36 Sunnybank Drive may prompt the VOA to review those entries.")
 
     d.add_heading("12. Evidence limitations", 1)
-    for t in ["No inspection. Subject: 4 bedrooms and integral garage confirmed by the owner; bathrooms, plot, specification, condition and whether the EPC area includes the garage are unverified. Comparables' accommodation is unverified.",
+    for t in ["No inspection. Subject accommodation taken from the Elan brochure floor plan (owner-supplied); plot, specification and condition unverified. Comparables' accommodation is unverified except Nos 8 and 9 (agent particulars / owner information).",
               "EPC 'total floor area' is not a RICS GIA; older houses' EPCs may post-date extensions.",
               "Build era for some comparables inferred from VOA list-entry dates.",
               "Postcode-centroid distances; all dwellings in a postcode share one point.",
@@ -301,10 +306,10 @@ def build_report():
          "Scenario C: Band F confirmed - nil. The effective date and any refund are for the VOA and Cheshire East under SI 2009/2270 reg 11; refunds are net of any discounts and are not guaranteed.", size=9)
 
     d.add_heading("14. Reasoned conclusion and recommendation", 1)
-    p(d, f"The current Band F assessment is consistent with the VOA's banding of the same Elan scheme, including an identical-sized house (No. 9), and with the prevailing tone for recent detached houses of 120-150 m2 in South Wilmslow. The value cross-checks place the subject's April 1991 value at about {gbp(BASE)} in the base case - within Band F, c.{gbp(BASE-120000)} above the Band E ceiling. "
+    p(d, f"The current Band F assessment is consistent with the VOA's banding of the same Elan scheme - every private house is F or G, including No. 9, which had the same asking price - and with the prevailing tone for recent detached houses of 120-150 m2 in South Wilmslow. On the gross price, the cross-checks place the April 1991 value at about {gbp(BASE)} (base case). On the verified net price with a local-growth adjustment it falls to {gbp(NET*UKF/EXA)}-{gbp(NET*ENF/EXN)}, at the Band E ceiling. "
          "Lower-band evidence exists (Nos 12 and 14; a minority of recently banded larger houses in Band E) but is either a different property type or of unverified history, and is likely to be treated as anomalous.")
-    rich(d, [("Assessment: WEAK. ", True), ("Recommendation: obtain further evidence before deciding; do not submit the band review in its current form.", True)])
-    for t in ["Owner to provide the Elan floorplan/brochure (to settle whether the 120 m2 includes the integral garage), confirm bathrooms, plot and that no alterations have been made (including no garage conversion); and confirm the date they became liable (if within six months, a formal proposal with appeal rights is available).",
+    rich(d, [("Assessment: WEAK, but closer to the line than first assessed. ", True), ("The owner-side evidence is now complete. The remaining weakness is comparables: no same-type lower-band house in the scheme, and index evidence the VOA does not accept. A band review costs nothing and carries little downside risk; we recommend completing the planning-history checks first so that the request is made once, on the strongest evidence.", True)])
+    for t in ["Owner to confirm the date they became liable (if within six months, a formal proposal with appeal rights is available) and that the integral garage has not been converted.",
               "Check planning histories for 94 Wingfield Avenue, 1 South Oak Lane, 22 Princess Road, 81A Gravel Lane, 36 Sunnybank Drive and 18 Beech Grove: if they are new or replacement houses of comparable specification, the case strengthens.",
               "Monitor HMLR for the first market sales of Nos 12 and 14 Riflemans Close; a sale at or above the subject's indexed value while banded E would be the strongest same-street inconsistency evidence.",
               "Ask the VOA (informally or via the review) for the comparables and sales evidence used to band Nos 6 and 9.",
@@ -334,29 +339,31 @@ def build_exec():
     table(d, ["Item", "Finding"], [
         ["Current band", "F (from 11 Jan 2020); improvement indicator No"],
         ["Proposed band", "E (1 April 1991 value over £88,000, up to £120,000)"],
-        ["Property", "Detached house, 120 m2 EPC (1,292 sq ft), built 2019-20 by Elan Homes; sold new £505,495 (26 Jun 2020)"],
-        ["Overall assessment", "WEAK"],
-        ["Recommendation", "Obtain further evidence before deciding; do not submit yet"],
+        ["Property", "Elan 'Southwold' 4-bed detached, 1,283 sq ft incl. integral garage (c.1,147 sq ft living), built 2019-20; sold new £505,495 (26 Jun 2020); net of incentives £480,221"],
+        ["Overall assessment", "WEAK - closer to the line than first assessed"],
+        ["Recommendation", "Complete planning-history checks, then submit the band review (owner approval required)"],
         ["Route", "Discretionary band review (no appeal); proposal only if new taxpayer within 6 months"],
-        ["Base-case indicative 1991 value", f"{gbp(BASE)} (range {gbp(LOW)} - {gbp(HIGH)}) - Band F"],
+        ["Indicative 1991 value", f"Gross price: {gbp(BASE)} base (range {gbp(LOW)}-{gbp(HIGH)}) - Band F. Net price + local growth: {gbp(NET*UKF/EXA)}-{gbp(NET*ENF/EXN)} - at the E/F boundary"],
         ["Annual saving if Band E", f"{gbp2(SAVE_NOW)} (2026/27); potential refund to owner c.{gbp(TOT_A)} if backdated to entry (part-estimated)"],
     ], widths=[5, 11.5], size=9.5)
-    d.add_heading("Why the case is weak", 2)
-    for t in ["No. 9 Riflemans Close - same Elan scheme, 121 m2, sold new £514,995 in Dec 2019 - is Band F. It is the best comparable and it supports the current band.",
+    d.add_heading("Why the case is still weak", 2)
+    for t in ["No. 9 Riflemans Close - same Elan scheme, sold new at £514,995 (the subject's asking price) in Dec 2019 - is Band F. Although a larger house type, the VOA will treat it as the best comparable.",
               f"Recent detached houses of 100-150 m2 within c.1 mile are mostly F/G ({n_adv} examples) rather than D/E ({n_lnb}, including Nos 12 and 14).",
               f"The VOA's own F/G split in the scheme implies an E/F boundary of c.{gbp(SR['implied_EF_threshold_jun2020'])} in 2020 new-build prices; the subject sold {SR['subject_margin_over_EF_threshold_pct']}% above it.",
-              f"Indexing the 2020 price to April 1991 gives {gbp(UKB)}-{gbp(ENB)}; Band E needs both an unverified regional adjustment and a new-build deduction.",
+              f"Indexing the gross 2020 price to April 1991 gives {gbp(UKB)}-{gbp(ENB)}; and the VOA does not accept index evidence at all.",
               "No 1989-93 sales evidence is available from public sources."]:
         bl(d, t)
     d.add_heading("What helps the owner", 2)
-    for t in ["Nos 12 and 14 Riflemans Close - larger (131 m2) detached bungalows, Band E (2026).",
+    for t in ["The subject is the smallest house in the private scheme: c.1,147 sq ft of living space against 1,298 sq ft at No. 9 (Band F).",
+              f"Net of £25,274 verified developer incentives the price was £480,221; with a local-growth adjustment the indexed 1991 value is {gbp(NET*UKF/EXA)}-{gbp(NET*ENF/EXN)}.",
+              "Nos 12 and 14 Riflemans Close - larger (131 m2) detached bungalows, Band E (2026).",
               "A minority of modern / rebuilt detached houses of equal or larger size nearby are Band E (e.g. 94 Wingfield Avenue 123 m2; 22 Princess Road 142 m2; 81A Gravel Lane 146 m2; 36 Sunnybank Drive 148 m2, sold £901,000 in 2022).",
               f"The subject's price sits between median Band E ({gbp(RR['bandE_median_adj'])}) and Band F ({gbp(RR['bandF_median_adj'])}) resale values nearby."]:
         bl(d, t)
     d.add_heading("Next steps", 2)
-    for t in ["Owner: provide the Elan floorplan (does the 120 m2 include the garage?); confirm bathrooms, plot, no alterations, and the date you became liable.",
+    for t in ["Owner: confirm the liability date and that the garage is unconverted (accommodation, floor plan and incentives now received).",
               "Verify planning history/specification of the Band E houses relied on; watch for sales of Nos 12 and 14.",
-              "Re-assess; if evidence firms up, submit the prepared band review (documents 05 and 06). Do not submit without owner approval."]:
+              "Then submit the prepared band review (documents 05 and 06). Do not submit without owner approval."]:
         bl(d, t)
     out = os.path.join(P, "01_Executive_Summary.docx"); d.save(out); to_pdf(out); os.remove(out); print("exec done")
 
@@ -365,10 +372,10 @@ def build_review():
     d = new_doc("6 Riflemans Close - Council Tax band review request (DRAFT)")
     p(d, "OWNER'S NOTE - NOT FOR SUBMISSION", bold=True, size=13, color=(0xC0, 0x00, 0x00))
     for t in ["This is a draft for your review. Nothing has been submitted. Remove this page before sending.",
-              "Our assessment of the case is WEAK. We recommend obtaining the further evidence listed in 10_Further_Information_Required.md before submitting.",
-              "Before sending, confirm or correct every item in [square brackets], in particular: bathrooms, parking, plot, and that the house has not been altered or extended. Do not state that the 120 m2 includes the garage unless the Elan floorplan confirms it: the EPC methodology normally excludes an unheated integral garage, and a VOA caseworker may check.",
+              "Our assessment of the case is WEAK, though closer to the line than first assessed. We recommend completing the planning-history checks (10_Further_Information_Required.md) before submitting.",
+              "Before sending, confirm or correct every item in [square brackets], including the plot and that the house (including the garage) is unaltered. Attach the brochure page for the Southwold and, if you wish, the completion statement (redact personal and bank details).",
               "If you (or a tenant) became the Council Tax payer at 6 Riflemans Close within the last six months, you have a legal right to make a formal proposal (with appeal rights) instead - tell us and we will adapt the request.",
-              "The letter acknowledges that No. 9 (same size) is Band F. Omitting it would not help: the VOA will consider it in any event.",
+              "The letter acknowledges that No. 9 is Band F but points out it is a larger house type. Do not mention No. 9's later extension: it does not affect No. 9's band until it is sold, and it does not help your case.",
               "Relying on Nos 12/14 Riflemans Close and 36 Sunnybank Drive may prompt the VOA to review those properties' bands.",
               "Submit via the GOV.UK 'Challenge your Council Tax band' online service (text in 06_Online_Challenge_Submission.txt) or email ctinbox@hmrc.gov.uk. You must keep paying Council Tax while the review is considered (up to 12 months for a band review)."]:
         bl(d, t)
@@ -379,7 +386,7 @@ def build_review():
     paras = [
         "I am the owner and Council Tax payer of the above dwelling. It is shown in the valuation list in Band F with effect from 11 January 2020. I ask the Listing Officer to review the band and to alter the list to Band E under regulation 3(1)(b) of the Council Tax (Alteration of Lists and Appeals) (England) Regulations 2009, on the basis that Band E should have been determined when the dwelling was first entered. I understand I do not currently have a right to make a formal proposal.",
         "1. Basis of valuation. The band depends on the amount the dwelling might reasonably have been expected to realise on the open market on 1 April 1991 on the assumptions in regulation 6 of the Council Tax (Situation and Valuation of Dwellings) Regulations 1992. Band E applies where that value is over £88,000 and does not exceed £120,000.",
-        "2. The dwelling. A detached house built by Elan Homes and completed in 2019-20, with an EPC total floor area of 120 m2 (1,292 sq ft) (EPC 2068-7098-7307-6390-8234). It has four bedrooms [X bathrooms] and an integral garage [parking: ...; plot: ...]. It has not been extended or altered since completion [owner to confirm]. It is the smallest of the Elan detached houses on Riflemans Close.",
+        "2. The dwelling. A four-bedroom detached house of Elan Homes' 'Southwold' type (plot 9, Lindow Fields), completed in 2019-20. The developer's brochure gives a total area of 1,283 sq ft (119.2 m2) including the integral single garage (5.25 m x 2.40 m); the living accommodation is about 1,147 sq ft (106.6 m2). The EPC total floor area of 120 m2 (EPC 2068-7098-7307-6390-8234) corresponds to the gross figure. It has an en-suite, a family bathroom and a ground-floor cloakroom [plot: ...]. It has not been extended or altered since completion. It is the smallest house in the private part of the development.",
         "3. Lower-band comparables. The following detached dwellings, in the same street and the same South Wilmslow residential area, are in Band E although they are of similar or greater size:",
     ]
     for t in paras: p(d, t)
@@ -390,8 +397,8 @@ def build_review():
     paras2 = [
         "4. Larger and more valuable dwellings in Band E. In addition, several detached houses near the subject that are larger, and in some cases recorded at higher prices, are in Band E: 36 Sunnybank Drive (148 m2, Band E from 2022; sold for £901,000 in June 2022), 22 Princess Road (142 m2, Band E from 2018), 81A Gravel Lane (146 m2, Band E from 2016), 18 Beech Grove (125 m2, Band E from 2020; sold £650,000 in February 2022) and 94 Wingfield Avenue (123 m2, Band E from 2022). Nos 25 and 27 Sunnybank Drive, of 123 m2, are in Band F although smaller and recorded at lower prices than No. 36. This indicates that modern detached houses of the subject's size in South Wilmslow are not consistently placed in Band F.",
         "5. Same-street consistency. Nos 12 and 14 Riflemans Close are detached dwellings of 131 m2 - about 9% larger than the subject - entered in the list at Band E in 2026. I appreciate they are bungalows; however, they share the subject's location, are newer, and are larger.",
-        f"6. Relative market position. HM Land Registry records show the dwelling was bought new for £505,495 in June 2020, a price that included a new-build premium. It was also supported by developer incentives: the headline price of £514,995 was reduced to £505,495, and Elan Homes contributed [up to £15,274] towards Stamp Duty Land Tax and [up to £10,000] towards my deposit [owner to confirm amounts actually paid], so the net price was about £480,221. Detached houses in Band E in the surrounding area resold between 2018 and 2023 at a median price, adjusted to June 2020 using the UK House Price Index, of about {gbp(RR['bandE_median_adj'])}, and {len(RR['bandE_at_or_above_subject'])} Band E houses sold for the same as or more than the subject on that basis. I recognise these are not 1989-93 sales and offer them only to show relative position.",
-        "7. No. 9 Riflemans Close. I note that No. 9, of similar size, is also in Band F. In my view both are placed above the level indicated by the comparables above.",
+        f"6. Relative market position. HM Land Registry records the purchase at £505,495 in June 2020, a new-build price. The asking price had been £514,995, and the developer also paid £25,274 in incentives (my Stamp Duty Land Tax of £15,274 and £10,000 towards my deposit), as shown on my completion statement, so the net price was £480,221. Detached houses in Band E in the surrounding area resold between 2018 and 2023 at a median price, adjusted to June 2020 using the UK House Price Index, of about {gbp(RR['bandE_median_adj'])}, and {len(RR['bandE_at_or_above_subject'])} Band E houses sold for the same as or more than the subject on that basis. I recognise these are not 1989-93 sales and offer them only to show relative position.",
+        "7. No. 9 Riflemans Close. No. 9 is also in Band F, but it is a different and larger house type (Elan 'Brandon Special'): 1,298 sq ft of living accommodation plus a detached garage, against about 1,147 sq ft plus an integral garage at No. 6 - roughly 13% more living space. No. 6 should not be placed in the same band as No. 9 on the assumption that they are the same size.",
         "8. Historical sales. As the dwelling was built in 2019-20 there are no 1989-93 sales of it. I have been unable to obtain 1989-93 sales of comparable houses from public sources and would be grateful if the VOA would identify any it relies upon.",
         "9. Requests. Please: (a) alter the band to Band E; (b) confirm the date from which any alteration takes effect - I understand that a correction of the band determined when the dwelling was entered would take effect from 11 January 2020 (regulation 11(9)); (c) if you decide not to alter the band, give written reasons, identifying the comparable dwellings and any sales evidence relied upon; and (d) provide, so far as it can lawfully be disclosed, the property-specific valuation information and comparables used to determine Band F for this dwelling.",
         "This request is based solely on the valuation of the dwelling at 1 April 1991; it is not based on affordability or the level of Council Tax charges.",
@@ -402,7 +409,7 @@ def build_review():
 
 def build_online():
     t5 = "\n".join(f'{t["rank"]}. {t["address"]} - Band {t["band"]}, {t["epc_type"].lower()}, {int(t["epc_area_m2"])} m2 EPC' + (" (No. 14 identical, also Band E)" if t["rank"] == 1 else "") for t in top5)
-    txt = f"""DRAFT - FOR OWNER REVIEW. DO NOT SUBMIT WITHOUT APPROVAL. Assessment: WEAK - further evidence recommended first.
+    txt = f"""DRAFT - FOR OWNER REVIEW. DO NOT SUBMIT WITHOUT APPROVAL. Assessment: WEAK (closer to the line) - complete planning-history checks first.
 Replace every [bracketed] item before use.
 
 GOV.UK 'Challenge your Council Tax band' - band review (no legal right to make a proposal)
@@ -413,13 +420,13 @@ Current band: F (effective 11 January 2020)   Band requested: E
 I am the: [owner and Council Tax payer]
 
 Reason for challenge (summary):
-The band should reflect the value at 1 April 1991. 6 Riflemans Close is a detached house built in 2019-20 (Elan Homes), EPC floor area 120 m2 (1,292 sq ft), four bedrooms, integral garage, unaltered since built. Similar or larger detached homes in the same street and nearby are in Band E:
+The band should reflect the value at 1 April 1991. 6 Riflemans Close is an Elan 'Southwold' 4-bed detached house built in 2019-20: 1,283 sq ft including its integral garage (about 1,147 sq ft living space), unaltered since built. Similar or larger detached homes in the same street and nearby are in Band E:
 
 {t5}
 
 Also in Band E although larger: 36 Sunnybank Drive SK9 6DY (148 m2, sold £901,000 Jun 2022 - its 123 m2 neighbours Nos 25/27 are Band F); 22 Princess Road SK9 6LD (142 m2); 81A Gravel Lane SK9 6LS (146 m2).
 
-No. 9 Riflemans Close (similar size) is also Band F; I consider both above the level shown by these comparables. The house was bought new for £505,495 (Jun 2020, incl. new-build premium; headline £514,995 and, net of developer SDLT and deposit contributions, c.£480,221); Band E detached houses nearby resold 2018-23 at a median of about {gbp(RR['bandE_median_adj'])} (June 2020 terms).
+No. 9 Riflemans Close is Band F but is a larger house type (Brandon Special, 1,298 sq ft living space plus detached garage - about 13% more). The house was bought new for £505,495 (Jun 2020); the asking price was £514,995 and the developer paid £25,274 of incentives (SDLT and deposit), so the net price was £480,221. Band E detached houses nearby resold 2018-23 at a median of about {gbp(RR['bandE_median_adj'])} (June 2020 terms).
 
 No 1989-93 sales of comparable homes are publicly available - please identify any relied on. If the band is not changed, please give written reasons and the comparables used. Please confirm the effective date of any change (I understand 11 January 2020 under reg 11(9) of SI 2009/2270).
 
@@ -433,16 +440,16 @@ def build_log_md():
         for i, r in enumerate(LOG, 1): w.writerow([i, ACCESSED] + list(r))
     md = ["# Further information required - 6 Riflemans Close, Wilmslow SK9 6DU", "", f"Prepared {TODAY}. Overall assessment: **WEAK**. These items determine whether a band review is worth submitting.", ""]
     md += ["## From the owner (priority)", "",
-           "1. Received Dec 2026: 4 bedrooms, integral garage. Still needed: bathrooms, reception rooms, driveway spaces, approximate plot size; and the Elan floorplan showing whether the 120 m2 EPC area includes the garage (SAP conventions normally exclude an unheated integral garage).",
+           "1. Received Dec 2026: 4 bedrooms, integral garage, brochure floor plan (Southwold, 1,283 sq ft incl. garage), completion statement (incentives £25,274). Still needed: approximate plot size; confirmation the garage is unconverted.",
            "2. Confirmation that the house is unaltered since completion (no extension, loft or garage conversion, conservatory).",
            "3. The date you became liable for Council Tax at the property, and whether anyone else (e.g. a tenant) is now the taxpayer. If the taxpayer changed within the last six months, a **formal proposal** (with appeal rights) is available.",
-           "4. Received Dec 2026: reservation agreement and incentives form (house type Southwold, integral single garage, incentives). Still needed: the Southwold floor plan with room dimensions, and the completion statement showing the SDLT and deposit contributions actually paid.",
+           "4. Received Dec 2026: reservation agreement, incentives form, completion statement and Lindow Fields brochure. Nothing further needed from these sources.",
            "5. Your first Council Tax bill (shows the liability start date; relevant to any refund).", ""]
     md += ["## Evidence still to obtain", "", "| # | Item | Importance | How | From |", "|---|---|---|---|---|"]
     md += [f"| {i} | {g[0]} | {g[1]} | {g[2]} | {g[3]} |" for i, g in enumerate(GAPS, 1)]
     md += ["", "## Questions for the Valuation Office (can be included in the review)", "",
            "- Which comparables and sales evidence were used to band 6 Riflemans Close (and No. 9) at Band F?",
-           "- Were Nos 12 and 14 Riflemans Close banded by reference to the Elan houses, and why is a 131 m2 detached bungalow in Band E while a 120 m2 detached house is in Band F?",
+           "- Were Nos 12 and 14 Riflemans Close banded by reference to the Elan houses, and why is a 131 m2 detached bungalow in Band E while a house of c.107 m2 living space (120 m2 including garage) is in Band F?",
            "- Confirmation of the effective date of any alteration (reg 11(9) SI 2009/2270).", "",
            "## Archive research (1989-93 sales)", "",
            "- Wilmslow Express / Wilmslow World and Manchester Evening News property pages, April 1989 - March 1993 (British Newspaper Archive; Wilmslow Library).",

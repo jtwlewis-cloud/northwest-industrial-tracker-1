@@ -24,3 +24,12 @@ net effective price = £505,495 - £15,274 - £10,000 = **£480,221** (6.9% belo
 
 Not stated in either document: floor area, room dimensions, bedrooms (owner states 4).
 The homeowner's guide supplied (Elan "Your Homeowners Guide" v11 Dec 2016) is generic and contains no floor area or floorplan; only fixtures (e.g. Garador Beaumont garage door).
+
+## Update - completion statement (owner-supplied, redacted)
+Confirms: purchase price £505,495; "Incentives from Sellers" £25,274; Stamp Duty £15,274; Help to Buy contribution £101,099.
+**Net effective price £480,221 is verified.** Bank, mortgage and personal details not reproduced.
+
+## Update - Elan "Lindow Fields" sales brochure (owner photographs)
+- Development: 14 homes incl. 4 affordable; house types Kelsall, Newbury, Grantham, Weston SP, Weston, Alvechurch, Bordesley, Brandon SP, Southwold.
+- **Southwold** (p.17): 4-bed detached, integral single garage. Lounge 5.70 x 3.52 m; kitchen/dining/family 5.51 x 3.48 m; utility 2.27 x 1.61 m; cloakroom 1.61 x 1.10 m; garage 5.25 x 2.40 m; master 3.82 x 3.16 m + en-suite; bed 2 3.29 x 3.18 m; bed 3 3.96 x 2.42 m; bed 4/study 3.52 x 2.43 m; bathroom. **Total area 1,283 sq ft (119.2 m2), including the garage** (garage 12.6 m2 / 136 sq ft; living space c.1,147 sq ft / 106.6 m2).
+- **Brandon Special** (p.16; No. 9 per owner): 4-bed detached with detached single garage. **Total area 1,298 sq ft (120.6 m2)**, excluding the detached garage. Owner reports a later c.150 sq ft extension at No. 9.

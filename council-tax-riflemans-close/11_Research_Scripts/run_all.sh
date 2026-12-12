@@ -11,6 +11,7 @@ python3 voa_band_lookup.py "SK9 6DU" > "$CACHE.voa_sk96du.csv"
 for w in 0 1 2; do python3 area_survey.py "$CACHE" 1700 $w 3 & done; wait
 python3 compile_comparables.py "$CACHE" ../08_Supporting_Evidence/area_survey/area_comparables_compiled.csv
 python3 analysis.py ..
+python3 repeat_sales.py "$CACHE"
 python3 select_top5.py
 python3 build_map.py
 python3 build_xlsx.py

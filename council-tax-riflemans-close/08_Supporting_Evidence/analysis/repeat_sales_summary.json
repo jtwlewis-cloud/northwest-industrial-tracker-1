@@ -1,0 +1,37 @@
+{
+ "all_pairs": {
+  "n": 92,
+  "median_excess": 1.149,
+  "lower_quartile": 0.963,
+  "upper_quartile": 1.332,
+  "geo_mean_excess": 1.14
+ },
+ "improvement_indicator_No": {
+  "n": 15,
+  "median_excess": 1.107,
+  "lower_quartile": 0.986,
+  "upper_quartile": 1.229,
+  "geo_mean_excess": 1.108
+ },
+ "improvement_indicator_Yes": {
+  "n": 5,
+  "median_excess": 1.065,
+  "lower_quartile": 0.92,
+  "upper_quartile": 1.244,
+  "geo_mean_excess": 1.068
+ },
+ "bands_E_F_only": {
+  "n": 31,
+  "median_excess": 1.139,
+  "lower_quartile": 0.964,
+  "upper_quartile": 1.266,
+  "geo_mean_excess": 1.12
+ },
+ "bands_E_F_indicator_No": {
+  "n": 14,
+  "median_excess": 1.123,
+  "lower_quartile": 0.981,
+  "upper_quartile": 1.248,
+  "geo_mean_excess": 1.116
+ }
+}

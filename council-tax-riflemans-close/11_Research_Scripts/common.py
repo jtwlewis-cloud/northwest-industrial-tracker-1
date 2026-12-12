@@ -89,12 +89,20 @@ LOG = [
   "Successful", "House type Southwold, integral single garage; headline £514,995 reduced to £505,495; up to £15,274 SDLT + £10,000 deposit contributions; Help to Buy", "Maximum contributions - actual amounts paid unconfirmed; no floor area stated"),
  ("Subject characteristics", "Web search / Elan website for Southwold floor area", "Elan Homes Southwold sq ft", "https://www.elan-homes.co.uk/developments/hazelfields/southwold",
   "Failed", "None", "elan-homes.co.uk and onthemarket.com not reachable from research environment"),
+ ("Subject characteristics", "Owner-supplied Elan Lindow Fields brochure (photos: cover, p.5, site plan, pp.16-17)", "Southwold; Brandon Special", "owner document",
+  "Successful", "Southwold 4-bed, integral single garage 5.25x2.40 m, total 1,283 sq ft; Brandon Special 4-bed, detached garage, 1,298 sq ft; site plan: 14 homes incl. 4 affordable", "Brochure 'typical' plans; plot-specific variations possible"),
+ ("Subject characteristics", "Owner-supplied completion statement (purchase)", "Plot 9 Lindow Fields", "owner document",
+  "Successful", "Incentives from Sellers £25,274; SDLT £15,274; Help to Buy contribution £101,099; price £505,495", "Personal and bank details not reproduced"),
+ ("Comparables", "Owner information - No. 9 Riflemans Close", "House type; extension", "n/a",
+  "Successful", "No. 9 is a Brandon Special with a c.150 sq ft extension (consistent with VOA improvement indicator Yes)", "Owner statement; extension size not verified"),
+ ("Indexation", "HMLR PPD repeat sales (survey cache, 327 postcodes)", "Detached, cat. A, first sale 1995-2000, second 2017-23", "11_Research_Scripts/repeat_sales.py",
+  "Successful", "Local/CE-index growth: median 1.149 (n=92); 1.107 with VOA indicator No (n=15)", "Improvements between sales bias local growth upwards; small filtered sample"),
 ]
 
 GAPS = [
- ("Southwold floor plan / room dimensions for No. 6 (house type now known from reservation agreement)", "High", "Elan Homes sales brochure; owner's purchase documents; Cheshire East planning file (approved house-type drawings)", "Owner; Elan Homes; Cheshire East (portal down at time of research)"),
+ ("RESOLVED Dec 2026 - Southwold floor plan (brochure: 1,283 sq ft incl. garage)", "Done", "Elan Homes sales brochure; owner's purchase documents; Cheshire East planning file (approved house-type drawings)", "Owner; Elan Homes; Cheshire East (portal down at time of research)"),
  ("Bathrooms and plot size of No. 6 (4 bedrooms and integral garage confirmed by owner, Dec 2026)", "Medium", "Owner confirmation; title plan (HMLR, £7); purchase particulars", "Owner / HMLR"),
- ("Whether the 120 m2 EPC area includes the integral garage (owner says yes; SAP normally excludes an unheated garage)", "Medium", "Elan floorplan / brochure with room dimensions; owner measurement of the garage", "Owner / Elan Homes"),
+ ("RESOLVED Dec 2026 - EPC 120 m2 matches brochure gross area incl. garage", "Done", "Brochure", "Owner"),
  ("Verified GIA of No. 6 and comparables", "Medium", "On-site measurement to RICS Code of Measuring Practice; EPC area used as proxy", "Owner / surveyor"),
  ("Any alterations to No. 6 since completion", "High", "Owner confirmation; Building Control records", "Owner / Cheshire East Building Control"),
  ("Developer and planning consent for Nos 12 and 14 (Band E bungalows)", "High", "Planning history (likely 21/1496M or successor); developer; sale prices once registered", "Cheshire East planning; HMLR PPD (updates monthly)"),

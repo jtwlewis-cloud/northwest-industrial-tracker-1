@@ -4,19 +4,19 @@ Prepared 12 December 2026. Overall assessment: **WEAK**. These items determine w
 
 ## From the owner (priority)
 
-1. Received Dec 2026: 4 bedrooms, integral garage. Still needed: bathrooms, reception rooms, driveway spaces, approximate plot size; and the Elan floorplan showing whether the 120 m2 EPC area includes the garage (SAP conventions normally exclude an unheated integral garage).
+1. Received Dec 2026: 4 bedrooms, integral garage, brochure floor plan (Southwold, 1,283 sq ft incl. garage), completion statement (incentives £25,274). Still needed: approximate plot size; confirmation the garage is unconverted.
 2. Confirmation that the house is unaltered since completion (no extension, loft or garage conversion, conservatory).
 3. The date you became liable for Council Tax at the property, and whether anyone else (e.g. a tenant) is now the taxpayer. If the taxpayer changed within the last six months, a **formal proposal** (with appeal rights) is available.
-4. Received Dec 2026: reservation agreement and incentives form (house type Southwold, integral single garage, incentives). Still needed: the Southwold floor plan with room dimensions, and the completion statement showing the SDLT and deposit contributions actually paid.
+4. Received Dec 2026: reservation agreement, incentives form, completion statement and Lindow Fields brochure. Nothing further needed from these sources.
 5. Your first Council Tax bill (shows the liability start date; relevant to any refund).
 
 ## Evidence still to obtain
 
 | # | Item | Importance | How | From |
 |---|---|---|---|---|
-| 1 | Southwold floor plan / room dimensions for No. 6 (house type now known from reservation agreement) | High | Elan Homes sales brochure; owner's purchase documents; Cheshire East planning file (approved house-type drawings) | Owner; Elan Homes; Cheshire East (portal down at time of research) |
+| 1 | RESOLVED Dec 2026 - Southwold floor plan (brochure: 1,283 sq ft incl. garage) | Done | Elan Homes sales brochure; owner's purchase documents; Cheshire East planning file (approved house-type drawings) | Owner; Elan Homes; Cheshire East (portal down at time of research) |
 | 2 | Bathrooms and plot size of No. 6 (4 bedrooms and integral garage confirmed by owner, Dec 2026) | Medium | Owner confirmation; title plan (HMLR, £7); purchase particulars | Owner / HMLR |
-| 3 | Whether the 120 m2 EPC area includes the integral garage (owner says yes; SAP normally excludes an unheated garage) | Medium | Elan floorplan / brochure with room dimensions; owner measurement of the garage | Owner / Elan Homes |
+| 3 | RESOLVED Dec 2026 - EPC 120 m2 matches brochure gross area incl. garage | Done | Brochure | Owner |
 | 4 | Verified GIA of No. 6 and comparables | Medium | On-site measurement to RICS Code of Measuring Practice; EPC area used as proxy | Owner / surveyor |
 | 5 | Any alterations to No. 6 since completion | High | Owner confirmation; Building Control records | Owner / Cheshire East Building Control |
 | 6 | Developer and planning consent for Nos 12 and 14 (Band E bungalows) | High | Planning history (likely 21/1496M or successor); developer; sale prices once registered | Cheshire East planning; HMLR PPD (updates monthly) |
@@ -31,7 +31,7 @@ Prepared 12 December 2026. Overall assessment: **WEAK**. These items determine w
 ## Questions for the Valuation Office (can be included in the review)
 
 - Which comparables and sales evidence were used to band 6 Riflemans Close (and No. 9) at Band F?
-- Were Nos 12 and 14 Riflemans Close banded by reference to the Elan houses, and why is a 131 m2 detached bungalow in Band E while a 120 m2 detached house is in Band F?
+- Were Nos 12 and 14 Riflemans Close banded by reference to the Elan houses, and why is a 131 m2 detached bungalow in Band E while a house of c.107 m2 living space (120 m2 including garage) is in Band F?
 - Confirmation of the effective date of any alteration (reg 11(9) SI 2009/2270).
 
 ## Archive research (1989-93 sales)
