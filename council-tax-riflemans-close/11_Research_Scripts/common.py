@@ -85,10 +85,14 @@ LOG = [
   "Successful", "4 bedrooms; integral garage; owner states 120 m2 EPC area includes the garage", "Owner statement, not inspected. EPC area basis conflicts with SAP convention (unheated integral garages normally excluded) - floorplan needed"),
  ("Subject characteristics", "EPC register - assessor details, Nos 6, 8, 9", "Certificates 2068-7098-7307-6390-8234 etc.", "https://find-energy-certificate.service.gov.uk/energy-certificate/2068-7098-7307-6390-8234",
   "Successful", "All three on-construction SAP EPCs by the same Elmhurst-accredited practice (Nos 6 and 8 same assessor); floor-area basis consistent within the scheme", "Certificates do not state garage treatment explicitly"),
+ ("Subject characteristics", "Owner-supplied Elan reservation agreement and confirmation of incentives (Dec 2019)", "Plot 9 Lindow Field", "owner document (redacted extract in 08_Supporting_Evidence/owner_documents)",
+  "Successful", "House type Southwold, integral single garage; headline £514,995 reduced to £505,495; up to £15,274 SDLT + £10,000 deposit contributions; Help to Buy", "Maximum contributions - actual amounts paid unconfirmed; no floor area stated"),
+ ("Subject characteristics", "Web search / Elan website for Southwold floor area", "Elan Homes Southwold sq ft", "https://www.elan-homes.co.uk/developments/hazelfields/southwold",
+  "Failed", "None", "elan-homes.co.uk and onthemarket.com not reachable from research environment"),
 ]
 
 GAPS = [
- ("Original house type, floor plans and sales brochure for No. 6", "High", "Elan Homes sales brochure / reservation pack; owner's purchase documents; Cheshire East planning file (approved house-type drawings)", "Owner; Elan Homes; Cheshire East (portal down at time of research)"),
+ ("Southwold floor plan / room dimensions for No. 6 (house type now known from reservation agreement)", "High", "Elan Homes sales brochure; owner's purchase documents; Cheshire East planning file (approved house-type drawings)", "Owner; Elan Homes; Cheshire East (portal down at time of research)"),
  ("Bathrooms and plot size of No. 6 (4 bedrooms and integral garage confirmed by owner, Dec 2026)", "Medium", "Owner confirmation; title plan (HMLR, £7); purchase particulars", "Owner / HMLR"),
  ("Whether the 120 m2 EPC area includes the integral garage (owner says yes; SAP normally excludes an unheated garage)", "Medium", "Elan floorplan / brochure with room dimensions; owner measurement of the garage", "Owner / Elan Homes"),
  ("Verified GIA of No. 6 and comparables", "Medium", "On-site measurement to RICS Code of Measuring Practice; EPC area used as proxy", "Owner / surveyor"),

@@ -7,14 +7,14 @@ Prepared 12 December 2026. Overall assessment: **WEAK**. These items determine w
 1. Received Dec 2026: 4 bedrooms, integral garage. Still needed: bathrooms, reception rooms, driveway spaces, approximate plot size; and the Elan floorplan showing whether the 120 m2 EPC area includes the garage (SAP conventions normally exclude an unheated integral garage).
 2. Confirmation that the house is unaltered since completion (no extension, loft or garage conversion, conservatory).
 3. The date you became liable for Council Tax at the property, and whether anyone else (e.g. a tenant) is now the taxpayer. If the taxpayer changed within the last six months, a **formal proposal** (with appeal rights) is available.
-4. Elan Homes sales brochure / reservation pack: house type name, floor plans, specification.
+4. Received Dec 2026: reservation agreement and incentives form (house type Southwold, integral single garage, incentives). Still needed: the Southwold floor plan with room dimensions, and the completion statement showing the SDLT and deposit contributions actually paid.
 5. Your first Council Tax bill (shows the liability start date; relevant to any refund).
 
 ## Evidence still to obtain
 
 | # | Item | Importance | How | From |
 |---|---|---|---|---|
-| 1 | Original house type, floor plans and sales brochure for No. 6 | High | Elan Homes sales brochure / reservation pack; owner's purchase documents; Cheshire East planning file (approved house-type drawings) | Owner; Elan Homes; Cheshire East (portal down at time of research) |
+| 1 | Southwold floor plan / room dimensions for No. 6 (house type now known from reservation agreement) | High | Elan Homes sales brochure; owner's purchase documents; Cheshire East planning file (approved house-type drawings) | Owner; Elan Homes; Cheshire East (portal down at time of research) |
 | 2 | Bathrooms and plot size of No. 6 (4 bedrooms and integral garage confirmed by owner, Dec 2026) | Medium | Owner confirmation; title plan (HMLR, £7); purchase particulars | Owner / HMLR |
 | 3 | Whether the 120 m2 EPC area includes the integral garage (owner says yes; SAP normally excludes an unheated garage) | Medium | Elan floorplan / brochure with room dimensions; owner measurement of the garage | Owner / Elan Homes |
 | 4 | Verified GIA of No. 6 and comparables | Medium | On-site measurement to RICS Code of Measuring Practice; EPC area used as proxy | Owner / surveyor |
