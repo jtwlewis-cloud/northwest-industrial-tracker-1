@@ -104,7 +104,7 @@ GAPS = [
  ("Bathrooms and plot size of No. 6 (4 bedrooms and integral garage confirmed by owner, Dec 2026)", "Medium", "Owner confirmation; title plan (HMLR, £7); purchase particulars", "Owner / HMLR"),
  ("RESOLVED Dec 2026 - EPC 120 m2 matches brochure gross area incl. garage", "Done", "Brochure", "Owner"),
  ("Verified GIA of No. 6 and comparables", "Medium", "On-site measurement to RICS Code of Measuring Practice; EPC area used as proxy", "Owner / surveyor"),
- ("Any alterations to No. 6 since completion", "High", "Owner confirmation; Building Control records", "Owner / Cheshire East Building Control"),
+ ("RESOLVED Dec 2026 - no alterations to No. 6; garage unconverted (owner)", "Done", "Owner confirmation; Building Control records", "Owner / Cheshire East Building Control"),
  ("Developer and planning consent for Nos 12 and 14 (Band E bungalows)", "High", "Planning history (likely 21/1496M or successor); developer; sale prices once registered", "Cheshire East planning; HMLR PPD (updates monthly)"),
  ("Market sale prices of Nos 12 and 14", "High", "HMLR PPD once registered; agents' particulars", "HMLR"),
  ("Completed sales 1 Apr 1989 - 31 Mar 1993 of comparable Wilmslow houses", "High", "Wilmslow Express / Manchester Evening News property pages (BNA); Cheshire Archives; local agents' records; VOA sales evidence", "Cheshire Archives & Local Studies; Wilmslow Library; VOA (on request)"),

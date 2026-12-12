@@ -309,7 +309,7 @@ def build_report():
     p(d, f"The current Band F assessment is consistent with the VOA's banding of the same Elan scheme - every private house is F or G, including No. 9, which had the same asking price - and with the prevailing tone for recent detached houses of 120-150 m2 in South Wilmslow. On the gross price, the cross-checks place the April 1991 value at about {gbp(BASE)} (base case). On the verified net price with a local-growth adjustment it falls to {gbp(NET*UKF/EXA)}-{gbp(NET*ENF/EXN)}, at the Band E ceiling. "
          "Lower-band evidence exists (Nos 12 and 14; a minority of recently banded larger houses in Band E) but is either a different property type or of unverified history, and is likely to be treated as anomalous.")
     rich(d, [("Assessment: WEAK, but closer to the line than first assessed. ", True), ("The owner-side evidence is now complete. The remaining weakness is comparables: no same-type lower-band house in the scheme, and index evidence the VOA does not accept. A band review costs nothing and carries little downside risk; we recommend completing the planning-history checks first so that the request is made once, on the strongest evidence.", True)])
-    for t in ["Owner to confirm the date they became liable (if within six months, a formal proposal with appeal rights is available) and that the integral garage has not been converted.",
+    for t in ["Owner has confirmed the integral garage is unconverted. Liability appears to run from completion on 26 June 2020 (completion statement), so the six-month proposal window closed in December 2020 and a band review is the route unless the taxpayer has changed within the last six months.",
               "Check planning histories for 94 Wingfield Avenue, 1 South Oak Lane, 22 Princess Road, 81A Gravel Lane, 36 Sunnybank Drive and 18 Beech Grove: if they are new or replacement houses of comparable specification, the case strengthens.",
               "Monitor HMLR for the first market sales of Nos 12 and 14 Riflemans Close; a sale at or above the subject's indexed value while banded E would be the strongest same-street inconsistency evidence.",
               "Ask the VOA (informally or via the review) for the comparables and sales evidence used to band Nos 6 and 9.",
@@ -361,7 +361,7 @@ def build_exec():
               f"The subject's price sits between median Band E ({gbp(RR['bandE_median_adj'])}) and Band F ({gbp(RR['bandF_median_adj'])}) resale values nearby."]:
         bl(d, t)
     d.add_heading("Next steps", 2)
-    for t in ["Owner: confirm the liability date and that the garage is unconverted (accommodation, floor plan and incentives now received).",
+    for t in ["Owner evidence complete: accommodation, floor plan, incentives and unconverted garage confirmed. Liability appears to run from completion (26 Jun 2020).",
               "Verify planning history/specification of the Band E houses relied on; watch for sales of Nos 12 and 14.",
               "Then submit the prepared band review (documents 05 and 06). Do not submit without owner approval."]:
         bl(d, t)
@@ -373,7 +373,7 @@ def build_review():
     p(d, "OWNER'S NOTE - NOT FOR SUBMISSION", bold=True, size=13, color=(0xC0, 0x00, 0x00))
     for t in ["This is a draft for your review. Nothing has been submitted. Remove this page before sending.",
               "Our assessment of the case is WEAK, though closer to the line than first assessed. We recommend completing the planning-history checks (10_Further_Information_Required.md) before submitting.",
-              "Before sending, confirm or correct every item in [square brackets], including the plot and that the house (including the garage) is unaltered. Attach the brochure page for the Southwold and, if you wish, the completion statement (redact personal and bank details).",
+              "Before sending, confirm or correct every item in [square brackets], including the plot. (Owner has confirmed the house and garage are unaltered.) Attach the brochure page for the Southwold and, if you wish, the completion statement (redact personal and bank details).",
               "If you (or a tenant) became the Council Tax payer at 6 Riflemans Close within the last six months, you have a legal right to make a formal proposal (with appeal rights) instead - tell us and we will adapt the request.",
               "The letter acknowledges that No. 9 is Band F but points out it is a larger house type. Do not mention No. 9's later extension: it does not affect No. 9's band until it is sold, and it does not help your case.",
               "Relying on Nos 12/14 Riflemans Close and 36 Sunnybank Drive may prompt the VOA to review those properties' bands.",
@@ -440,9 +440,9 @@ def build_log_md():
         for i, r in enumerate(LOG, 1): w.writerow([i, ACCESSED] + list(r))
     md = ["# Further information required - 6 Riflemans Close, Wilmslow SK9 6DU", "", f"Prepared {TODAY}. Overall assessment: **WEAK**. These items determine whether a band review is worth submitting.", ""]
     md += ["## From the owner (priority)", "",
-           "1. Received Dec 2026: 4 bedrooms, integral garage, brochure floor plan (Southwold, 1,283 sq ft incl. garage), completion statement (incentives £25,274). Still needed: approximate plot size; confirmation the garage is unconverted.",
+           "1. Received Dec 2026: 4 bedrooms, integral garage, brochure floor plan (Southwold, 1,283 sq ft incl. garage), completion statement (incentives £25,274). Garage confirmed unconverted. Still needed: approximate plot size (optional).",
            "2. Confirmation that the house is unaltered since completion (no extension, loft or garage conversion, conservatory).",
-           "3. The date you became liable for Council Tax at the property, and whether anyone else (e.g. a tenant) is now the taxpayer. If the taxpayer changed within the last six months, a **formal proposal** (with appeal rights) is available.",
+           "3. Liability appears to run from completion on 26 June 2020 (completion statement) - confirm only if different, e.g. if you moved in later; the date you became liable for Council Tax at the property, and whether anyone else (e.g. a tenant) is now the taxpayer. If the taxpayer changed within the last six months, a **formal proposal** (with appeal rights) is available.",
            "4. Received Dec 2026: reservation agreement, incentives form, completion statement and Lindow Fields brochure. Nothing further needed from these sources.",
            "5. Your first Council Tax bill (shows the liability start date; relevant to any refund).", ""]
     md += ["## Evidence still to obtain", "", "| # | Item | Importance | How | From |", "|---|---|---|---|---|"]

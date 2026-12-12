@@ -4,9 +4,9 @@ Prepared 12 December 2026. Overall assessment: **WEAK**. These items determine w
 
 ## From the owner (priority)
 
-1. Received Dec 2026: 4 bedrooms, integral garage, brochure floor plan (Southwold, 1,283 sq ft incl. garage), completion statement (incentives £25,274). Still needed: approximate plot size; confirmation the garage is unconverted.
+1. Received Dec 2026: 4 bedrooms, integral garage, brochure floor plan (Southwold, 1,283 sq ft incl. garage), completion statement (incentives £25,274). Garage confirmed unconverted. Still needed: approximate plot size (optional).
 2. Confirmation that the house is unaltered since completion (no extension, loft or garage conversion, conservatory).
-3. The date you became liable for Council Tax at the property, and whether anyone else (e.g. a tenant) is now the taxpayer. If the taxpayer changed within the last six months, a **formal proposal** (with appeal rights) is available.
+3. Liability appears to run from completion on 26 June 2020 (completion statement) - confirm only if different, e.g. if you moved in later; the date you became liable for Council Tax at the property, and whether anyone else (e.g. a tenant) is now the taxpayer. If the taxpayer changed within the last six months, a **formal proposal** (with appeal rights) is available.
 4. Received Dec 2026: reservation agreement, incentives form, completion statement and Lindow Fields brochure. Nothing further needed from these sources.
 5. Your first Council Tax bill (shows the liability start date; relevant to any refund).
 
@@ -18,7 +18,7 @@ Prepared 12 December 2026. Overall assessment: **WEAK**. These items determine w
 | 2 | Bathrooms and plot size of No. 6 (4 bedrooms and integral garage confirmed by owner, Dec 2026) | Medium | Owner confirmation; title plan (HMLR, £7); purchase particulars | Owner / HMLR |
 | 3 | RESOLVED Dec 2026 - EPC 120 m2 matches brochure gross area incl. garage | Done | Brochure | Owner |
 | 4 | Verified GIA of No. 6 and comparables | Medium | On-site measurement to RICS Code of Measuring Practice; EPC area used as proxy | Owner / surveyor |
-| 5 | Any alterations to No. 6 since completion | High | Owner confirmation; Building Control records | Owner / Cheshire East Building Control |
+| 5 | RESOLVED Dec 2026 - no alterations to No. 6; garage unconverted (owner) | Done | Owner confirmation; Building Control records | Owner / Cheshire East Building Control |
 | 6 | Developer and planning consent for Nos 12 and 14 (Band E bungalows) | High | Planning history (likely 21/1496M or successor); developer; sale prices once registered | Cheshire East planning; HMLR PPD (updates monthly) |
 | 7 | Market sale prices of Nos 12 and 14 | High | HMLR PPD once registered; agents' particulars | HMLR |
 | 8 | Completed sales 1 Apr 1989 - 31 Mar 1993 of comparable Wilmslow houses | High | Wilmslow Express / Manchester Evening News property pages (BNA); Cheshire Archives; local agents' records; VOA sales evidence | Cheshire Archives & Local Studies; Wilmslow Library; VOA (on request) |
