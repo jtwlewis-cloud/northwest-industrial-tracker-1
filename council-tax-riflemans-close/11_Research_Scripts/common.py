@@ -103,6 +103,8 @@ LOG = [
   "Successful", "Archived listing details: Nos 1, 3, 12 four-bed detached with garages; No. 9 four-bed link-detached; No. 3 marketed 1,601 sq ft; No. 4 six-bed", "Agent marketing, not verified; sold prices are HMLR data already held"),
  ("Indexation", "HMLR PPD - all sales, town = WILMSLOW, 1995-2024 (and control towns Macclesfield, Crewe)", "town=WILMSLOW, MACCLESFIELD, CREWE; category A", "https://landregistry.data.gov.uk/app/ppd/ppd_data.csv?town=WILMSLOW",
   "Successful", "Wilmslow repeat-sales index: detached 1995-2020 x4.94 vs CE HPI x3.95 (1.25x); 2010-22 YoY table; controls at/below CE HPI", "Calendar-year averages; 1991-95 Wilmslow movement unknown; some improvement bias"),
+ ("Comparables", "Owner report - 12 Riflemans Close sale", "No. 12 sale price", "n/a; HMLR re-checked 12 Dec 2026 (not yet registered)",
+  "Owner-reported (unverified)", "No. 12 (131 m2 bungalow, Band E) sold for £750,000; date not stated", "Not verified; HMLR shows only the 2025 category B transfers (£482,500 and £610,000) - must be evidenced before use"),
 ]
 
 GAPS = [
@@ -112,7 +114,7 @@ GAPS = [
  ("Verified GIA of No. 6 and comparables", "Medium", "On-site measurement to RICS Code of Measuring Practice; EPC area used as proxy", "Owner / surveyor"),
  ("RESOLVED Dec 2026 - no alterations to No. 6; garage unconverted (owner)", "Done", "Owner confirmation; Building Control records", "Owner / Cheshire East Building Control"),
  ("Developer and planning consent for Nos 12 and 14 (Band E bungalows)", "High", "Planning history (likely 21/1496M or successor); developer; sale prices once registered", "Cheshire East planning; HMLR PPD (updates monthly)"),
- ("Market sale prices of Nos 12 and 14", "High", "HMLR PPD once registered; agents' particulars", "HMLR"),
+ ("Verify reported £750,000 sale of No. 12 (owner report, Dec 2026) and first market sale of No. 14", "High", "HMLR PPD once registered (not shown at 12 Dec 2026); selling agent confirmation", "HMLR / agent"),
  ("Completed sales 1 Apr 1989 - 31 Mar 1993 of comparable Wilmslow houses", "High", "Wilmslow Express / Manchester Evening News property pages (BNA); Cheshire Archives; local agents' records; VOA sales evidence", "Cheshire Archives & Local Studies; Wilmslow Library; VOA (on request)"),
  ("VOA valuation basis and comparables used for No. 6 (and No. 9)", "High", "Request to VOA (Council Tax: band review request / Subject Access-type request for property valuation information)", "VOA"),
  ("Wilmslow Band D totals 2019/20-2023/24", "Medium", "Cheshire East council tax setting reports (moderngov) or annual bills", "Cheshire East / owner's bills"),

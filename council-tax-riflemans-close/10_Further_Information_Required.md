@@ -20,7 +20,7 @@ Prepared 12 December 2026. Overall assessment: **WEAK**. These items determine w
 | 4 | Verified GIA of No. 6 and comparables | Medium | On-site measurement to RICS Code of Measuring Practice; EPC area used as proxy | Owner / surveyor |
 | 5 | RESOLVED Dec 2026 - no alterations to No. 6; garage unconverted (owner) | Done | Owner confirmation; Building Control records | Owner / Cheshire East Building Control |
 | 6 | Developer and planning consent for Nos 12 and 14 (Band E bungalows) | High | Planning history (likely 21/1496M or successor); developer; sale prices once registered | Cheshire East planning; HMLR PPD (updates monthly) |
-| 7 | Market sale prices of Nos 12 and 14 | High | HMLR PPD once registered; agents' particulars | HMLR |
+| 7 | Verify reported £750,000 sale of No. 12 (owner report, Dec 2026) and first market sale of No. 14 | High | HMLR PPD once registered (not shown at 12 Dec 2026); selling agent confirmation | HMLR / agent |
 | 8 | Completed sales 1 Apr 1989 - 31 Mar 1993 of comparable Wilmslow houses | High | Wilmslow Express / Manchester Evening News property pages (BNA); Cheshire Archives; local agents' records; VOA sales evidence | Cheshire Archives & Local Studies; Wilmslow Library; VOA (on request) |
 | 9 | VOA valuation basis and comparables used for No. 6 (and No. 9) | High | Request to VOA (Council Tax: band review request / Subject Access-type request for property valuation information) | VOA |
 | 10 | Wilmslow Band D totals 2019/20-2023/24 | Medium | Cheshire East council tax setting reports (moderngov) or annual bills | Cheshire East / owner's bills |
