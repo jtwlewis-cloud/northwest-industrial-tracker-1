@@ -1,6 +1,6 @@
 # North West Industrial & Logistics Availability – Run Report
 
-Run 34 · 2026-12-13
+Run 35 · 2026-12-14
 
 ## 1. Website coverage
 
@@ -37,34 +37,34 @@ Run 34 · 2026-12-13
 ## 2. Property totals
 
 - Agent listings collected (NW industrial, after exclusions): **1,314**
-- Unique properties after de-duplication: **1,081**
-- Advertised available (excluding under offer): **988** properties, **46,629,570 sq ft** (max available area per property, no double counting)
+- Unique properties after de-duplication: **1,080**
+- Advertised available (excluding under offer): **988** properties, **46,610,660 sq ft** (max available area per property, no double counting)
 
 | Availability status | Properties | sq ft |
 |---|---:|---:|
-| Available Now | 225 | 10,201,073 |
-| Available at a Future Date | 89 | 2,772,652 |
+| Available Now | 226 | 10,204,072 |
+| Available at a Future Date | 89 | 2,576,352 |
 | Under Construction | 42 | 2,023,211 |
-| Proposed / Design and Build | 72 | 12,873,955 |
-| Under Offer | 93 | 1,347,947 |
-| Availability Unconfirmed | 560 | 18,758,679 |
+| Proposed / Design and Build | 72 | 13,052,255 |
+| Under Offer | 92 | 1,347,452 |
+| Availability Unconfirmed | 559 | 18,754,770 |
 
 | County | Properties | Available sq ft |
 |---|---:|---:|
 | Greater Manchester | 380 | 13,785,040 |
-| Merseyside | 204 | 8,359,100 |
-| Cheshire | 235 | 12,086,009 |
+| Merseyside | 203 | 8,356,460 |
+| Cheshire | 236 | 12,069,010 |
 | Lancashire | 136 | 6,879,147 |
 | Cumbria | 5 | 48,809 |
-| North Wales | 121 | 5,471,465 |
+| North Wales | 120 | 5,472,194 |
 
 ## 3. Duplicate records
 
-- Properties marketed by more than one of the 19 agents searched (merged into one row): **168**
-- Listing pairs merged: 277 (of which flagged because sizes differ: 23)
-- Ambiguous pairs left separate and flagged for manual checking: **363**
-- Records excluded from floor-space totals to avoid double counting: 70
-- Records with conflicting information between agents (flagged): 158
+- Properties marketed by more than one of the 19 agents searched (merged into one row): **167**
+- Listing pairs merged: 278 (of which flagged because sizes differ: 23)
+- Ambiguous pairs left separate and flagged for manual checking: **366**
+- Records excluded from floor-space totals to avoid double counting: 69
+- Records with conflicting information between agents (flagged): 157
 
 Most common joint instructions:
 
@@ -85,28 +85,28 @@ Most common joint instructions:
 |---|---:|---:|
 | Full postcode | 38 | 4% |
 | Floor area | 31 | 3% |
-| Eaves height | 463 | 43% |
-| Dock-level doors | 923 | 85% |
-| Level-access doors | 774 | 72% |
-| Yard depth | 947 | 88% |
-| Site area | 988 | 91% |
+| Eaves height | 461 | 43% |
+| Dock-level doors | 922 | 85% |
+| Level-access doors | 771 | 71% |
+| Yard depth | 946 | 88% |
+| Site area | 987 | 91% |
 | Power supply | 571 | 53% |
 | EPC rating | 784 | 73% |
 | BREEAM rating | 908 | 84% |
-| Sprinklers | 1056 | 98% |
-| Availability date | 717 | 66% |
+| Sprinklers | 1055 | 98% |
+| Availability date | 715 | 66% |
 | Rent £psf | 864 | 80% |
-| Freehold price | 958 | 89% |
-| Warehouse area | 991 | 92% |
-| Office area | 996 | 92% |
+| Freehold price | 957 | 89% |
+| Warehouse area | 990 | 92% |
+| Office area | 995 | 92% |
 | PDF brochure link | 57 | 5% |
 | Agent contacts | 1 | 0% |
 
 ## 5. Changes since previous search
 
-- Changed: 1
-- Re-listed: 3
-- Removed: 4
+- Changed: 2
+- Re-listed: 4
+- Removed: 5
 
 ## 6. Exclusions applied
 
