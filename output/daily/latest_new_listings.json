@@ -1,129 +1,91 @@
 {
- "sweep_date": "2026-12-14",
+ "sweep_date": "2026-12-15",
  "sweep_time": "05:11",
- "compared_with": "2026-12-11 05:11",
- "run_id": 35,
- "baseline_run_id": 32,
+ "compared_with": "2026-12-14 05:11",
+ "run_id": 36,
+ "baseline_run_id": 35,
  "new_count": 2,
- "new_sqft": 12593.0,
- "returned_count": 4,
- "removed_count": 9,
- "removed_sqft": 93852.0,
- "new_existing_sqft": 15572.0,
- "new_pipeline_sqft": 256145.0,
+ "new_sqft": 13321.0,
+ "returned_count": 6,
+ "removed_count": 1,
+ "removed_sqft": 15202.0,
+ "new_existing_sqft": 18231.0,
+ "new_pipeline_sqft": 60000.0,
  "new": [
   {
-   "property_id": "NW-01231",
-   "name": "Unit 5 Canalside",
-   "postcode": "CH3 9BD",
-   "town": "Tattenhall",
+   "property_id": "NW-01234",
+   "name": "Parc Cybi",
+   "postcode": "LL65 2YQ",
+   "town": "",
+   "county": "North Wales",
+   "submarket": "Holyhead / Anglesey",
+   "max_sqft": 9483.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Freehold",
+   "terms": "Price on Application",
+   "agents": [
+    "Knight Frank"
+   ],
+   "url": "https://www.knightfrank.co.uk/properties/commercial/for-sale/parc-cybi-holyhead-anglesey-ll65/mcc012656720"
+  },
+  {
+   "property_id": "NW-01233",
+   "name": "Former Bike Hire",
+   "postcode": "CW8 2JD",
+   "town": "Delamere",
    "county": "Cheshire",
-   "submarket": "Cheshire West and Chester",
-   "max_sqft": 8453.0,
+   "submarket": "Northwich",
+   "max_sqft": 3838.0,
    "size_band": "Under 10,000 sq ft",
    "availability": "Availability Unconfirmed",
    "build": "Existing",
    "tenure": "Leasehold",
-   "terms": "\u00a376,077 pa",
+   "terms": "\u00a320,000 pa",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/unit-5-canalside-tattenhall-road-tattenhall-chester-ch3-9bd/"
-  },
-  {
-   "property_id": "NW-01232",
-   "name": "Unit 3 The Forge, Bedford Street, Parr Industrial Estate, St Helens, Merseyside",
-   "postcode": "WA9 1PN",
-   "town": "St Helens",
-   "county": "Merseyside",
-   "submarket": "St Helens",
-   "max_sqft": 4140.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Available Now",
-   "build": "New Build",
-   "tenure": "Leasehold",
-   "terms": "On application",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/the-forge-bedford-street-st-helens-merseyside/"
+   "url": "https://legatowen.co.uk/property/former-bike-hire-forestry-commission-delamere-northwich-cw8-2jd/"
   }
  ],
  "returned": [
   {
-   "property_id": "NW-00217",
-   "name": "Crewe 145 Indurent",
-   "postcode": "CW2 5PG",
-   "town": "Crewe",
-   "county": "Cheshire",
-   "submarket": "Crewe",
-   "max_sqft": 143000.0,
-   "size_band": "100,000\u2013250,000 sq ft",
-   "availability": "Available at a Future Date",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/crewe-145-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
-  },
-  {
-   "property_id": "NW-00478",
-   "name": "Secure Open Storage, Leigh Trading Estate, Leigh, Greater Manchester",
-   "postcode": "WN7 3BD",
-   "town": "Leigh",
-   "county": "Greater Manchester",
-   "submarket": "Wigan",
-   "max_sqft": null,
-   "size_band": "Size Not Disclosed",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/secure-open-storage-leigh-trading-estate-leigh-greater-manchester/"
-  },
-  {
-   "property_id": "NW-01161",
-   "name": "Unit 2B Gateway",
-   "postcode": "CH5 2RA",
-   "town": "Deeside",
-   "county": "North Wales",
-   "submarket": "Deeside",
-   "max_sqft": 113145.0,
-   "size_band": "100,000\u2013250,000 sq ft",
-   "availability": "Proposed / Design and Build",
-   "build": "Design & Build",
-   "tenure": "Leasehold / Freehold",
-   "terms": "",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-2b-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
-  },
-  {
-   "property_id": "NW-01183",
-   "name": "Unit 7",
-   "postcode": "CH5 2QD",
-   "town": "Sandycroft",
-   "county": "North Wales",
-   "submarket": "Deeside",
-   "max_sqft": 2979.0,
+   "property_id": "NW-00235",
+   "name": "Price Street Business Centre",
+   "postcode": "CH41 4JQ",
+   "town": "Birkenhead",
+   "county": "Merseyside",
+   "submarket": "Birkenhead",
+   "max_sqft": 2640.0,
    "size_band": "Under 10,000 sq ft",
    "availability": "Availability Unconfirmed",
-   "build": "Existing \u2013 Refurbished",
+   "build": "Existing",
    "tenure": "Leasehold",
-   "terms": "\u00a38.50 psf",
+   "terms": "On application",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/unit-7-engineer-park-sandycroft-deeside-ch5-2qd/"
-  }
- ],
- "removed": [
+   "url": "https://legatowen.co.uk/property/price-street-business-centre-price-street-birkenhead-ch41-4jq/"
+  },
+  {
+   "property_id": "NW-00246",
+   "name": "Unit 1 Hampton Heath Industrial Estate",
+   "postcode": "SY14 8LU",
+   "town": "Malpas",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 495.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-1-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
+  },
   {
    "property_id": "NW-00452",
    "name": "Mersey Gateway Park, Ditton Road, Widnes, Cheshire",
@@ -141,42 +103,6 @@
     "B8 Real Estate"
    ],
    "url": "https://www.b8re.com/properties/mersey-gateway-park-ditton-road-widnes-cheshire/"
-  },
-  {
-   "property_id": "NW-01219",
-   "name": "STEALTH Unit 5 Northern Gateway",
-   "postcode": "CH5 2RD",
-   "town": "Deeside",
-   "county": "North Wales",
-   "submarket": "Deeside",
-   "max_sqft": 30000.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Available at a Future Date",
-   "build": "Existing",
-   "tenure": "Leasehold / Freehold",
-   "terms": "\u00a39.75 psf",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/stealth-unit-5-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
-  },
-  {
-   "property_id": "NW-00367",
-   "name": "Bahama Road, Haydock, Merseyside",
-   "postcode": "WA11 9XB",
-   "town": "Haydock",
-   "county": "Merseyside",
-   "submarket": "Haydock / St Helens (M6 J23)",
-   "max_sqft": 13251.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold, Freehold",
-   "terms": "\u00a373,500",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/1-bahama-road-st-helens-merseyside/"
   },
   {
    "property_id": "NW-00632",
@@ -197,42 +123,6 @@
    "url": "https://www.commercialpropertypartners.co.uk/properties/manchester-road-ashton-under-lyne-greater-manchester"
   },
   {
-   "property_id": "NW-01179",
-   "name": "Unit 6",
-   "postcode": "CH5 2QD",
-   "town": "Sandycroft",
-   "county": "North Wales",
-   "submarket": "Deeside",
-   "max_sqft": 2916.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Under Offer",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "\u00a38.50 psf",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-6-engineer-park-sandycroft-deeside-ch5-2qd/"
-  },
-  {
-   "property_id": "NW-00235",
-   "name": "Price Street Business Centre",
-   "postcode": "CH41 4JQ",
-   "town": "Birkenhead",
-   "county": "Merseyside",
-   "submarket": "Birkenhead",
-   "max_sqft": 2640.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "On application",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/price-street-business-centre-price-street-birkenhead-ch41-4jq/"
-  },
-  {
    "property_id": "NW-01114",
    "name": "B18 Ashmount Enterprise Park",
    "postcode": "CH6 5YL",
@@ -251,52 +141,79 @@
    "url": "https://legatowen.co.uk/property/b18-ashmount-enterprise-park-a55-north-wales-aber-road-flint-flintshire-ch6-5yl/"
   },
   {
-   "property_id": "NW-00291",
-   "name": "Unit 9d Valley Business Park",
-   "postcode": "CH41 7ED",
-   "town": "Birkenhead",
-   "county": "Merseyside",
-   "submarket": "Birkenhead",
-   "max_sqft": 1534.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Under Offer",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "\u00a316,874 pa",
+   "property_id": "NW-01219",
+   "name": "STEALTH Unit 5 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 30000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a39.75 psf",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/unit-9d-valley-business-park-m53-valley-road-birkenhead-wirral-ch41-7ed/"
-  },
+   "url": "https://legatowen.co.uk/property/stealth-unit-5-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  }
+ ],
+ "removed": [
   {
-   "property_id": "NW-00246",
-   "name": "Unit 1 Hampton Heath Industrial Estate",
-   "postcode": "SY14 8LU",
-   "town": "Malpas",
+   "property_id": "NW-01033",
+   "name": "Units 8 & 9 Premier Park",
+   "postcode": "CW7 3PR",
+   "town": "Winsford",
    "county": "Cheshire",
-   "submarket": "Cheshire West and Chester",
-   "max_sqft": 495.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Under Offer",
+   "submarket": "Winsford",
+   "max_sqft": 15202.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
    "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a38.75 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/units-8-9-premier-park-road-one-winsford-cw7-3pr/"
+  }
+ ],
+ "new_joint_agents": [
+  {
+   "property_id": "NW-00007",
+   "name": "Crewe 145 & 210, Panattoni Park - Phase 1, Panattoni Park",
+   "postcode": "CW2 5PG",
+   "town": "Crewe",
+   "county": "Cheshire",
+   "submarket": "Crewe",
+   "max_sqft": 208300.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Design & Build",
    "tenure": "Leasehold",
    "terms": "",
    "agents": [
+    "DTRE",
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/unit-1-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
+   "url": "https://dtre.com/search/properties/145500-crewe-145-210-panattoni-park-phase-1-panattoni-park-crewe",
+   "added_agents": [
+    "Legat Owen"
+   ]
   }
  ],
- "new_joint_agents": [],
  "by_county": {
-  "Cheshire": 2,
+  "Cheshire": 3,
+  "North Wales": 3,
   "Merseyside": 1,
-  "Greater Manchester": 1,
-  "North Wales": 2
+  "Greater Manchester": 1
  },
  "by_agent": {
-  "Legat Owen": 4,
-  "B8 Real Estate": 2
+  "Legat Owen": 5,
+  "Knight Frank": 1,
+  "B8 Real Estate": 1,
+  "CPP (Commercial Property Partners)": 1
  },
  "newly_covered_sources": [],
  "sources_not_ok": [
@@ -316,6 +233,6 @@
    "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
   }
  ],
- "total_available": 988,
- "total_available_sqft": 46610660.0
+ "total_available": 993,
+ "total_available_sqft": 46643689.0
 }

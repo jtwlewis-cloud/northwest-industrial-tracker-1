@@ -1,0 +1,238 @@
+{
+ "sweep_date": "2026-12-15",
+ "sweep_time": "05:11",
+ "compared_with": "2026-12-14 05:11",
+ "run_id": 36,
+ "baseline_run_id": 35,
+ "new_count": 2,
+ "new_sqft": 13321.0,
+ "returned_count": 6,
+ "removed_count": 1,
+ "removed_sqft": 15202.0,
+ "new_existing_sqft": 18231.0,
+ "new_pipeline_sqft": 60000.0,
+ "new": [
+  {
+   "property_id": "NW-01234",
+   "name": "Parc Cybi",
+   "postcode": "LL65 2YQ",
+   "town": "",
+   "county": "North Wales",
+   "submarket": "Holyhead / Anglesey",
+   "max_sqft": 9483.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Freehold",
+   "terms": "Price on Application",
+   "agents": [
+    "Knight Frank"
+   ],
+   "url": "https://www.knightfrank.co.uk/properties/commercial/for-sale/parc-cybi-holyhead-anglesey-ll65/mcc012656720"
+  },
+  {
+   "property_id": "NW-01233",
+   "name": "Former Bike Hire",
+   "postcode": "CW8 2JD",
+   "town": "Delamere",
+   "county": "Cheshire",
+   "submarket": "Northwich",
+   "max_sqft": 3838.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a320,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/former-bike-hire-forestry-commission-delamere-northwich-cw8-2jd/"
+  }
+ ],
+ "returned": [
+  {
+   "property_id": "NW-00235",
+   "name": "Price Street Business Centre",
+   "postcode": "CH41 4JQ",
+   "town": "Birkenhead",
+   "county": "Merseyside",
+   "submarket": "Birkenhead",
+   "max_sqft": 2640.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "On application",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/price-street-business-centre-price-street-birkenhead-ch41-4jq/"
+  },
+  {
+   "property_id": "NW-00246",
+   "name": "Unit 1 Hampton Heath Industrial Estate",
+   "postcode": "SY14 8LU",
+   "town": "Malpas",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 495.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-1-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
+  },
+  {
+   "property_id": "NW-00452",
+   "name": "Mersey Gateway Park, Ditton Road, Widnes, Cheshire",
+   "postcode": "WA8 0NZ",
+   "town": "Widnes",
+   "county": "Cheshire",
+   "submarket": "Widnes",
+   "max_sqft": 30000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/mersey-gateway-park-ditton-road-widnes-cheshire/"
+  },
+  {
+   "property_id": "NW-00632",
+   "name": "Manchester Road, Ashton-Under-Lyne, Greater Manchester, OL7 0DA",
+   "postcode": "OL7 0DA",
+   "town": "",
+   "county": "Greater Manchester",
+   "submarket": "Tameside",
+   "max_sqft": 10746.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "On application",
+   "agents": [
+    "CPP (Commercial Property Partners)"
+   ],
+   "url": "https://www.commercialpropertypartners.co.uk/properties/manchester-road-ashton-under-lyne-greater-manchester"
+  },
+  {
+   "property_id": "NW-01114",
+   "name": "B18 Ashmount Enterprise Park",
+   "postcode": "CH6 5YL",
+   "town": "Flint",
+   "county": "North Wales",
+   "submarket": "Flint",
+   "max_sqft": 2270.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a319,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/b18-ashmount-enterprise-park-a55-north-wales-aber-road-flint-flintshire-ch6-5yl/"
+  },
+  {
+   "property_id": "NW-01219",
+   "name": "STEALTH Unit 5 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 30000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a39.75 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/stealth-unit-5-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-01033",
+   "name": "Units 8 & 9 Premier Park",
+   "postcode": "CW7 3PR",
+   "town": "Winsford",
+   "county": "Cheshire",
+   "submarket": "Winsford",
+   "max_sqft": 15202.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a38.75 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/units-8-9-premier-park-road-one-winsford-cw7-3pr/"
+  }
+ ],
+ "new_joint_agents": [
+  {
+   "property_id": "NW-00007",
+   "name": "Crewe 145 & 210, Panattoni Park - Phase 1, Panattoni Park",
+   "postcode": "CW2 5PG",
+   "town": "Crewe",
+   "county": "Cheshire",
+   "submarket": "Crewe",
+   "max_sqft": 208300.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Design & Build",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "DTRE",
+    "Legat Owen"
+   ],
+   "url": "https://dtre.com/search/properties/145500-crewe-145-210-panattoni-park-phase-1-panattoni-park-crewe",
+   "added_agents": [
+    "Legat Owen"
+   ]
+  }
+ ],
+ "by_county": {
+  "Cheshire": 3,
+  "North Wales": 3,
+  "Merseyside": 1,
+  "Greater Manchester": 1
+ },
+ "by_agent": {
+  "Legat Owen": 5,
+  "Knight Frank": 1,
+  "B8 Real Estate": 1,
+  "CPP (Commercial Property Partners)": 1
+ },
+ "newly_covered_sources": [],
+ "sources_not_ok": [
+  {
+   "agent": "CBRE",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Williams Sillitoe",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "agent": "Colliers",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
+  }
+ ],
+ "total_available": 993,
+ "total_available_sqft": 46643689.0
+}
