@@ -1,273 +1,55 @@
 {
- "sweep_date": "2026-12-17",
+ "sweep_date": "2026-12-18",
  "sweep_time": "05:11",
- "compared_with": "2026-12-16 05:12",
- "run_id": 38,
- "baseline_run_id": 37,
- "new_count": 11,
- "new_sqft": 117589.0,
- "returned_count": 3,
+ "compared_with": "2026-12-17 05:11",
+ "run_id": 39,
+ "baseline_run_id": 38,
+ "new_count": 2,
+ "new_sqft": 10032.0,
+ "returned_count": 2,
  "removed_count": 5,
- "removed_sqft": 88107.0,
- "new_existing_sqft": 123176.0,
- "new_pipeline_sqft": 7000.0,
+ "removed_sqft": 51408.0,
+ "new_existing_sqft": 10032.0,
+ "new_pipeline_sqft": 75500.0,
  "new": [
   {
-   "property_id": "NW-01236",
-   "name": "Hammerstone Road, Manchester, M18 8EQ",
-   "postcode": "M18 8EQ",
+   "property_id": "NW-01247",
+   "name": "Unit 3 Venture Court",
+   "postcode": "BB5 5WH",
    "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Manchester",
-   "max_sqft": 70825.0,
-   "size_band": "50,000\u2013100,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a34.67 psf",
-   "agents": [
-    "BC Real Estate"
-   ],
-   "url": "https://bcrealestate.co.uk/property/hammerstone-roadmanchester-m18-8eq/"
-  },
-  {
-   "property_id": "NW-01239",
-   "name": "Unit 320 Metroplex Business Park, Salford, M50 2UE",
-   "postcode": "M50 2UE",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Salford Quays",
-   "max_sqft": 23892.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "BC Real Estate"
-   ],
-   "url": "https://bcrealestate.co.uk/property/unit-320-metroplex-business-park-salford-m50-2ue/"
-  },
-  {
-   "property_id": "NW-01237",
-   "name": "Unit 1, Wheatsheaf Industrial Estate, Labtec Street, Salford, M27 8SE",
-   "postcode": "M27 8SE",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Swinton / Pendlebury",
-   "max_sqft": 7996.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "BC Real Estate"
-   ],
-   "url": "https://bcrealestate.co.uk/property/unit-1-wheatsheaf-industrial-estate-labtec-street-manchester-m27-8se/"
-  },
-  {
-   "property_id": "NW-01245",
-   "name": "Unit K Westport Complex",
-   "postcode": "L20 8EW",
-   "town": "Liverpool",
-   "county": "Merseyside",
-   "submarket": "Bootle / Liverpool Docks",
-   "max_sqft": 5835.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a330,000 pa",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-k-westport-complex-bankhall-lane-liverpool-merseyside-l20-8ew/"
-  },
-  {
-   "property_id": "NW-01240",
-   "name": "Unit 8, Westlink Business Park, Salford, M50 1DE",
-   "postcode": "M50 1DE",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Salford Quays",
-   "max_sqft": 2498.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "BC Real Estate"
-   ],
-   "url": "https://bcrealestate.co.uk/property/unit-8-westlink-business-park-salford-m50-1de/"
-  },
-  {
-   "property_id": "NW-01241",
-   "name": "Unit 9, Agecroft Network Centre, Salford, M27 8WA",
-   "postcode": "M27 8WA",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Swinton / Pendlebury",
-   "max_sqft": 2347.0,
+   "county": "Lancashire",
+   "submarket": "Hyndburn / Accrington",
+   "max_sqft": 5024.0,
    "size_band": "Under 10,000 sq ft",
    "availability": "Availability Unconfirmed",
    "build": "Existing \u2013 Refurbished",
    "tenure": "Leasehold",
-   "terms": "",
+   "terms": "Rent on application",
    "agents": [
-    "BC Real Estate"
+    "Savills"
    ],
-   "url": "https://bcrealestate.co.uk/property/unit-9-agecroft-network-centre-salford-m27-8wa/"
+   "url": "https://search.savills.com/property-detail/gb0458l450082"
   },
   {
-   "property_id": "NW-01238",
-   "name": "Unit 11, Westlink Business Park, Salford, M50 1DE",
-   "postcode": "M50 1DE",
+   "property_id": "NW-01248",
+   "name": "Unit 4 Venture Court",
+   "postcode": "BB5 5WH",
    "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Salford Quays",
-   "max_sqft": 1911.0,
+   "county": "Lancashire",
+   "submarket": "Hyndburn / Accrington",
+   "max_sqft": 5008.0,
    "size_band": "Under 10,000 sq ft",
    "availability": "Availability Unconfirmed",
-   "build": "Existing",
+   "build": "Existing \u2013 Refurbished",
    "tenure": "Leasehold",
-   "terms": "",
+   "terms": "Rent on application",
    "agents": [
-    "BC Real Estate"
+    "Savills"
    ],
-   "url": "https://bcrealestate.co.uk/property/unit-11-westlink-business-park-salford-m50-1de/"
-  },
-  {
-   "property_id": "NW-01242",
-   "name": "Unit 1, 304 Cleveland Street",
-   "postcode": "CH41 4HE",
-   "town": "Birkenhead",
-   "county": "Merseyside",
-   "submarket": "Birkenhead",
-   "max_sqft": 1075.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a315,000 pa",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-1-304-cleveland-street-birkenhead-ch41-4he/"
-  },
-  {
-   "property_id": "NW-01243",
-   "name": "Unit 9, 106 Bridge Street",
-   "postcode": "CH41 1AN",
-   "town": "Birkenhead",
-   "county": "Merseyside",
-   "submarket": "Birkenhead",
-   "max_sqft": 678.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a38,500 pa",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-9-106-bridge-street-birkenhead-ch41-1an/"
-  },
-  {
-   "property_id": "NW-01244",
-   "name": "Unit B1, 2 Livingstone Street",
-   "postcode": "CH41 4HE",
-   "town": "Birkenhead",
-   "county": "Merseyside",
-   "submarket": "Birkenhead",
-   "max_sqft": 532.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-b1-2-livingstone-street-birkenhead-ch41-4he/"
-  },
-  {
-   "property_id": "NW-01246",
-   "name": "Concreit, Lake Road, Trafford Park, Greater Manchester",
-   "postcode": "M17 1WH",
-   "town": "Trafford Park",
-   "county": "Greater Manchester",
-   "submarket": "Trafford Park",
-   "max_sqft": null,
-   "size_band": "Size Not Disclosed",
-   "availability": "Available Now",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "On application",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/concreit-lake-road-trafford-park-greater-manchester/"
+   "url": "https://search.savills.com/property-detail/gb0458l450083"
   }
  ],
  "returned": [
-  {
-   "property_id": "NW-00220",
-   "name": "Crewe 7 Indurent",
-   "postcode": "CW2 5PG",
-   "town": "Crewe",
-   "county": "Cheshire",
-   "submarket": "Crewe",
-   "max_sqft": 7000.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Available at a Future Date",
-   "build": "New Build",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/crewe-7-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
-  },
-  {
-   "property_id": "NW-00632",
-   "name": "Manchester Road, Ashton-Under-Lyne, Greater Manchester, OL7 0DA",
-   "postcode": "OL7 0DA",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Tameside",
-   "max_sqft": 10746.0,
-   "size_band": "10,000\u201325,000 sq ft",
-   "availability": "Under Offer",
-   "build": "Existing",
-   "tenure": "Leasehold / Freehold",
-   "terms": "On application",
-   "agents": [
-    "CPP (Commercial Property Partners)"
-   ],
-   "url": "https://www.commercialpropertypartners.co.uk/properties/manchester-road-ashton-under-lyne-greater-manchester"
-  },
-  {
-   "property_id": "NW-01075",
-   "name": "Oakbank Bolesworth",
-   "postcode": "CH3 9HL",
-   "town": "Tattenhall",
-   "county": "Cheshire",
-   "submarket": "Cheshire West and Chester",
-   "max_sqft": 5587.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/oakbank-bolesworth-bolesworth-road-tattenhall-cheshire-ch3-9hl/"
-  }
- ],
- "removed": [
   {
    "property_id": "NW-01133",
    "name": "STEALTH Unit 2 Northern Gateway",
@@ -303,95 +85,153 @@
     "Legat Owen"
    ],
    "url": "https://legatowen.co.uk/property/stealth-unit-6-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
-  },
+  }
+ ],
+ "removed": [
   {
-   "property_id": "NW-00298",
-   "name": "Units H J & K Westport Complex",
-   "postcode": "L20 8EW",
-   "town": "Liverpool",
-   "county": "Merseyside",
-   "submarket": "Bootle / Liverpool Docks",
-   "max_sqft": 5835.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a330,000 pa",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/units-h-j-k-westport-complex-bankhall-lane-liverpool-merseyside-l20-8ew/"
-  },
-  {
-   "property_id": "NW-00242",
-   "name": "The Croft - Unit 4A Phase 2",
-   "postcode": "CH62 3PN",
-   "town": "Wirral International Business Park",
-   "county": "Merseyside",
-   "submarket": "Bromborough / Wirral",
-   "max_sqft": 5772.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Available Now",
-   "build": "Existing",
+   "property_id": "NW-01166",
+   "name": "Unit 3 Gateway",
+   "postcode": "CH5 2RA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 37000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
    "tenure": "Leasehold / Freehold",
    "terms": "",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/the-croft-unit-4a-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
+   "url": "https://legatowen.co.uk/property/unit-3-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
   },
   {
-   "property_id": "NW-00875",
-   "name": "Unit 4 Momentum at Blackburn",
-   "postcode": "BB1 2NG",
-   "town": "Roundhouse Way",
-   "county": "Lancashire",
-   "submarket": "Blackburn",
-   "max_sqft": 1000.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Under Offer",
-   "build": "New Build",
-   "tenure": "Leasehold",
-   "terms": "\u00a314,000 pa",
-   "agents": [
-    "Taylor Weaver"
-   ],
-   "url": "https://www.taylorweaver.co.uk/property/details/5542/unit-4-momentum-at-blackburn-roundhouse-way-blackburn-bb1-2ng-industrial"
-  }
- ],
- "new_joint_agents": [
-  {
-   "property_id": "NW-00122",
-   "name": "Unit 4B, Mount Pleasant Business CentreOldham, OL4 1JP",
-   "postcode": "OL4 1JP",
-   "town": "",
-   "county": "Greater Manchester",
-   "submarket": "Oldham",
-   "max_sqft": 5667.0,
+   "property_id": "NW-01221",
+   "name": "Units 7 And 8",
+   "postcode": "CH5 2QD",
+   "town": "Sandycroft",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 5959.0,
    "size_band": "Under 10,000 sq ft",
    "availability": "Availability Unconfirmed",
    "build": "Existing \u2013 Refurbished",
    "tenure": "Leasehold",
-   "terms": "",
+   "terms": "\u00a38.50 psf",
    "agents": [
-    "BC Real Estate"
+    "Legat Owen"
    ],
-   "url": "https://bcrealestate.co.uk/property/unit-4b-mount-pleasant-business-centreoldham-ol4-1jp/",
+   "url": "https://legatowen.co.uk/property/units-7-and-8-engineer-park-sandycroft-deeside-ch5-2qd/"
+  },
+  {
+   "property_id": "NW-00863",
+   "name": "Unit 19 Yarrow Business Centre",
+   "postcode": "PR6 0LP",
+   "town": "Yarrow Road",
+   "county": "Lancashire",
+   "submarket": "Chorley",
+   "max_sqft": 4586.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a319,750 Per Annum",
+   "agents": [
+    "Taylor Weaver"
+   ],
+   "url": "https://www.taylorweaver.co.uk/property/details/1112/unit-19-yarrow-business-centre-yarrow-road-chorley-pr6-0lp-industrial"
+  },
+  {
+   "property_id": "NW-00977",
+   "name": "Unit 28, Longwood Estate Trafford Park",
+   "postcode": "M17 1PZ",
+   "town": "Manchester",
+   "county": "Greater Manchester",
+   "submarket": "Trafford Park",
+   "max_sqft": 3410.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "",
+   "terms": "\u00a346,000 pa",
+   "agents": [
+    "Indurent (landlord)"
+   ],
+   "url": "https://www.indurent.com/industrial-estates/longwood-estate-trafford-park/unit-28/"
+  },
+  {
+   "property_id": "NW-00948",
+   "name": "North West Unit 98, Compass Industrial Park",
+   "postcode": "L24 1YA",
+   "town": "Liverpool",
+   "county": "Merseyside",
+   "submarket": "Speke / Halewood",
+   "max_sqft": 453.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "",
+   "terms": "\u00a38,100 pa",
+   "agents": [
+    "Indurent (landlord)"
+   ],
+   "url": "https://www.indurent.com/industrial-estates/compass-industrial-park/north-west-unit-98/"
+  }
+ ],
+ "new_joint_agents": [
+  {
+   "property_id": "NW-00543",
+   "name": "Unit 4 Atlantic Park",
+   "postcode": "L30 4AB",
+   "town": "Bootle",
+   "county": "Merseyside",
+   "submarket": "Netherton / Aintree",
+   "max_sqft": 119063.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Available Now",
+   "build": "New Build",
+   "tenure": "Leasehold",
+   "terms": "Rent on application",
+   "agents": [
+    "Savills",
+    "B8 Real Estate"
+   ],
+   "url": "https://search.savills.com/property-detail/gb0458l450114",
    "added_agents": [
-    "BC Real Estate"
+    "Savills"
+   ]
+  },
+  {
+   "property_id": "NW-00565",
+   "name": "Unit 7 Atlantic Park",
+   "postcode": "L30 4AB",
+   "town": "Bootle",
+   "county": "Merseyside",
+   "submarket": "Netherton / Aintree",
+   "max_sqft": 55779.0,
+   "size_band": "50,000\u2013100,000 sq ft",
+   "availability": "Available Now",
+   "build": "New Build",
+   "tenure": "Leasehold",
+   "terms": "Rent on application",
+   "agents": [
+    "Savills",
+    "B8 Real Estate"
+   ],
+   "url": "https://search.savills.com/property-detail/gb0458l450123",
+   "added_agents": [
+    "Savills"
    ]
   }
  ],
  "by_county": {
-  "Greater Manchester": 8,
-  "Merseyside": 4,
-  "Cheshire": 2
+  "Lancashire": 2,
+  "North Wales": 2
  },
  "by_agent": {
-  "BC Real Estate": 6,
-  "Legat Owen": 6,
-  "B8 Real Estate": 1,
-  "CPP (Commercial Property Partners)": 1
+  "Savills": 2,
+  "Legat Owen": 2
  },
  "newly_covered_sources": [],
  "sources_not_ok": [
@@ -412,5 +252,5 @@
   }
  ],
  "total_available": 1000,
- "total_available_sqft": 46702182.0
+ "total_available_sqft": 46665048.0
 }
