@@ -75,7 +75,7 @@ def main(argv=None):
         from .pipeline import run_daily
         from .report import ReportBuilder
         today = datetime.now(settings.tz).date()
-        s = run_daily(settings, today, a.days, only, kind="backtest")
+        s = run_daily(settings, today, a.days + 1, only, kind="backtest")  # report window + today
         print(json.dumps(s, indent=2))
         md, xl, rows = ReportBuilder(settings, today).run(record=False)
         print(f"Backtest report: {md}\nExcel: {xl}\nApplications in report: {len(rows)}")
