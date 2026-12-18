@@ -50,13 +50,17 @@ python -m pytest -q
 
 ## Coverage position (verified 18 Dec 2026 from the cloud environment)
 
-| Route | Authorities |
+| Route | Authorities (backtest 11–18 Dec 2026) |
 |---|---|
-| Official Idox portal searched directly | Bury, Oldham, Stockport, Tameside, Wigan, West Lancashire, Chorley & South Ribble (shared), Halton (intermittent) |
-| Official portal blocks cloud/datacentre IPs (Idox firewall IDX002, resets or 403) | Trafford, Bolton, Sefton, Knowsley, St Helens, Cheshire West, Blackpool, Wyre, Lancaster, Liverpool, Cheshire East, Warrington, Wirral, Flintshire (Agile API) |
+| Official Idox portal searched directly | Bury, Oldham, Stockport, Tameside, Wigan, Knowsley, Halton, Chorley & South Ribble (shared), West Lancashire; plus PINS NSIP register |
+| Official portal blocks cloud/datacentre IPs (Idox firewall IDX002, resets or 403) | Trafford, Bolton, Sefton, St Helens, Cheshire West, Blackpool, Wyre, Lancaster, Liverpool, Cheshire East, Warrington, Wirral, Flintshire (Agile API). Knowsley and Halton are intermittent |
 | Migrated to Arcus (Salesforce) register – no direct adapter yet | Manchester, Salford, Rochdale, Burnley |
-| PlanIt aggregator returns data | Manchester, Trafford, Salford, Bolton, Bury, Oldham, Rochdale, Stockport, Tameside, Wigan, Knowsley, Sefton, St Helens, Cheshire West, Halton, Chorley, West Lancs, Fylde, Wyre, Lancaster, Burnley |
-| PlanIt returned **no data** at test | Liverpool, Wirral, Cheshire East, Warrington, Blackburn, Blackpool, Preston, Pendle, Hyndburn, Ribble Valley, Rossendale, Lancashire CC, Cumberland, Westmorland & Furness, Lake District NPA, all North Wales LPAs |
+| Covered via PlanIt aggregator | Manchester, Trafford*, Salford, Bolton, Rochdale, Cheshire West, Sefton*, St Helens*, Fylde*, Wyre*, Lancaster, Burnley, Pendle, Hyndburn, Lancashire CC (*low volume – likely crawl lag) |
+| PlanIt has **no data** (confirmed twice) | Liverpool, Wirral, Cheshire East, Warrington, Blackburn, Blackpool, Preston, Ribble Valley, Rossendale |
+| Not yet searched – PlanIt rate limit (hourly catch-up retries) | Cumberland, Westmorland & Furness, Lake District NPA, Flintshire, Wrexham, Denbighshire, Conwy, Anglesey |
+
+PlanIt allows roughly 10 queries before refusing for about an hour, so the scheduler searches core markets first,
+stops at the first refusal and retries the remainder hourly until 22:00.
 
 **Implication:** the biggest coverage lever is *where* the radar runs. Run from a UK fixed-IP machine (C&W office
 network / VM, or a desktop) and most blocked Idox portals are expected to become directly searchable; this must be
