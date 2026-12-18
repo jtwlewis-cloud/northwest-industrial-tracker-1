@@ -40,23 +40,39 @@ class Classifier:
         self.ha_ac = self.cfg["size"]["ha_to_acres"]
 
     # ------------------------------------------------------------------ screen
-    def screen(self, text: str) -> bool:
-        """Cheap first-pass relevance test on the headline description."""
+    ADDRESS_SIGNAL = re.compile(
+        r"industrial estate|trading estate|business park|distribution|logistics|manufactur|factory|"
+        r"\bworks\b|brickworks|mill\b|depot|warehouse|enterprise (park|zone)|\b(ltd|limited|plc)\b", re.I)
+    ADDRESS_WORKS = re.compile(r"demoli|redevelop|change of use|extension|erection|outline|hybrid|"
+                               r"new (building|unit)|cladding|mezzanine|external storage", re.I)
+    MINOR_REF = re.compile(r"(/|^)(HH|HHA|HOU|FULHH|TPO|TCA|TCON|ADV|AD|LBC|PDE|WTTPO|NOT|TEL)(/|$)", re.I)
+
+    def screen(self, text: str, address: str = "") -> bool:
+        """Cheap first-pass relevance test on the headline description (and address)."""
         t = text or ""
+        if address and self.ADDRESS_SIGNAL.search(address) and self.ADDRESS_WORKS.search(t) \
+                and not self.re_excl.search(t):
+            return True
         if self.re_dc.search(t):
             return True
         ind = self.re_ind.search(t)
         power = self.re_power.search(t)
         if not ind and not (power and not self.power_ctx):
             # Large anonymous employment schemes still worth catching
-            if self.re_early.search(t) and re.search(r"employment|commercial|business", t, re.I):
-                pass
-            else:
+            # Early-stage schemes only qualify on an explicit employment/industrial signal;
+            # generic "commercial units" in residential-led schemes do not.
+            if not (self.re_early.search(t) and re.search(
+                    r"employment (land|floorspace|development|uses|park|site)|business park|industrial|"
+                    r"commercial (and|&) (employment|industrial)", t, re.I)):
                 return False
         if self.re_excl.search(t):
             big = self._max_area_sqft(t)
             return bool(big and big >= 5000)
         return True
+
+    @staticmethod
+    def truncated(text: str) -> bool:
+        return bool(re.search(r"(\.\.\.|…)\s*$", text or ""))
 
     # --------------------------------------------------------------- classify
     def categorise(self, app: Application) -> None:

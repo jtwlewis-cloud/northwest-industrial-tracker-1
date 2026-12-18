@@ -19,6 +19,7 @@ http:
   delay_between_requests: 1.5      # polite crawl delay, seconds
   max_retries: 3
   max_result_pages: 40
+  planit_delay_seconds: 8         # PlanIt enforces per-client limits; keep ≤ ~1 call per area per run
 
 paths:
   database: data/radar.sqlite

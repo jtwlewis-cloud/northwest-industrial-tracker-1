@@ -28,35 +28,38 @@ authorities:
     name: Manchester City Council
     sub_region: Greater Manchester
     region: north_west
-    portal_system: idox
-    portal_url: https://pa.manchester.gov.uk/online-applications
+    portal_system: arcus
+    portal_url: https://arcusbe.manchester.gov.uk/pr/s/register-view?c__r=Arcus_BE_Public_Register
     landing_page: https://www.manchester.gov.uk/planning
     planit_area: Manchester
-    sources: [idox, planit]
+    sources: [planit]
     url_status: unverified
+    url_note: "Council has migrated to the Arcus (Salesforce) public register – no direct adapter yet; aggregator used"
 
   - id: trafford
     name: Trafford Council
     sub_region: Greater Manchester
     region: north_west
     portal_system: idox
-    portal_url: https://publicaccess.trafford.gov.uk/online-applications
+    portal_url: https://pa.trafford.gov.uk/online-applications
     landing_page: https://www.trafford.gov.uk/planning-and-development
     planit_area: Trafford
     sources: [idox, planit]
     url_status: unverified
     core_market: true          # Trafford Park
+    url_note: "Official portal host confirmed from PlanIt record links 18 Dec 2026; publicaccess.trafford host resets connections"
 
   - id: salford
     name: Salford City Council
     sub_region: Greater Manchester
     region: north_west
-    portal_system: idox
-    portal_url: https://publicaccess.salford.gov.uk/publicaccess
+    portal_system: arcus
+    portal_url: https://salfordcitycouncil.my.site.com/pr/s/register-view?c__r=Arcus_BE_Public_Register
     landing_page: https://www.salford.gov.uk/planning-building-and-regeneration/planning-applications/view-or-comment-on-a-planning-application
     planit_area: Salford
-    sources: [idox, planit]
+    sources: [planit]
     url_status: unverified
+    url_note: "Council has migrated to the Arcus (Salesforce) public register – no direct adapter yet; aggregator used"
 
   - id: bolton
     name: Bolton Council
@@ -73,12 +76,13 @@ authorities:
     name: Bury Council
     sub_region: Greater Manchester
     region: north_west
-    portal_system: unknown
-    portal_url: null
+    portal_system: idox
+    portal_url: https://planning.bury.gov.uk/online-applications
     landing_page: https://www.bury.gov.uk/planning-building-control/planning-permission
     planit_area: Bury
-    sources: [planit]
+    sources: [idox, planit]
     url_status: unverified
+    url_note: "Official portal host confirmed from PlanIt record links 18 Dec 2026"
 
   - id: oldham
     name: Oldham Council
@@ -95,23 +99,25 @@ authorities:
     name: Rochdale Borough Council
     sub_region: Greater Manchester
     region: north_west
-    portal_system: idox
-    portal_url: https://publicaccess.rochdale.gov.uk/online-applications
+    portal_system: arcus
+    portal_url: https://account.rochdale.gov.uk/pr/s/register-view?c__r=Arcus_BE_Public_Register
     landing_page: https://www.rochdale.gov.uk/planning-permission/search-planning-applications
     planit_area: Rochdale
-    sources: [idox, planit]
+    sources: [planit]
     url_status: unverified
+    url_note: "Council has migrated to the Arcus (Salesforce) public register – no direct adapter yet; aggregator used"
 
   - id: stockport
     name: Stockport Council
     sub_region: Greater Manchester
     region: north_west
-    portal_system: other
-    portal_url: null
+    portal_system: idox
+    portal_url: https://planning.stockport.gov.uk/PlanningData-live
     landing_page: https://www.stockport.gov.uk/find-planning-applications
     planit_area: Stockport
-    sources: [planit]
+    sources: [idox, planit]
     url_status: unverified
+    url_note: "Official portal host confirmed from PlanIt record links 18 Dec 2026 (Idox under /PlanningData-live)"
 
   - id: tameside
     name: Tameside Council
@@ -141,24 +147,26 @@ authorities:
     name: Liverpool City Council
     sub_region: Merseyside
     region: north_west
-    portal_system: other
-    portal_url: null
+    portal_system: idox_fa
+    portal_url: https://lar.liverpool.gov.uk/planning/index.html
     landing_page: https://liverpool.gov.uk/planning-and-building-control/
     planit_area: Liverpool
     sources: [planit]
     url_status: unverified
+    url_note: "Connection reset from cloud IPs (firewall). Aggregator used."
 
   - id: knowsley
     name: Knowsley Council
     sub_region: Merseyside
     region: north_west
-    portal_system: unknown
-    portal_url: null
+    portal_system: idox
+    portal_url: https://planapp.knowsley.gov.uk/online-applications
     landing_page: https://www.knowsley.gov.uk/planning-and-building-control
     planit_area: Knowsley
-    sources: [planit]
+    sources: [idox, planit]
     url_status: unverified
     core_market: true          # Knowsley Business Park / M57
+    url_note: "Official portal host confirmed from PlanIt record links 18 Dec 2026"
 
   - id: sefton
     name: Sefton Council
@@ -175,36 +183,39 @@ authorities:
     name: St Helens Borough Council
     sub_region: Merseyside
     region: north_west
-    portal_system: unknown
-    portal_url: null
+    portal_system: idox
+    portal_url: https://publicaccess.sthelens.gov.uk/online-applications
     landing_page: https://www.sthelens.gov.uk/planning
     planit_area: St Helens
-    sources: [planit]
+    sources: [idox, planit]
     url_status: unverified
     core_market: true          # Haydock / Parkside / M6 J23
+    url_note: "Official portal host confirmed from PlanIt record links 18 Dec 2026"
 
   - id: wirral
     name: Wirral Council
     sub_region: Merseyside
     region: north_west
-    portal_system: unknown
-    portal_url: null
+    portal_system: idox_fa
+    portal_url: https://online.wirral.gov.uk/planning/index.html?fa=getReceivedWeeklyList
     landing_page: https://www.wirral.gov.uk/planning-and-building
     planit_area: Wirral
     sources: [planit]
     url_status: unverified
+    url_note: "Idox-hosted (index.html?fa=) portal. Idox firewall returns IDX002 to cloud/datacentre IPs – run from a UK office/fixed IP to search directly. Adapter not yet built; aggregator used."
 
   # ---------------------------------------------------------------- Cheshire / Warrington / Halton
   - id: cheshire_east
     name: Cheshire East Council
     sub_region: Cheshire
     region: north_west
-    portal_system: other
-    portal_url: null
+    portal_system: idox_fa
+    portal_url: https://pa.cheshireeast.gov.uk/planning/index.html?fa=getReceivedWeeklyList
     landing_page: https://www.cheshireeast.gov.uk/planning/
     planit_area: Cheshire East
     sources: [planit]
     url_status: unverified
+    url_note: "Idox-hosted (index.html?fa=) portal. Idox firewall returns IDX002 to cloud/datacentre IPs – run from a UK office/fixed IP to search directly. Adapter not yet built; aggregator used."
 
   - id: cheshire_west
     name: Cheshire West and Chester Council
@@ -213,7 +224,7 @@ authorities:
     portal_system: idox
     portal_url: https://pa.cheshirewestandchester.gov.uk/online-applications
     landing_page: https://www.cheshirewestandchester.gov.uk/residents/planning-and-building-control
-    planit_area: Cheshire West and Chester
+    planit_area: Chester
     sources: [idox, planit]
     url_status: unverified
 
@@ -221,25 +232,27 @@ authorities:
     name: Warrington Borough Council
     sub_region: Warrington
     region: north_west
-    portal_system: other
-    portal_url: null
+    portal_system: idox_fa
+    portal_url: https://online.warrington.gov.uk/planning/index.html?fa=getReceivedWeeklyList
     landing_page: https://www.warrington.gov.uk/planning
     planit_area: Warrington
     sources: [planit]
     url_status: unverified
     core_market: true          # Omega / M62 / M6
+    url_note: "Idox-hosted (index.html?fa=) portal. Idox firewall returns IDX002 to cloud/datacentre IPs – run from a UK office/fixed IP to search directly. Adapter not yet built; aggregator used."
 
   - id: halton
     name: Halton Borough Council
     sub_region: Halton
     region: north_west
-    portal_system: other
-    portal_url: null
+    portal_system: idox
+    portal_url: https://pa.halton.gov.uk/online-applications
     landing_page: https://www3.halton.gov.uk/Pages/planning/planning.aspx
     planit_area: Halton
-    sources: [planit]
+    sources: [idox, planit]
     url_status: unverified
     core_market: true          # 3MG Widnes
+    url_note: "Official portal host confirmed from PlanIt record links 18 Dec 2026"
 
   # ---------------------------------------------------------------- Lancashire (two-tier) + unitaries
   - id: blackburn
@@ -275,27 +288,18 @@ authorities:
     sources: [planit]
     url_status: unverified
 
-  - id: south_ribble
-    name: South Ribble Borough Council
-    sub_region: Lancashire
-    region: north_west
-    portal_system: unknown
-    portal_url: null
-    landing_page: https://www.southribble.gov.uk/planning
-    planit_area: South Ribble
-    sources: [planit]
-    url_status: unverified
 
   - id: chorley
-    name: Chorley Council
+    name: Chorley Council & South Ribble Borough Council (shared portal)
     sub_region: Lancashire
     region: north_west
-    portal_system: unknown
-    portal_url: null
+    portal_system: idox
+    portal_url: https://planning.chorleysouthribble.gov.uk/online-applications
     landing_page: https://chorley.gov.uk/planning
     planit_area: Chorley
-    sources: [planit]
+    sources: [idox, planit]
     url_status: unverified
+    url_note: "Shared Chorley & South Ribble Idox portal (confirmed via PlanIt links 18 Dec 2026). Results filtered by reference/ward not applied – both councils returned."
 
   - id: west_lancashire
     name: West Lancashire Borough Council
@@ -313,12 +317,13 @@ authorities:
     name: Fylde Council
     sub_region: Lancashire
     region: north_west
-    portal_system: idox
-    portal_url: https://pa.fylde.gov.uk/online-applications
+    portal_system: other
+    portal_url: https://pa.fylde.gov.uk/Search/Advanced/
     landing_page: https://new.fylde.gov.uk/resident/planning/
     planit_area: Fylde
-    sources: [idox, planit]
+    sources: [planit]
     url_status: unverified
+    url_note: "Non-Idox portal; TLS chain incomplete from this host"
 
   - id: wyre
     name: Wyre Council
@@ -346,12 +351,13 @@ authorities:
     name: Burnley Borough Council
     sub_region: Lancashire
     region: north_west
-    portal_system: unknown
-    portal_url: null
+    portal_system: arcus
+    portal_url: https://burnleycouncil.my.site.com/pr/s/register-view?c__r=Arcus_BE_Public_Register
     landing_page: https://www.burnley.gov.uk/planning-and-building-control/
     planit_area: Burnley
     sources: [planit]
     url_status: unverified
+    url_note: "Council has migrated to the Arcus (Salesforce) public register – no direct adapter yet; aggregator used"
 
   - id: pendle
     name: Pendle Borough Council

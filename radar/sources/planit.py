@@ -8,8 +8,10 @@ used rather than the council portal.
 """
 from __future__ import annotations
 
+import json
 import logging
 import re
+import time
 from datetime import date
 
 from ..config import Authority
@@ -32,10 +34,19 @@ class PlanItAdapter(Adapter):
     _areas: dict[str, str] | None = None
 
     def _area_map(self) -> dict[str, str]:
+        """Area list is cached on disk for 7 days – PlanIt enforces per-client rate limits."""
         if PlanItAdapter._areas is None:
+            cache = self.settings.path("database").parent / "planit_areas.json"
+            if cache.exists() and time.time() - cache.stat().st_mtime < 7 * 86400:
+                PlanItAdapter._areas = json.loads(cache.read_text())
+                return PlanItAdapter._areas
             data = self.http.get(f"{API}/areas/json", params={"pg_sz": 1000, "select": "area_name"}).json()
             recs = data.get("records", data if isinstance(data, list) else [])
+            if "error" in data:
+                raise FetchError(f"PlanIt error: {data['error']}")
             PlanItAdapter._areas = {_norm(r["area_name"]): r["area_name"] for r in recs if r.get("area_name")}
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            cache.write_text(json.dumps(PlanItAdapter._areas))
         return PlanItAdapter._areas
 
     def _resolve(self, auth: Authority) -> str | None:
@@ -59,12 +70,20 @@ class PlanItAdapter(Adapter):
             return res
         page, total, records = 1, None, []
         while True:
+            time.sleep(self.settings["http"].get("planit_delay_seconds", 4))
             try:
                 data = self.http.get(f"{API}/applics/json", params={
                     "auth": area, "start_date": start.isoformat(), "end_date": end.isoformat(),
-                    "pg_sz": 300, "page": page}).json()
+                    "pg_sz": 500, "page": page}).json()
             except (FetchError, ValueError) as e:
                 res.error = f"PlanIt query failed: {e}"
+                return res
+            if "error" in data:
+                res.error = f"PlanIt error: {data['error']}"
+                return res
+            if data.get("total") is None and not data.get("records"):
+                res.error = ("PlanIt returned no data for this area (aggregator scraper may be stale) – "
+                             "treated as a coverage gap, not as zero applications")
                 return res
             recs = data.get("records", [])
             records += recs
@@ -74,7 +93,7 @@ class PlanItAdapter(Adapter):
             page += 1
         res.scanned = len(records)
         for r in records:
-            of = r.get("other_fields") or {}
+            of = {k: (None if v in ("See source", "") else v) for k, v in (r.get("other_fields") or {}).items()}
             ref = r.get("uid") or (r.get("name") or "").split("/")[-1]
             if not ref:
                 continue
@@ -90,12 +109,12 @@ class PlanItAdapter(Adapter):
                 applicant=of.get("applicant_name") or of.get("applicant_company"),
                 agent=" – ".join(x for x in (of.get("agent_company"), of.get("agent_name")) if x) or None,
                 case_officer=of.get("case_officer"), ward=of.get("ward_name"),
-                url=r.get("link") or r.get("url"), documents_url=of.get("docs_url"),
+                url=r.get("url") or r.get("link"), documents_url=of.get("docs_url"),
                 source=self.name, source_is_official=False, region=auth.region,
                 sub_region=auth.sub_region, raw={"planit": {k: r.get(k) for k in
                                                            ("name", "url", "app_size", "app_type", "app_state")}},
             )
-            if screen(app.description):
+            if screen(app.description, app.address):
                 res.applications.append(app)
         res.ok = True
         res.notes.append(f"Aggregator area '{area}'")

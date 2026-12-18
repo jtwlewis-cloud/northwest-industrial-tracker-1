@@ -202,8 +202,11 @@ class ReportBuilder:
         runs = self.db.runs_between(self.start.isoformat(), self.d.isoformat())
         by_auth: dict[str, dict] = {}
         for c in checks:
-            a = by_auth.setdefault(c["authority_id"], {"official_ok": 0, "aggregator_ok": 0, "failed": 0, "errors": set()})
+            a = by_auth.setdefault(c["authority_id"], {"official_ok": 0, "aggregator_ok": 0, "failed": 0, "errors": set(),
+                                                        "scanned": 0, "matched": 0})
             if c["ok"]:
+                a["scanned"] = max(a["scanned"], c["scanned"] or 0)
+                a["matched"] = max(a["matched"], c["matched"] or 0)
                 a["official_ok" if c["official"] else "aggregator_ok"] += 1
             else:
                 a["failed"] += 1
@@ -321,16 +324,19 @@ class ReportBuilder:
                  f"Aggregator only: {len(ok) - len(off)}.")
         L.append(f"- Applications held in this report: {len(rows)}.")
         L.append("")
-        L.append("| Authority | Official OK | Aggregator OK | Failed attempts | Last error |\n|---|---|---|---|---|")
+        L.append("| Authority | Official OK | Aggregator OK | Failed attempts | Max apps listed / relevant (single run) | Last error / note |\n|---|---|---|---|---|---|")
         names = {a.id: a.name for a in self.s.authorities}
         names["pins_nsip"] = "Planning Inspectorate NSIP register"
         for aid in all_ids:
             a = by_auth.get(aid)
             if not a:
-                L.append(f"| {names[aid]} | – | – | – | **Not searched in period** |")
+                L.append(f"| {names[aid]} | – | – | – | – | **Not searched in period** |")
                 continue
             err = next(iter(a["errors"]), "") if a["errors"] else ""
-            L.append(f"| {names[aid]} | {a['official_ok']} | {a['aggregator_ok']} | {a['failed']} | {err.replace('|', '/')} |")
+            if (a["official_ok"] or a["aggregator_ok"]) and a["scanned"] == 0 and aid != "pins_nsip":
+                err = "⚠ Search succeeded but listed 0 applications – possible portal/aggregator gap; verify manually. " + err
+            L.append(f"| {names[aid]} | {a['official_ok']} | {a['aggregator_ok']} | {a['failed']} | "
+                     f"{a['scanned']} / {a['matched']} | {err.replace('|', '/')} |")
         L += ["", "**Limitations**", "",
               "- Applications are screened on description text; schemes with uninformative descriptions may be missed until documents are published.",
               "- Floorspace, site area, eaves, power and occupier fields are extracted only where stated in the description or reviewed documents; otherwise shown as “Not disclosed”.",

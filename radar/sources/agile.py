@@ -51,7 +51,7 @@ class AgileAdapter(Adapter):
                 source=self.name, source_is_official=True, region=auth.region,
                 sub_region=auth.sub_region, raw={"agile": r},
             )
-            if screen(app.description):
+            if screen(app.description, app.address):
                 res.applications.append(app)
         res.ok = True
         return res

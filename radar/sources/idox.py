@@ -46,7 +46,7 @@ def parse_results(html: str, base: str) -> tuple[list[dict], str | None]:
         }
         for label, key in (("Ref. No", "reference"), ("Received", "received"),
                            ("Validated", "validated"), ("Status", "status")):
-            m = re.search(rf"{label}\s*:\s*([^|]+)", meta)
+            m = re.search(rf"{label}\s*:\s*([^|·]+)", meta)
             if m:
                 row[key] = _clean(m.group(1))
         rows.append(row)
@@ -88,6 +88,22 @@ def parse_documents(html: str, base: str) -> list[dict[str, str]]:
     return docs
 
 
+def _paging_form(html: str, base: str):
+    """Locate the results-page form that carries searchCriteria.page; return (action, fields)."""
+    soup = BeautifulSoup(html, "lxml")
+    for f in soup.find_all("form"):
+        if f.find(attrs={"name": "searchCriteria.page"}):
+            fields = {i["name"]: i.get("value", "") for i in f.find_all("input")
+                      if i.get("name") and i.get("type") != "submit"}
+            for sel in f.find_all("select"):
+                opt = sel.find("option", selected=True) or sel.find("option")
+                if sel.get("name") and opt:
+                    fields[sel["name"]] = opt.get("value", "")
+            action = urljoin(base + "/", f.get("action") or "pagedSearchResults.do")
+            return action, fields
+    return None
+
+
 class IdoxAdapter(Adapter):
     name = "idox"
     official = True
@@ -118,24 +134,25 @@ class IdoxAdapter(Adapter):
             return []
         if "searchresult" not in r.text and "searchResults" not in r.text:
             raise FetchError("Unexpected Idox response (no results container) – portal layout or access changed")
-        # ask for 100 per page where supported
-        try:
-            data2 = {"searchCriteria.page": "1", "action": "page", "orderBy": "DateReceived",
-                     "orderByDirection": "Descending", "searchCriteria.resultsPerPage": "100"}
-            if csrf:
-                data2["_csrf"] = csrf
-            r2 = self.http.post(f"{base}/pagedSearchResults.do", data=data2)
-            if "searchresult" in r2.text:
-                r = r2
-        except FetchError:
-            pass
-        rows, nxt = parse_results(r.text, base)
-        pages = 1
-        while nxt and pages < self.settings["http"]["max_result_pages"]:
-            rr = self.http.get(nxt)
-            more, nxt = parse_results(rr.text, base)
-            rows += more
-            pages += 1
+        # Re-submit the results page's own paging form at 100 per page, then walk pages.
+        rows, _ = parse_results(r.text, base)
+        form = _paging_form(r.text, base)
+        if form:
+            action, fields = form
+            fields["searchCriteria.resultsPerPage"] = "100"
+            page = 1
+            rows = []
+            while page <= self.settings["http"]["max_result_pages"]:
+                fields["searchCriteria.page"] = str(page)
+                rp = self.http.post(action, data=fields)
+                batch, _ = parse_results(rp.text, base)
+                rows += batch
+                if len(batch) < 100:
+                    break
+                nf = _paging_form(rp.text, base)
+                if nf:
+                    fields.update({k: v for k, v in nf[1].items() if k == "_csrf"})
+                page += 1
         return rows
 
     def search(self, auth: Authority, start: date, end: date, screen) -> SourceResult:
@@ -161,10 +178,33 @@ class IdoxAdapter(Adapter):
                 status=row.get("status"), url=row["url"], source=self.name,
                 source_is_official=True, region=auth.region, sub_region=auth.sub_region,
             )
-            if screen(app.description):
+            if screen(app.description, app.address):
                 res.applications.append(app)
+            elif self._truncated(app.description) and not self._minor(app.reference):
+                full = self._full_proposal(app.url)
+                if full:
+                    app.description = full
+                    res.notes.append(f"Full proposal fetched for truncated {app.reference}")
+                    if screen(app.description, app.address):
+                        res.applications.append(app)
         res.ok = True
         return res
+
+    @staticmethod
+    def _truncated(t):
+        from ..classify import Classifier
+        return Classifier.truncated(t)
+
+    @staticmethod
+    def _minor(ref):
+        from ..classify import Classifier
+        return bool(Classifier.MINOR_REF.search(ref or ""))
+
+    def _full_proposal(self, url: str) -> str | None:
+        try:
+            return parse_table(self.http.get(url).text).get("Proposal")
+        except FetchError:
+            return None
 
     def enrich(self, auth: Authority, app: Application) -> None:
         if not app.url or "keyVal=" not in app.url:

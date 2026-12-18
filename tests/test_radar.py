@@ -55,6 +55,18 @@ def test_screen(clf):
     assert not clf.screen("Single storey rear extension to dwelling")
     assert not clf.screen("Advertisement consent for illuminated signage")
     assert not clf.screen("Erection of 12 dwellings")
+    assert not clf.screen("Change of use of vacant commercial building (Class E) to a hand car wash facility")
+    assert not clf.screen("Outline application for 74 apartments with 2 ground floor commercial units")
+    assert clf.screen("Discharge of conditions attached to permission for employment development (B2, B8)")
+
+
+def test_screen_uses_address_and_detects_truncation(clf):
+    assert clf.screen("Prior notification for demolition of existing redundant buildings",
+                      "BMI Group Manufacturing UK Ltd The Brickworks Cale Lane Aspull Wigan")
+    assert not clf.screen("Single storey rear extension to dwelling", "Unit 4 Test Industrial Estate")
+    assert clf.truncated("Outline planning application for mixed use development up...")
+    assert clf.screen("Outline planning application for up to 350 dwellings, up to 2,500 sqm employment/commercial "
+                      "uses (Use Classes E(g)(ii) and E(g)(iii))")
 
 
 def test_extraction_and_conversion(clf):
