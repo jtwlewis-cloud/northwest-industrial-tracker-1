@@ -10,3 +10,5 @@ date,event,source_url,notes
 2026-11-27,US markets early close (13:00 ET),https://www.nyse.com/markets/hours-calendars,NYSE holiday calendar
 2026-12-04,US employment report (November) - 13:30 UK,https://www.bls.gov/schedule/news_release/empsit.htm,Usual first-Friday release; confirm against BLS schedule
 2026-12-10,US CPI (November) - 13:30 UK,https://www.bls.gov/schedule/news_release/cpi.htm,Date per usual BLS pattern; confirm against BLS schedule
+2026-12-24,London Stock Exchange and NYSE early close (Christmas Eve),https://www.londonstockexchange.com/equities-trading/business-days,Usual half-day pattern; confirm against LSE and NYSE holiday calendars
+2026-12-25,UK and US markets closed (Christmas Day),https://www.nyse.com/markets/hours-calendars,Christmas Day holiday; UK also closed 28 Dec (Boxing Day substitute) - confirm against LSE calendar
