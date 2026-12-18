@@ -120,10 +120,17 @@ def fetch(as_of: date) -> FetchResult:
     ts = now_iso()
     start = date(as_of.year - 1, 12, 1)            # covers year-to-date base
     no_feed = []
+    nasdaq_down = None                              # fail fast: one network timeout skips remaining Nasdaq tickers
     for w in load_watchlist():
         try:
             if w.get("nasdaq_symbol"):
-                _nasdaq(w, start, as_of, res, ts)
+                if nasdaq_down:
+                    raise RuntimeError(f"skipped - Nasdaq API unreachable this run ({nasdaq_down})")
+                try:
+                    _nasdaq(w, start, as_of, res, ts)
+                except (requests.Timeout, requests.ConnectionError) as e:
+                    nasdaq_down = type(e).__name__
+                    raise
             elif w.get("twelvedata_symbol") and TWELVE_ENABLED:
                 _twelvedata(w, start, res, ts)
             else:
