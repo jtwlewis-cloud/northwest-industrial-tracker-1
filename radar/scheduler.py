@@ -61,6 +61,18 @@ def run_due(settings: Settings, now: datetime | None = None) -> list[str]:
                            timespec="seconds"), found=len(rows), notes=str(md))
             log.info("Report produced: %s", md)
             done.append("report")
+    # Catch-up: retry authorities that failed today (portal outage or aggregator rate limit)
+    if not done and daily_done(db, day) and now.hour < settings["schedule"].get("catchup_until_hour", 22):
+        from .pipeline import unresolved_today
+        last = db.con.execute("SELECT max(started) FROM runs WHERE substr(started,1,10)=? AND kind IN "
+                              "('daily','catchup')", (day,)).fetchone()[0]
+        gap_ok = not last or (now - datetime.fromisoformat(last)).total_seconds() >= \
+            settings["schedule"].get("catchup_interval_minutes", 60) * 60
+        pending = unresolved_today(settings)
+        if pending and gap_ok:
+            log.info("Catch-up run for %d authorities: %s", len(pending), ", ".join(pending))
+            run_daily(settings, only=pending, kind="catchup")
+            done.append("catchup")
     if not done:
         log.info("Nothing due at %s", now.isoformat(timespec="minutes"))
     return done

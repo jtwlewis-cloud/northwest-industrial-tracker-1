@@ -17,6 +17,7 @@ from .models import ND
 TITLE = "CUSHMAN & WAKEFIELD\nNORTH WEST INDUSTRIAL & LOGISTICS\nPLANNING INTELLIGENCE"
 
 FLAG_NEW, FLAG_LATE, FLAG_UPD, FLAG_PREV = "NEW", "LATE DISCOVERY", "UPDATED", "PREVIOUSLY REPORTED"
+FLAG_UNDATED = "NEW TO REGISTER (application date not disclosed)"
 
 
 def nd(v, fmt=None):
@@ -85,12 +86,18 @@ class ReportBuilder:
         candidates = self.db.all(
             "(first_identified BETWEEN ? AND ?) OR (coalesce(validated_date, received_date) BETWEEN ? AND ?) "
             "OR (last_changed BETWEEN ? AND ?)", (s, d, s, e, s, d))
+        candidates = [c for c in candidates if not (c["band"] or "").startswith("Screened out")]
         rows = []
         for r in candidates:
             prev = self.db.previously_reported(r["authority_id"], r["reference"], self.report_id)
             r["previous_reports"] = prev
             if not prev:
-                r["flag"] = FLAG_LATE if r["late_discovery"] else FLAG_NEW
+                if r["late_discovery"]:
+                    r["flag"] = FLAG_LATE
+                elif not (r.get("validated_date") or r.get("received_date")):
+                    r["flag"] = FLAG_UNDATED
+                else:
+                    r["flag"] = FLAG_NEW
             else:
                 last = prev[-1][:10]
                 r["flag"] = FLAG_UPD if (r.get("last_changed") and r["last_changed"] > last) else FLAG_PREV
@@ -217,7 +224,7 @@ class ReportBuilder:
     def build_markdown(self, rows) -> str:
         reg = [r for r in rows if r["region"] == "north_west"]
         adj = [r for r in rows if r["region"] != "north_west"]
-        new = [r for r in rows if r["flag"] in (FLAG_NEW, FLAG_LATE)]
+        new = [r for r in rows if r["flag"] in (FLAG_NEW, FLAG_LATE, FLAG_UNDATED)]
         p1 = [r for r in reg if r["band"].startswith("Priority 1") and r["flag"] != FLAG_PREV]
         p2 = [r for r in reg if r["band"].startswith("Priority 2") and r["flag"] != FLAG_PREV]
         by_auth, runs = self.coverage()
@@ -236,7 +243,8 @@ class ReportBuilder:
         # 1. Executive summary
         L += ["## 1. Executive summary", ""]
         L.append(f"- **{len(new)}** applications newly identified this period "
-                 f"({sum(r['flag'] == FLAG_LATE for r in rows)} late discoveries); "
+                 f"({sum(r['flag'] == FLAG_LATE for r in rows)} late discoveries; "
+                 f"{sum(r['flag'] == FLAG_UNDATED for r in rows)} first added to the register with no application date, e.g. NSIP projects); "
                  f"**{sum(r['flag'] == FLAG_UPD for r in rows)}** previously reported applications updated; "
                  f"**{sum(r['flag'] == FLAG_PREV for r in rows)}** previously reported and unchanged (schedule only).")
         L.append(f"- **{len(p1)}** Priority 1 and **{len(p2)}** Priority 2 opportunities in the North West; "
@@ -335,6 +343,10 @@ class ReportBuilder:
             err = next(iter(a["errors"]), "") if a["errors"] else ""
             if (a["official_ok"] or a["aggregator_ok"]) and a["scanned"] == 0 and aid != "pins_nsip":
                 err = "⚠ Search succeeded but listed 0 applications – possible portal/aggregator gap; verify manually. " + err
+            low = self.cfg["schedule"].get("aggregator_low_volume_warning", 5)
+            if a["aggregator_ok"] and not a["official_ok"] and 0 < a["scanned"] < low:
+                err = (f"⚠ Only {a['scanned']} applications listed via aggregator – likely crawl lag; "
+                       "verify on council portal. ") + err
             L.append(f"| {names[aid]} | {a['official_ok']} | {a['aggregator_ok']} | {a['failed']} | "
                      f"{a['scanned']} / {a['matched']} | {err.replace('|', '/')} |")
         L += ["", "**Limitations**", "",

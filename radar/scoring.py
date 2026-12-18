@@ -49,7 +49,10 @@ def score(app: Application, cfg: dict, core_market: bool = False) -> Score:
 
     # ---- 1. Fee potential (30)
     fee = 0
-    if is_dc:
+    if app.source == "pins" and not is_dc and cats & {"Industrial & logistics"}:
+        fee = 24; opps += ["Development agency / plot pre-let marketing", "Occupier representation for rail-served requirements",
+                           "Land assembly and acquisition advice", "Investment / forward-funding advice"]
+    elif is_dc:
         fee = 26; opps += ["Data centre land & power advisory", "Site acquisition/disposal", "Development consultancy"]
     elif "Early-stage / land" in cats:
         fee = 24; opps += ["Development agency instruction", "Site acquisition/disposal", "Pre-let / D&B marketing"]
@@ -67,6 +70,12 @@ def score(app: Application, cfg: dict, core_market: bool = False) -> Score:
     if "Extension" in cats and not is_dc:
         fee = min(fee, 18)
         opps.append("Signals occupier growth – rent review/lease event leverage")
+    m_homes = re.search(r"(\d{2,5})\s*(?:no\.?\s*)?(?:dwellings|homes|apartments|residential units)", t, re.I)
+    residential_led = bool(m_homes and int(m_homes.group(1)) >= 50) and not is_dc
+    if residential_led:
+        fee = min(fee, 12)
+        why.append(f"Residential-led scheme ({m_homes.group(1)} homes) – employment element is ancillary")
+        opps = ["Employment-element disposal/pre-let (secondary)"] + opps[:1]
     if minor_procedural:
         fee = min(fee, 8); why.append("Procedural application (conditions/NMA/LDC) – limited new instruction potential")
     fee = min(fee, w["fee_potential"])
@@ -83,6 +92,9 @@ def score(app: Application, cfg: dict, core_market: bool = False) -> Score:
     if not app.proposed_sqft and not app.site_acres:
         scale = 8 if "Early-stage / land" in cats else 4
         why.append("Scale not disclosed in headline – documents to be reviewed")
+    if app.source == "pins" and cats & {"Industrial & logistics"}:
+        scale = max(scale, 20)
+        why.append("NSIP-scale logistics / rail freight scheme")
     if is_dc:
         scale = max(scale, sc["data_centre_min_scale"])
         if app.power_mw and app.power_mw >= 50:
@@ -105,6 +117,8 @@ def score(app: Application, cfg: dict, core_market: bool = False) -> Score:
         rel += 3
     if app.region != "north_west":
         rel -= 3
+    if residential_led:
+        rel = min(rel, 10)
     rel = max(0, min(rel, w["relevance"]))
 
     # ---- 4. Early engagement (15)

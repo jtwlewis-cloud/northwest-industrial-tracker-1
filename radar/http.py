@@ -51,7 +51,7 @@ class Http:
             except (requests.RequestException, FetchError) as e:
                 err = e
                 st = getattr(e, "status", None)
-                if st and 400 <= st < 500 and st != 429:
+                if st and 400 <= st < 500:
                     break  # client errors will not improve on retry
                 log.warning("attempt %s/%s failed for %s: %s", attempt, self.retries, url, e)
                 time.sleep(min(2 ** attempt, 20))

@@ -1,5 +1,5 @@
 # Planning Radar – scheduled operation.
-# GitHub cron is UTC-only, so the job fires at 05:05, 06:05 and 07:05 UTC every day and
+# GitHub cron is UTC-only, so the job fires hourly 05:05–21:05 UTC and
 # `python -m radar due` decides – in Europe/London time – whether the 06:00 daily search
 # and/or the Monday/Thursday 07:00 report are due. It is idempotent, so the extra firings
 # are no-ops and BST/GMT changes need no maintenance.
@@ -8,7 +8,7 @@ name: planning-radar
 
 on:
   schedule:
-    - cron: "5 5,6,7 * * *"
+    - cron: "5 5-21 * * *"   # hourly; `radar due` runs the 06:00 search, Mon/Thu 07:00 report and hourly catch-ups
   workflow_dispatch:
     inputs:
       command:

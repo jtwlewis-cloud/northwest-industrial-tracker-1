@@ -6,6 +6,7 @@
   python -m radar verify-portals              # probe every configured portal/source
   python -m radar scheduler                   # long-running Europe/London scheduler
   python -m radar due                         # run whatever is due now (for cron / CI)
+  python -m radar rescore                     # re-apply screen/scoring after config edits
   python -m radar status
 """
 from __future__ import annotations
@@ -54,6 +55,7 @@ def main(argv=None):
     sub.add_parser("scheduler")
     sub.add_parser("due")
     sub.add_parser("status")
+    sub.add_parser("rescore", help="re-apply screening & scoring to the stored register after config changes")
     a = p.parse_args(argv)
 
     settings = load_settings()
@@ -88,6 +90,9 @@ def main(argv=None):
     elif a.cmd == "due":
         from .scheduler import run_due
         run_due(settings)
+    elif a.cmd == "rescore":
+        from .rescore import rescore
+        print(json.dumps(rescore(settings), indent=2))
     elif a.cmd == "status":
         from .db import DB
         db = DB(settings.path("database"))

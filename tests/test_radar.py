@@ -69,6 +69,27 @@ def test_screen_uses_address_and_detects_truncation(clf):
                       "uses (Use Classes E(g)(ii) and E(g)(iii))")
 
 
+def test_regressions_from_live_backtest(settings, clf):
+    # false positives seen 18 Dec 2026
+    assert not clf.screen("Permission in Principle for the erection of up to 1 dwelling on Land to the West of Mill Hey Farm",
+                          "Land To West Of Mill Hey Farm Back Lane Longton Preston")
+    assert not clf.screen("Installation of modular air source heat pump for a temporary period of 18 months, removal of "
+                          "existing unit and associated new and replacement pipework, and minor works to the New Warehouse")
+    # residential-led outline with ancillary employment: captured, but not Priority 1/2
+    app = Application("bury", "72821", description="Outline planning application for mixed use development for up to "
+                      "350 dwellings (Use Class C3), up to 2,500 sqm employment/commercial uses (Use Classes E(g)(ii) "
+                      "and E(g)(iii))", applicant="X Ltd", validated_date="2026-12-15")
+    assert clf.screen(app.description)
+    clf.categorise(app)
+    clf.extract(app, app.description, "description")
+    assert score(app, settings.raw).total < 60
+    # NSIP rail-freight logistics park lifts to at least Priority 2
+    n = Application("pins_nsip", "TR0510001", description="Intermodal Logistics Park North", source="pins",
+                    applicant="ILPN Ltd", application_type="Nationally Significant Infrastructure Project (DCO)")
+    clf.categorise(n)
+    assert score(n, settings.raw, True).total >= 60
+
+
 def test_extraction_and_conversion(clf):
     app = Application("trafford", "X/1", description="Erection of a warehouse (Use Class B8) totalling "
                       "23,500 sq m GIA, 18m to eaves, 32 dock levellers, on a 12.5 ha site. Demolition of existing 4,000 sq m building")
@@ -139,13 +160,24 @@ def test_report_flags_across_overlapping_reports(settings, clf):
 
 
 def test_scheduler_runs_only_when_due(settings, monkeypatch):
-    calls = []
-    monkeypatch.setattr("radar.pipeline.run_daily", lambda s, *a, **k: calls.append("daily") or
-                        DB(s.path("database")).log_run(run_id=f"r{len(calls)}", kind="daily",
-                                                       started=datetime.now(s.tz).date().isoformat() + "T06:00:00", found=0))
+    calls, clock = [], {}
+
+    def fake_run(s, *a, **k):
+        calls.append(k.get("kind", "daily"))
+        DB(s.path("database")).log_run(run_id=f"r{len(calls)}", kind=k.get("kind", "daily"),
+                                       started=clock["now"].isoformat(), found=0)
+    monkeypatch.setattr("radar.pipeline.run_daily", fake_run)
+    real_run_due = run_due
+
+    def run_due_at(s, now):
+        clock["now"] = now
+        return real_run_due(s, now)
     tz = settings.tz
-    assert run_due(settings, datetime(2026, 12, 14, 5, 30, tzinfo=tz)) == []
+    assert run_due_at(settings, datetime(2026, 12, 14, 5, 30, tzinfo=tz)) == []
     # Monday 07:05 London: daily + report due
     monkeypatch.setattr("radar.scheduler.daily_done", lambda db, d: bool(calls))
-    assert run_due(settings, datetime(2026, 12, 14, 7, 5, tzinfo=tz)) == ["daily", "report"]
-    assert run_due(settings, datetime(2026, 12, 14, 9, 0, tzinfo=tz)) == []
+    assert run_due_at(settings, datetime(2026, 12, 14, 7, 5, tzinfo=tz)) == ["daily", "report"]
+    # 09:00: authorities with no successful search today are retried (catch-up) ...
+    assert run_due_at(settings, datetime(2026, 12, 14, 9, 0, tzinfo=tz)) == ["catchup"]
+    # ... but not again within the catch-up interval
+    assert run_due_at(settings, datetime(2026, 12, 14, 9, 20, tzinfo=tz)) == []

@@ -58,8 +58,13 @@ class PlanItAdapter(Adapter):
         hits = [v for k, v in areas.items() if k.startswith(target) or target.startswith(k)]
         return hits[0] if len(hits) == 1 else None
 
+    rate_limited = False   # circuit breaker: once PlanIt refuses, stop calling it for the rest of the run
+
     def search(self, auth: Authority, start: date, end: date, screen) -> SourceResult:
         res = SourceResult(auth.id, self.name, ok=False, official=False)
+        if PlanItAdapter.rate_limited:
+            res.error = "Deferred – PlanIt rate limit reached earlier in this run; will retry at next catch-up"
+            return res
         try:
             area = self._resolve(auth)
         except (FetchError, ValueError) as e:
@@ -76,7 +81,11 @@ class PlanItAdapter(Adapter):
                     "auth": area, "start_date": start.isoformat(), "end_date": end.isoformat(),
                     "pg_sz": 500, "page": page}).json()
             except (FetchError, ValueError) as e:
-                res.error = f"PlanIt query failed: {e}"
+                if getattr(e, "status", None) == 429:
+                    PlanItAdapter.rate_limited = True
+                    res.error = "PlanIt rate limit (HTTP 429) – deferred to catch-up run"
+                else:
+                    res.error = f"PlanIt query failed: {e}"
                 return res
             if "error" in data:
                 res.error = f"PlanIt error: {data['error']}"

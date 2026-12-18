@@ -11,6 +11,9 @@ schedule:
     - {day: Monday,   time: "07:00"}
     - {day: Thursday, time: "07:00"}
   report_window_days: 7            # each report covers the preceding 7 calendar days
+  catchup_interval_minutes: 60    # retry failed authorities hourly after the 06:00 run
+  catchup_until_hour: 22
+  aggregator_low_volume_warning: 5  # flag aggregator results below this count per run window
   search_lookback_days: 10         # daily search window (overlap catches late validation)
 
 http:

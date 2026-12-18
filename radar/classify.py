@@ -45,17 +45,23 @@ class Classifier:
         r"\bworks\b|brickworks|mill\b|depot|warehouse|enterprise (park|zone)|\b(ltd|limited|plc)\b", re.I)
     ADDRESS_WORKS = re.compile(r"demoli|redevelop|change of use|extension|erection|outline|hybrid|"
                                r"new (building|unit)|cladding|mezzanine|external storage", re.I)
+    RESIDENTIAL = re.compile(r"dwelling|\bhouses?\b|apartments?|\bflats?\b|residential|\bHMO\b|holiday let", re.I)
+    DEV_CONTEXT = re.compile(
+        r"erect|construct|change of use|extension|use as|use for|redevelop|demoli|outline|hybrid|reserved matters|"
+        r"proposed|conversion|\b(a|\d+|two|three) new (building|unit|warehouse|factory|industrial)|sq\.?\s?m|sqm|sq\.?\s?ft|m2|\bB2\b|\bB8\b|"
+        r"E\s?\(g\)|discharge|variation|lawful|installation of .{0,40}(racking|mezzanine|dock|cold stor|storage units?)|"
+        r"siting|stationing|(industrial|warehouse|storage|trade|business|employment|starter) units?\b", re.I)
     MINOR_REF = re.compile(r"(/|^)(HH|HHA|HOU|FULHH|TPO|TCA|TCON|ADV|AD|LBC|PDE|WTTPO|NOT|TEL)(/|$)", re.I)
 
     def screen(self, text: str, address: str = "") -> bool:
         """Cheap first-pass relevance test on the headline description (and address)."""
         t = text or ""
         if address and self.ADDRESS_SIGNAL.search(address) and self.ADDRESS_WORKS.search(t) \
-                and not self.re_excl.search(t):
+                and not self.re_excl.search(t) and not self.RESIDENTIAL.search(t):
             return True
         if self.re_dc.search(t):
             return True
-        ind = self.re_ind.search(t)
+        ind = self.re_ind.search(t) if self.DEV_CONTEXT.search(t) else None
         power = self.re_power.search(t)
         if not ind and not (power and not self.power_ctx):
             # Large anonymous employment schemes still worth catching

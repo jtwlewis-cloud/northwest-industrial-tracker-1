@@ -20,6 +20,16 @@ log = logging.getLogger("radar.pipeline")
 ENRICH_MIN_PRELIM = 35   # fetch detail tabs for anything at/above this preliminary score
 
 
+def unresolved_today(settings: Settings) -> list[str]:
+    """Authorities with no successful search today (for catch-up runs)."""
+    db = DB(settings.path("database"))
+    day = datetime.now(settings.tz).date().isoformat()
+    ok = {r[0] for r in db.con.execute(
+        "SELECT c.authority_id FROM authority_checks c JOIN runs r USING(run_id) "
+        "WHERE substr(r.started,1,10)=? AND c.ok=1", (day,))}
+    return [a.id for a in settings.authorities if a.id not in ok]
+
+
 def run_daily(settings: Settings, end: date | None = None, lookback: int | None = None,
               only: list[str] | None = None, kind: str = "daily", review_docs: bool = True) -> dict:
     cfg = settings.raw
@@ -39,6 +49,10 @@ def run_daily(settings: Settings, end: date | None = None, lookback: int | None 
     ok_auths, failed_auths = [], []
 
     auths = [a for a in settings.authorities if not only or a.id in only]
+    # core markets first, so scarce aggregator calls go where they matter most
+    auths.sort(key=lambda a: (a.is_adjacent, not a.core_market))
+    from .sources.planit import PlanItAdapter
+    PlanItAdapter.rate_limited = False
     for auth in auths:
         success = False
         for src in auth.sources:
