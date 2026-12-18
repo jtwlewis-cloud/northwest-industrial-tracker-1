@@ -6,6 +6,7 @@
   python -m radar verify-portals              # probe every configured portal/source
   python -m radar scheduler                   # long-running Europe/London scheduler
   python -m radar due                         # run whatever is due now (for cron / CI)
+  python -m radar catchup                     # retry today's failed authorities
   python -m radar rescore                     # re-apply screen/scoring after config edits
   python -m radar status
 """
@@ -51,6 +52,8 @@ def main(argv=None):
     b = sub.add_parser("backtest")
     b.add_argument("--days", type=int, default=7)
     b.add_argument("--only")
+    cu = sub.add_parser("catchup", help="retry authorities with no successful search today")
+    cu.add_argument("--lookback", type=int)
     sub.add_parser("verify-portals")
     sub.add_parser("scheduler")
     sub.add_parser("due")
@@ -81,6 +84,12 @@ def main(argv=None):
         print(json.dumps(s, indent=2))
         md, xl, rows = ReportBuilder(settings, today).run(record=False)
         print(f"Backtest report: {md}\nExcel: {xl}\nApplications in report: {len(rows)}")
+    elif a.cmd == "catchup":
+        from .pipeline import run_daily, unresolved_today
+        pending = unresolved_today(settings)
+        print(f"Unresolved today: {', '.join(pending) or 'none'}")
+        if pending:
+            print(json.dumps(run_daily(settings, None, a.lookback, pending, kind="catchup"), indent=2))
     elif a.cmd == "verify-portals":
         from .verify import verify
         print(json.dumps(verify(settings), indent=2))
