@@ -1,0 +1,5 @@
+# Alternative to GitHub Actions on an always-on Linux host.
+# CRON_TZ makes the schedule Europe/London (handles BST/GMT).
+CRON_TZ=Europe/London
+0 6 * * *    cd /opt/northwest-industrial-tracker-1 && python3 -m radar daily  >> logs/cron.log 2>&1
+0 7 * * 1,4  cd /opt/northwest-industrial-tracker-1 && python3 -m radar report >> logs/cron.log 2>&1

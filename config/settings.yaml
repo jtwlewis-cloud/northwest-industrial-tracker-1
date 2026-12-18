@@ -1,0 +1,257 @@
+# =============================================================================
+# NW INDUSTRIAL, LOGISTICS & DATA CENTRE PLANNING RADAR – SETTINGS
+# All tunable behaviour lives here. Edit and re-run; no code changes needed.
+# =============================================================================
+
+timezone: Europe/London
+
+schedule:
+  daily_search: "06:00"            # every day, Europe/London
+  reports:                         # consolidated report, Europe/London
+    - {day: Monday,   time: "07:00"}
+    - {day: Thursday, time: "07:00"}
+  report_window_days: 7            # each report covers the preceding 7 calendar days
+  search_lookback_days: 10         # daily search window (overlap catches late validation)
+
+http:
+  user_agent: "NW-Planning-Radar/1.0 (research; low-frequency)"
+  timeout_seconds: 45
+  delay_between_requests: 1.5      # polite crawl delay, seconds
+  max_retries: 3
+  max_result_pages: 40
+
+paths:
+  database: data/radar.sqlite
+  reports_dir: reports
+  logs_dir: logs
+  documents_cache: data/documents
+  portal_health: data/portal_health.json
+  alerts_file: reports/alerts.md
+
+# -----------------------------------------------------------------------------
+# RELEVANCE CLASSIFICATION
+# An application is relevant if a POSITIVE term matches and no HARD EXCLUSION
+# overrides it. Terms are case-insensitive regex fragments.
+# -----------------------------------------------------------------------------
+keywords:
+  industrial_logistics:
+    - warehous\w*
+    - distribution (centre|center|unit|facility|hub|warehouse)
+    - logistics
+    - industrial (unit|units|building|estate|park|development|floorspace)
+    - manufactur\w*
+    - factory
+    - production (facility|unit|building|hall)
+    - bakery
+    - food (processing|production|manufactur\w*)
+    - fulfil+ment
+    - storage and distribution
+    - (cold|chilled|frozen) stor\w*
+    - refrigerat\w*
+    - temperature[- ]controlled
+    - last[- ]mile
+    - delivery (station|hub|centre)
+    - parcel (hub|sortation|depot)
+    - sortation
+    - trade counter
+    - open storage
+    - (hgv|lorry|commercial vehicle|trailer) (park|parking|compound|depot)
+    - vehicle (depot|compound)
+    - employment (land|floorspace|development|uses|park)
+    - business park
+    - industrial estate
+    - \bB2\b
+    - \bB8\b
+    - E\s?\(?g\)?\s?\(?(iii|3)\)?
+    - use class(es)? B
+    - (mezzanine|dock leveller|loading dock|level access door)
+    - rail freight
+  data_centre:
+    - data ?cent(re|er)s?
+    - datacent(re|er)
+    - server (farm|hall)
+    - hyperscale
+    - colocation|co-location
+    - (ai|artificial intelligence) (infrastructure|campus|factory)
+    - high[- ]performance computing|\bHPC\b
+    - digital infrastructure
+  power:
+    - substation
+    - battery (energy )?storage
+    - grid connection
+    - \b\d{2,4}\s?kv\b
+  early_stage:
+    - outline
+    - hybrid
+    - reserved matters
+    - EIA|environmental impact assessment
+    - screening opinion
+    - scoping opinion
+    - masterplan
+    - demolition
+    - redevelopment
+    - change of use
+
+  # Description patterns that demote an otherwise matching application.
+  exclusions:
+    - householder
+    - (single|two)[- ]storey (rear|side) extension to (dwelling|house)
+    - (rear|side) extension to (the )?(dwelling|house)
+    - loft conversion
+    - (tree|trees) (works|preservation)|\bTPO\b
+    - advertisement consent|illuminated (sign|fascia)|signage
+    - telecommunications|monopole|5G mast
+    - listed building consent for internal
+    - garden (room|shed|store)
+    - dropped kerb
+    - non[- ]material amendment
+    - prior approval.*(householder|larger home)
+    - hot food takeaway
+    - (dwelling|dwellinghouse|residential) (extension|alteration)
+    - solar panels to roof of dwelling
+
+  # Battery storage / substations are only kept when tied to industrial / DC use
+  power_requires_context: true
+
+  # Phrases indicating a named end user/occupier in documents or descriptions
+  occupier_patterns:
+    - (?:for|by) (?:occupation|occupancy|use) by ([A-Z][\w&'.\- ]{2,60}?)(?:[,.;(]| who| which| as)
+    - on behalf of ([A-Z][\w&'.\- ]{2,60}?)(?:[,.;(]| who| which)
+    - (?:operated|occupied) by ([A-Z][\w&'.\- ]{2,60}?)(?:[,.;(]| who| which)
+    - (?:new|proposed) (?:headquarters|HQ|facility|distribution centre) for ([A-Z][\w&'.\- ]{2,60}?)(?:[,.;(]| who| which)
+    - (?:the end user|the occupier|the tenant)(?:,)? ([A-Z][\w&'.\- ]{2,60}?)(?:[,.;(]| who| which)
+
+# -----------------------------------------------------------------------------
+# SIZE THRESHOLDS
+# -----------------------------------------------------------------------------
+size:
+  sqm_to_sqft: 10.7639
+  ha_to_acres: 2.47105
+  priority_sqft: 20000
+  priority_acres: 2.0
+
+# -----------------------------------------------------------------------------
+# MARKET GEOGRAPHY – used for "relevance to C&W" scoring
+# -----------------------------------------------------------------------------
+core_locations:
+  tier1:       # prime NW logistics markets
+    - Trafford Park
+    - Port Salford
+    - Warrington
+    - Omega
+    - Birchwood
+    - Haydock
+    - Parkside
+    - Newton-le-Willows
+    - Knowsley
+    - Kirkby
+    - Speke
+    - Liverpool Airport
+    - Widnes
+    - 3MG
+    - Runcorn
+    - Skelmersdale
+    - Heywood
+    - Middleton
+    - Logistics North
+    - Kingsway
+    - Atom Valley
+    - Manchester Airport
+    - Airport City
+    - Ellesmere Port
+    - Deeside
+    - Wigan
+    - Leigh
+    - Junction 9
+    - M6
+    - M62
+    - M60
+    - M58
+    - M61
+    - M56
+  tier2:
+    - Bolton
+    - Bury
+    - Oldham
+    - Rochdale
+    - Stockport
+    - Ashton
+    - Salford
+    - Manchester
+    - Liverpool
+    - St Helens
+    - Wirral
+    - Birkenhead
+    - Bootle
+    - Crewe
+    - Middlewich
+    - Winsford
+    - Northwich
+    - Preston
+    - Chorley
+    - Leyland
+    - Cuerden
+    - Blackburn
+    - Burnley
+    - Lancaster
+    - Heysham
+    - Carlisle
+    - Barrow
+    - Wrexham
+
+# -----------------------------------------------------------------------------
+# OPPORTUNITY SCORING (total 100)
+# -----------------------------------------------------------------------------
+scoring:
+  weights:
+    fee_potential: 30
+    scale: 25
+    relevance: 20
+    early_engagement: 15
+    evidence_quality: 10
+  bands:
+    - {min: 80, label: "Priority 1 - Immediate action"}
+    - {min: 60, label: "Priority 2 - Proactive investigation"}
+    - {min: 40, label: "Priority 3 - Monitor"}
+    - {min: 0,  label: "Market intelligence only"}
+  # scale points by proposed floorspace (sq ft); acres used if floorspace unknown
+  scale_sqft:
+    - {min: 500000, points: 25}
+    - {min: 250000, points: 22}
+    - {min: 100000, points: 19}
+    - {min: 50000,  points: 15}
+    - {min: 20000,  points: 11}
+    - {min: 5000,   points: 6}
+    - {min: 0,      points: 2}
+  scale_acres:
+    - {min: 50, points: 25}
+    - {min: 20, points: 21}
+    - {min: 10, points: 17}
+    - {min: 5,  points: 13}
+    - {min: 2,  points: 9}
+    - {min: 0,  points: 3}
+  data_centre_min_scale: 18        # any significant DC scheme scores at least this
+
+alerts:
+  immediate_threshold: 85          # score at/above which an immediate alert is raised
+  always_alert_data_centres: true  # any new DC application raises an alert
+  webhook_env: RADAR_ALERT_WEBHOOK # optional Teams/Slack incoming webhook URL
+  smtp_env_prefix: RADAR_SMTP      # optional: RADAR_SMTP_HOST, _PORT, _USER, _PASS, _TO, _FROM
+
+documents:
+  review_min_score: 60             # download & review documents at/above this score
+  max_documents_per_application: 8
+  max_pdf_pages: 60
+  priority_document_types:
+    - planning statement
+    - design and access
+    - application form
+    - transport assessment
+    - economic
+    - energy
+    - environmental statement
+    - screening
+    - scoping
+    - site location plan
+    - site layout
+    - covering letter

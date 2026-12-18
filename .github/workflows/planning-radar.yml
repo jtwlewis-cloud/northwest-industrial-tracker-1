@@ -1,0 +1,61 @@
+# Planning Radar – scheduled operation.
+# GitHub cron is UTC-only, so the job fires at 05:05, 06:05 and 07:05 UTC every day and
+# `python -m radar due` decides – in Europe/London time – whether the 06:00 daily search
+# and/or the Monday/Thursday 07:00 report are due. It is idempotent, so the extra firings
+# are no-ops and BST/GMT changes need no maintenance.
+# NB: scheduled workflows only run from the repository's default branch.
+name: planning-radar
+
+on:
+  schedule:
+    - cron: "5 5,6,7 * * *"
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "due | daily | report | backtest | verify-portals"
+        default: due
+
+permissions:
+  contents: write
+
+concurrency:
+  group: planning-radar
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Run radar
+        env:
+          TZ: Europe/London
+          RADAR_ALERT_WEBHOOK: ${{ secrets.RADAR_ALERT_WEBHOOK }}
+          RADAR_SMTP_HOST: ${{ secrets.RADAR_SMTP_HOST }}
+          RADAR_SMTP_PORT: ${{ secrets.RADAR_SMTP_PORT }}
+          RADAR_SMTP_USER: ${{ secrets.RADAR_SMTP_USER }}
+          RADAR_SMTP_PASS: ${{ secrets.RADAR_SMTP_PASS }}
+          RADAR_SMTP_FROM: ${{ secrets.RADAR_SMTP_FROM }}
+          RADAR_SMTP_TO: ${{ secrets.RADAR_SMTP_TO }}
+        run: python -m radar ${{ github.event.inputs.command || 'due' }}
+      - name: Persist database, reports and logs
+        if: always()
+        run: |
+          git config user.name "planning-radar-bot"
+          git config user.email "planning-radar-bot@users.noreply.github.com"
+          git add data/radar.sqlite data/portal_health.json reports logs/errors.log 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Radar run $(TZ=Europe/London date +'%Y-%m-%d %H:%M %Z')"
+          git push || (git pull --rebase && git push)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: radar-output-${{ github.run_id }}
+          path: |
+            reports/
+            logs/

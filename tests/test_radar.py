@@ -1,0 +1,139 @@
+"""Unit tests using synthetic fixtures only (no network)."""
+from datetime import date, datetime
+from pathlib import Path
+
+import pytest
+
+from radar.classify import Classifier
+from radar.config import load_settings
+from radar.db import DB
+from radar.models import Application
+from radar.report import FLAG_NEW, FLAG_PREV, FLAG_UPD, ReportBuilder
+from radar.scheduler import run_due
+from radar.scoring import score
+from radar.sources.idox import parse_results
+
+FIX = Path(__file__).parent / "fixtures"
+
+
+@pytest.fixture
+def settings(tmp_path):
+    s = load_settings()
+    for k in ("database", "reports_dir", "logs_dir", "documents_cache", "portal_health", "alerts_file"):
+        s.raw["paths"][k] = str(tmp_path / k)
+    s.raw["paths"]["database"] = str(tmp_path / "radar.sqlite")
+    s.raw["paths"]["alerts_file"] = str(tmp_path / "alerts.md")
+    return s
+
+
+@pytest.fixture
+def clf(settings):
+    return Classifier(settings.raw)
+
+
+def test_register_loads_all_nw_authorities(settings):
+    ids = {a.id for a in settings.authorities}
+    gm = {"manchester", "trafford", "salford", "bolton", "bury", "oldham", "rochdale", "stockport", "tameside", "wigan"}
+    mers = {"liverpool", "knowsley", "sefton", "st_helens", "wirral"}
+    assert gm <= ids and mers <= ids
+    assert {"warrington", "halton", "blackburn", "blackpool", "cumberland", "westmorland_furness"} <= ids
+    assert all(a.region == "adjacent" for a in settings.authorities if a.sub_region == "Deeside & North Wales")
+
+
+def test_idox_results_parse():
+    rows, nxt = parse_results((FIX / "idox_results.html").read_text(), "https://example.gov.uk/online-applications")
+    assert len(rows) == 2
+    assert rows[0]["reference"] == "TEST/0001/FUL"
+    assert rows[0]["validated"] == "Wed 09 Dec 2026"
+    assert "keyVal=TEST001" in rows[0]["url"]
+    assert nxt and "page=2" in nxt
+
+
+def test_screen(clf):
+    assert clf.screen("Erection of a warehouse (Use Class B8) with offices")
+    assert clf.screen("Construction of a data centre campus with substation")
+    assert not clf.screen("Single storey rear extension to dwelling")
+    assert not clf.screen("Advertisement consent for illuminated signage")
+    assert not clf.screen("Erection of 12 dwellings")
+
+
+def test_extraction_and_conversion(clf):
+    app = Application("trafford", "X/1", description="Erection of a warehouse (Use Class B8) totalling "
+                      "23,500 sq m GIA, 18m to eaves, 32 dock levellers, on a 12.5 ha site. Demolition of existing 4,000 sq m building")
+    clf.categorise(app)
+    clf.extract(app, app.description, "description")
+    assert app.proposed_sqft == round(23500 * 10.7639)
+    assert app.existing_sqft == round(4000 * 10.7639)
+    assert app.site_acres == pytest.approx(12.5 * 2.47105, 0.01)
+    assert app.eaves_m == 18
+    assert "B8" in app.use_classes
+    assert "32 dock levellers" in app.loading
+
+
+def test_scoring_priority(settings, clf):
+    app = Application("warrington", "W/1", description="Outline application for up to 1,200,000 sq ft of B8 "
+                      "logistics floorspace at Omega, Warrington", applicant="Test Developments Ltd",
+                      validated_date="2026-12-10", region="north_west")
+    clf.categorise(app)
+    clf.extract(app, app.description, "description")
+    sc = score(app, settings.raw, core_market=True)
+    assert sc.total >= 80 and sc.band.startswith("Priority 1")
+    small = Application("bury", "B/1", description="Discharge of condition 3 (materials) for industrial unit")
+    clf.categorise(small)
+    assert score(small, settings.raw).total < 40
+
+
+def test_db_dedupe_and_change_tracking(settings, clf):
+    db = DB(settings.path("database"))
+    app = Application("trafford", "T/1", description="Erection of B8 warehouse 10,000 sq m", status="Pending",
+                      validated_date="2026-12-10")
+    clf.categorise(app)
+    sc = score(app, settings.raw)
+    assert db.upsert(app, sc, date(2026, 12, 11)) == "new"
+    assert db.upsert(app, sc, date(2026, 12, 12)) == "unchanged"
+    app.status = "Approved"
+    assert db.upsert(app, sc, date(2026, 12, 13)) == "changed"
+    assert db.con.execute("select count(*) from applications").fetchone()[0] == 1
+    assert db.changes_since("2026-12-01")[0]["field"] == "status"
+
+
+def test_late_discovery(settings, clf):
+    db = DB(settings.path("database"))
+    app = Application("bolton", "L/1", description="B2 factory", validated_date="2026-11-01")
+    clf.categorise(app)
+    db.upsert(app, score(app, settings.raw), date(2026, 12, 14))
+    assert db.get("bolton", "L/1")["late_discovery"] == 1
+
+
+def test_report_flags_across_overlapping_reports(settings, clf):
+    db = DB(settings.path("database"))
+    app = Application("trafford", "R/1", authority_name="Trafford Council", description="Erection of B8 warehouse 20,000 sq m",
+                      validated_date="2026-12-10", url="https://example/1")
+    clf.categorise(app)
+    clf.extract(app, app.description, "description")
+    db.upsert(app, score(app, settings.raw), date(2026, 12, 11))
+    md, xl, rows = ReportBuilder(settings, date(2026, 12, 14)).run()          # Monday
+    assert rows[0]["flag"] == FLAG_NEW and md.exists() and xl.exists()
+    _, _, rows = ReportBuilder(settings, date(2026, 12, 17)).run()             # Thursday overlap
+    assert rows[0]["flag"] == FLAG_PREV
+    app.status = "Approved"
+    db.upsert(app, score(app, settings.raw), date(2026, 12, 18))
+    _, _, rows = ReportBuilder(settings, date(2026, 12, 21)).run()
+    assert rows[0]["flag"] == FLAG_UPD
+    text = md.read_text()
+    for sec in ("1. Executive summary", "2. Priority opportunities", "6. Data centre developments",
+                "9. Updates to previously identified", "11. Search coverage and limitations"):
+        assert sec in text
+
+
+def test_scheduler_runs_only_when_due(settings, monkeypatch):
+    calls = []
+    monkeypatch.setattr("radar.pipeline.run_daily", lambda s, *a, **k: calls.append("daily") or
+                        DB(s.path("database")).log_run(run_id=f"r{len(calls)}", kind="daily",
+                                                       started=datetime.now(s.tz).date().isoformat() + "T06:00:00", found=0))
+    tz = settings.tz
+    assert run_due(settings, datetime(2026, 12, 14, 5, 30, tzinfo=tz)) == []
+    # Monday 07:05 London: daily + report due
+    monkeypatch.setattr("radar.scheduler.daily_done", lambda db, d: bool(calls))
+    assert run_due(settings, datetime(2026, 12, 14, 7, 5, tzinfo=tz)) == ["daily", "report"]
+    assert run_due(settings, datetime(2026, 12, 14, 9, 0, tzinfo=tz)) == []
