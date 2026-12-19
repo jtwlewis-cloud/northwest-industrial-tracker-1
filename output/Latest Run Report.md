@@ -1,6 +1,6 @@
 # North West Industrial & Logistics Availability – Run Report
 
-Run 39 · 2026-12-18
+Run 40 · 2026-12-19
 
 ## 1. Website coverage
 
@@ -13,19 +13,19 @@ Run 39 · 2026-12-18
 | Cushman & Wakefield | Success | 263 | 6 | 0 | 6 NW industrial listings from 263 scanned |
 | Avison Young | Success | 697 | 46 | 0 | 46 NW industrial listings from 697 scanned |
 | Williams Sillitoe | Blocked | 0 | 0 | 0 | Website blocked automated access – not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-sear |
-| B8 Real Estate | Success | 358 | 350 | 340 | 350 NW industrial listings from 358 scanned |
+| B8 Real Estate | Success | 357 | 349 | 339 | 349 NW industrial listings from 357 scanned |
 | DTRE | Success | 469 | 105 | 99 | 105 NW industrial listings from 469 scanned |
-| CPP (Commercial Property Partners) | Success | 244 | 52 | 51 | 52 NW industrial listings from 244 scanned |
+| CPP (Commercial Property Partners) | Success | 243 | 52 | 51 | 52 NW industrial listings from 243 scanned |
 | BC Real Estate | Success | 82 | 75 | 64 | 75 NW industrial listings from 82 scanned |
 | Davies Harrison | Success | 27 | 18 | 16 | 18 NW industrial listings from 27 scanned |
-| Legat Owen | Success | 230 | 207 | 0 | 207 NW industrial listings from 230 scanned |
-| Lambert Smith Hampton | Success | 336 | 2 | 0 | 2 NW industrial listings from 336 scanned |
+| Legat Owen | Success | 232 | 208 | 0 | 208 NW industrial listings from 232 scanned |
+| Lambert Smith Hampton | Success | 337 | 2 | 0 | 2 NW industrial listings from 337 scanned |
 | Savills | Success | 122 | 114 | 111 | 114 NW industrial listings from 122 scanned |
-| Knight Frank | Success | 745 | 55 | 0 | 55 NW industrial listings from 745 scanned |
+| Knight Frank | Success | 747 | 55 | 0 | 55 NW industrial listings from 747 scanned |
 | Colliers | Blocked | 0 | 0 | 0 | Website blocked automated access – not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403) |
-| Taylor Weaver | Success | 139 | 68 | 0 | 68 NW industrial listings from 139 scanned |
+| Taylor Weaver | Success | 141 | 69 | 0 | 69 NW industrial listings from 141 scanned |
 | LM6 | Success | 24 | 23 | 0 | 23 NW industrial listings from 24 scanned |
-| Fisher German | Success | 175 | 19 | 19 | 19 NW industrial listings from 175 scanned |
+| Fisher German | Success | 172 | 19 | 19 | 19 NW industrial listings from 172 scanned |
 | Indurent (landlord) | Success | 477 | 146 | 0 | 146 NW industrial listings from 477 scanned |
 
 **Agents that could not be checked:**
@@ -36,35 +36,35 @@ Run 39 · 2026-12-18
 
 ## 2. Property totals
 
-- Agent listings collected (NW industrial, after exclusions): **1,325**
+- Agent listings collected (NW industrial, after exclusions): **1,326**
 - Unique properties after de-duplication: **1,090**
-- Advertised available (excluding under offer): **1,000** properties, **46,665,048 sq ft** (max available area per property, no double counting)
+- Advertised available (excluding under offer): **1,000** properties, **46,702,575 sq ft** (max available area per property, no double counting)
 
 | Availability status | Properties | sq ft |
 |---|---:|---:|
-| Available Now | 229 | 10,240,134 |
-| Available at a Future Date | 105 | 2,859,413 |
+| Available Now | 229 | 10,225,498 |
+| Available at a Future Date | 102 | 2,525,413 |
 | Under Construction | 27 | 1,948,174 |
-| Proposed / Design and Build | 71 | 12,836,955 |
+| Proposed / Design and Build | 73 | 13,202,955 |
 | Under Offer | 90 | 1,342,187 |
-| Availability Unconfirmed | 568 | 18,780,372 |
+| Availability Unconfirmed | 569 | 18,800,535 |
 
 | County | Properties | Available sq ft |
 |---|---:|---:|
 | Greater Manchester | 385 | 13,853,267 |
-| Merseyside | 204 | 8,324,888 |
-| Cheshire | 239 | 12,102,848 |
-| Lancashire | 136 | 6,892,583 |
+| Merseyside | 204 | 8,330,660 |
+| Cheshire | 236 | 12,086,811 |
+| Lancashire | 137 | 6,895,896 |
 | Cumbria | 5 | 48,809 |
-| North Wales | 121 | 5,442,653 |
+| North Wales | 123 | 5,487,132 |
 
 ## 3. Duplicate records
 
 - Properties marketed by more than one of the 19 agents searched (merged into one row): **169**
-- Listing pairs merged: 278 (of which flagged because sizes differ: 23)
-- Ambiguous pairs left separate and flagged for manual checking: **359**
-- Records excluded from floor-space totals to avoid double counting: 76
-- Records with conflicting information between agents (flagged): 163
+- Listing pairs merged: 279 (of which flagged because sizes differ: 23)
+- Ambiguous pairs left separate and flagged for manual checking: **357**
+- Records excluded from floor-space totals to avoid double counting: 75
+- Records with conflicting information between agents (flagged): 164
 
 Most common joint instructions:
 
@@ -84,30 +84,30 @@ Most common joint instructions:
 | Field | Not disclosed | % |
 |---|---:|---:|
 | Full postcode | 37 | 3% |
-| Floor area | 32 | 3% |
-| Eaves height | 468 | 43% |
+| Floor area | 30 | 3% |
+| Eaves height | 466 | 43% |
 | Dock-level doors | 935 | 86% |
 | Level-access doors | 778 | 71% |
-| Yard depth | 957 | 88% |
-| Site area | 997 | 91% |
-| Power supply | 580 | 53% |
-| EPC rating | 797 | 73% |
-| BREEAM rating | 918 | 84% |
+| Yard depth | 956 | 88% |
+| Site area | 998 | 92% |
+| Power supply | 579 | 53% |
+| EPC rating | 798 | 73% |
+| BREEAM rating | 919 | 84% |
 | Sprinklers | 1065 | 98% |
-| Availability date | 725 | 67% |
+| Availability date | 727 | 67% |
 | Rent £psf | 876 | 80% |
 | Freehold price | 967 | 89% |
-| Warehouse area | 1000 | 92% |
-| Office area | 1004 | 92% |
+| Warehouse area | 999 | 92% |
+| Office area | 1003 | 92% |
 | PDF brochure link | 61 | 6% |
 | Agent contacts | 1 | 0% |
 
 ## 5. Changes since previous search
 
-- Changed: 24
-- Re-listed: 2
-- New: 2
-- Removed: 5
+- Changed: 2
+- New: 4
+- Re-listed: 3
+- Removed: 7
 
 ## 6. Exclusions applied
 
@@ -120,27 +120,27 @@ Most common joint instructions:
 | B8 Real Estate | Outside North West coverage | 2 |
 | BC Real Estate | Land / open storage without a building or design-and-build proposal | 4 |
 | BC Real Estate | Outside North West coverage | 3 |
-| CPP (Commercial Property Partners) | Outside North West coverage | 192 |
+| CPP (Commercial Property Partners) | Outside North West coverage | 191 |
 | Cushman & Wakefield | Outside North West coverage | 257 |
 | DTRE | Outside North West coverage | 362 |
 | DTRE | Not industrial | 1 |
 | DTRE | Land / open storage without a building or design-and-build proposal | 1 |
 | Davies Harrison | Outside North West coverage | 7 |
 | Davies Harrison | Investment sale without occupier availability | 2 |
-| Fisher German | Outside North West coverage | 156 |
+| Fisher German | Outside North West coverage | 153 |
 | Indurent (landlord) | Outside North West coverage | 331 |
 | JLL | Outside North West coverage | 492 |
 | JLL | Not industrial | 3 |
-| Knight Frank | Outside North West coverage | 690 |
+| Knight Frank | Outside North West coverage | 692 |
 | LM6 | Not industrial | 1 |
-| Lambert Smith Hampton | Outside North West coverage | 275 |
+| Lambert Smith Hampton | Outside North West coverage | 276 |
 | Lambert Smith Hampton | Not industrial | 59 |
-| Legat Owen | Outside North West coverage | 11 |
+| Legat Owen | Outside North West coverage | 13 |
 | Legat Owen | Land / open storage without a building or design-and-build proposal | 10 |
-| Legat Owen | Investment sale without occupier availability | 2 |
+| Legat Owen | Investment sale without occupier availability | 1 |
 | Savills | Land / open storage without a building or design-and-build proposal | 5 |
 | Savills | Outside North West coverage | 3 |
-| Taylor Weaver | Not industrial | 71 |
+| Taylor Weaver | Not industrial | 72 |
 
 ## 7. Known limitations
 
