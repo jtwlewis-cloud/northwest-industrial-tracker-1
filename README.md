@@ -74,8 +74,10 @@ confirmed with `verify-portals` on that machine. Next adapters to build, in comm
 2. **GitHub Actions:** `.github/workflows/planning-radar.yml` fires 05:05/06:05/07:05 UTC and `radar due` decides in
    London time; the database and reports are committed back. Scheduled workflows only run from the default branch,
    and GitHub's runners are cloud IPs, so expect the same portal blocks as above.
-3. **Claude scheduled task:** a cloud session that runs `python -m radar due`, reviews Priority 1 items and carries out
-   the follow-up research checklist.
+3. **Claude scheduled task (active):** a fresh cloud session each morning at 05:53 Europe/London runs
+   `scripts/scheduled_run.sh` (daily search → catch-up → Mon/Thu report at 07:00 → commit/push), then reviews new
+   Priority 1/2 and data centre applications, completes the follow-up research checklist and sends a push notification.
+   The register persists in git on the radar branch. Coverage is the same as the cloud backtest (see above).
 
 Alert channels are configured by environment variables / repository secrets: `RADAR_ALERT_WEBHOOK`,
 `RADAR_SMTP_HOST`, `RADAR_SMTP_PORT`, `RADAR_SMTP_USER`, `RADAR_SMTP_PASS`, `RADAR_SMTP_FROM`, `RADAR_SMTP_TO`.
