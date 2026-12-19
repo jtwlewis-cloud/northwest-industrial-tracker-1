@@ -134,3 +134,77 @@
 2026-12-18 11:04:23,022 WARNING radar.pipeline: FAILED denbighshire via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
 2026-12-18 11:04:31,133 WARNING radar.pipeline: FAILED conwy via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
 2026-12-18 11:04:39,250 WARNING radar.pipeline: FAILED anglesey via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 10:51:00,059 WARNING radar.http: attempt 1/3 failed for https://pa.trafford.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:51:14,894 WARNING radar.http: attempt 2/3 failed for https://pa.trafford.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:51:31,788 WARNING radar.http: attempt 3/3 failed for https://pa.trafford.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:51:39,791 WARNING radar.pipeline: FAILED trafford via idox: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:52:16,251 WARNING radar.http: attempt 1/3 failed for https://publicaccess.sthelens.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:52:30,890 WARNING radar.http: attempt 2/3 failed for https://publicaccess.sthelens.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:52:47,829 WARNING radar.http: attempt 3/3 failed for https://publicaccess.sthelens.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:52:55,831 WARNING radar.pipeline: FAILED st_helens via idox: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:53:12,575 WARNING radar.pipeline: FAILED warrington via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 10:54:08,893 WARNING radar.http: attempt 1/3 failed for https://paplanning.bolton.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:54:23,914 WARNING radar.http: attempt 2/3 failed for https://paplanning.bolton.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:54:40,848 WARNING radar.http: attempt 3/3 failed for https://paplanning.bolton.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:54:48,850 WARNING radar.pipeline: FAILED bolton via idox: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:56:26,984 WARNING radar.pipeline: FAILED liverpool via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 10:56:28,837 WARNING radar.pipeline: FAILED sefton via idox: HTTP 403 from https://pa.sefton.gov.uk/online-applications/search.do?action=advanced&searchType=Application
+2026-12-19 10:56:45,261 WARNING radar.pipeline: FAILED wirral via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 10:56:53,527 WARNING radar.pipeline: FAILED cheshire_east via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 10:56:55,399 WARNING radar.pipeline: FAILED cheshire_west via idox: HTTP 403 from https://pa.cheshirewestandchester.gov.uk/online-applications/search.do?action=advanced&searchType=Application
+2026-12-19 10:57:11,957 WARNING radar.pipeline: FAILED blackburn via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 10:57:26,250 WARNING radar.http: attempt 1/3 failed for https://idoxpa.blackpool.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:57:41,311 WARNING radar.http: attempt 2/3 failed for https://idoxpa.blackpool.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:57:58,359 WARNING radar.http: attempt 3/3 failed for https://idoxpa.blackpool.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:58:06,362 WARNING radar.pipeline: FAILED blackpool via idox: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:58:14,496 WARNING radar.pipeline: FAILED blackpool via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 10:58:22,696 WARNING radar.pipeline: FAILED preston via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 10:58:56,946 WARNING radar.http: attempt 1/3 failed for https://publicaccess.wyre.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:59:11,907 WARNING radar.http: attempt 2/3 failed for https://publicaccess.wyre.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:59:28,829 WARNING radar.http: attempt 3/3 failed for https://publicaccess.wyre.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:59:36,831 WARNING radar.pipeline: FAILED wyre via idox: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 10:59:59,467 WARNING radar.http: attempt 1/3 failed for https://planning.lancaster.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:00:14,301 WARNING radar.http: attempt 2/3 failed for https://planning.lancaster.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:00:31,741 WARNING radar.http: attempt 3/3 failed for https://planning.lancaster.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:00:39,743 WARNING radar.pipeline: FAILED lancaster via idox: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:00:47,858 WARNING radar.pipeline: FAILED lancaster via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:00:55,971 WARNING radar.pipeline: FAILED burnley via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:01:04,088 WARNING radar.pipeline: FAILED pendle via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:01:12,208 WARNING radar.pipeline: FAILED hyndburn via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:01:20,324 WARNING radar.pipeline: FAILED ribble_valley via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:01:28,439 WARNING radar.pipeline: FAILED rossendale via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:01:36,574 WARNING radar.pipeline: FAILED lancashire_cc via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:01:44,690 WARNING radar.pipeline: FAILED cumberland via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:01:52,817 WARNING radar.pipeline: FAILED westmorland_furness via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:02:00,933 WARNING radar.pipeline: FAILED lake_district_npa via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:02:02,858 WARNING radar.pipeline: FAILED flintshire via agile: Agile API: HTTP 403 from https://planningapi.agileapplications.co.uk/api/application/search
+2026-12-19 11:02:10,987 WARNING radar.pipeline: FAILED flintshire via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:02:19,103 WARNING radar.pipeline: FAILED wrexham via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:02:27,221 WARNING radar.pipeline: FAILED denbighshire via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:02:35,343 WARNING radar.pipeline: FAILED conwy via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:02:43,459 WARNING radar.pipeline: FAILED anglesey via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:03:05,314 WARNING radar.http: attempt 1/3 failed for https://planning.bury.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=_BURY_DCAPR_65472: HTTP 500 from https://planning.bury.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=_BURY_DCAPR_65472
+2026-12-19 11:03:09,915 WARNING radar.http: attempt 2/3 failed for https://planning.bury.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=_BURY_DCAPR_65472: HTTP 500 from https://planning.bury.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=_BURY_DCAPR_65472
+2026-12-19 11:03:16,428 WARNING radar.http: attempt 3/3 failed for https://planning.bury.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=_BURY_DCAPR_65472: HTTP 500 from https://planning.bury.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=_BURY_DCAPR_65472
+2026-12-19 11:03:33,374 WARNING radar.pipeline: FAILED warrington via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 11:03:41,662 WARNING radar.pipeline: FAILED liverpool via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 11:03:49,806 WARNING radar.pipeline: FAILED wirral via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 11:03:58,091 WARNING radar.pipeline: FAILED cheshire_east via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 11:04:06,238 WARNING radar.pipeline: FAILED blackburn via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 11:04:20,695 WARNING radar.http: attempt 1/3 failed for https://idoxpa.blackpool.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:04:35,644 WARNING radar.http: attempt 2/3 failed for https://idoxpa.blackpool.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:04:52,671 WARNING radar.http: attempt 3/3 failed for https://idoxpa.blackpool.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:05:00,673 WARNING radar.pipeline: FAILED blackpool via idox: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:05:08,810 WARNING radar.pipeline: FAILED blackpool via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 11:05:25,484 WARNING radar.pipeline: FAILED preston via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 11:05:38,438 WARNING radar.http: attempt 1/3 failed for https://planning.lancaster.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:05:53,566 WARNING radar.http: attempt 2/3 failed for https://planning.lancaster.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:06:10,578 WARNING radar.http: attempt 3/3 failed for https://planning.lancaster.gov.uk/online-applications/search.do?action=advanced&searchType=Application: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:06:18,580 WARNING radar.pipeline: FAILED lancaster via idox: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-19 11:06:59,867 WARNING radar.pipeline: FAILED ribble_valley via planit: PlanIt returned no data for this area (aggregator scraper may be stale) – treated as a coverage gap, not as zero applications
+2026-12-19 11:07:43,699 WARNING radar.pipeline: FAILED flintshire via agile: Agile API: HTTP 403 from https://planningapi.agileapplications.co.uk/api/application/search
+2026-12-19 11:07:51,812 WARNING radar.pipeline: FAILED flintshire via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:07:59,925 WARNING radar.pipeline: FAILED wrexham via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:08:08,043 WARNING radar.pipeline: FAILED denbighshire via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:08:16,157 WARNING radar.pipeline: FAILED conwy via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
+2026-12-19 11:08:24,277 WARNING radar.pipeline: FAILED anglesey via planit: PlanIt query failed: HTTP 429 from https://www.planit.org.uk/api/applics/json
