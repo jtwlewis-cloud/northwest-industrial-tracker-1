@@ -5,3 +5,4 @@ data/documents/
 logs/radar.log*
 logs/backtest*
 logs/verify.err
+logs/scheduled_test.err
