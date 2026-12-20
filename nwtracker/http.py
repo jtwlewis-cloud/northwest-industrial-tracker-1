@@ -156,32 +156,22 @@ class Fetcher:
             raise AccessBlocked(f"{host} is not reachable from this network (refused earlier in this run)")
         kw.setdefault("timeout", config.REQUEST_TIMEOUT)
         err: Exception | None = None
-        proxy_waits = list(config.PROXY_RETRY_WAITS) if host in config.PROXY_RETRY_HOSTS else []
-        attempt = 0
-        while attempt < retries:
+        for attempt in range(retries):
             self._throttle(host)
             try:
                 r = self.session.request(method, url, **kw)
                 self.request_count += 1
             except requests.exceptions.ProxyError as e:
-                if host not in self._ok_hosts and proxy_waits:
-                    # allowed host whose first connection the proxy sometimes drops: wait and retry
-                    wait = proxy_waits.pop(0)
-                    log.info("%s: proxy refused the connection, retrying in %ss", host, wait)
-                    time.sleep(wait)
-                    continue
                 if host not in self._ok_hosts:
                     # never reachable in this run: the host is not on the network allow-list
                     self._dead_hosts.add(host)
                     raise AccessBlocked(f"{host} refused by the network proxy (host not allowed): {e}") from e
                 err = e  # worked earlier in this run: treat as a transient refusal and retry
                 time.sleep(5 * (attempt + 1))
-                attempt += 1
                 continue
             except requests.RequestException as e:
                 err = e
                 time.sleep(2 ** attempt)
-                attempt += 1
                 continue
             body_head = r.text[:5000] if "text" in r.headers.get("content-type", "") else ""
             if r.status_code in (403, 429, 503) and any(m in body_head for m in CHALLENGE_MARKERS):
@@ -189,7 +179,6 @@ class Fetcher:
             if r.status_code in (429, 500, 502, 503, 504):
                 err = requests.HTTPError(f"HTTP {r.status_code} for {url}")
                 time.sleep(2 ** (attempt + 1))
-                attempt += 1
                 continue
             if r.status_code == 403:
                 raise AccessBlocked(f"{host} refused access (HTTP 403) for {url}")
@@ -197,10 +186,6 @@ class Fetcher:
             self._ok_hosts.add(host)
             return r
         raise err or RuntimeError(f"request failed: {url}")
-
-    def forget_refusal(self, host: str) -> None:
-        """Allow another attempt at a host the proxy refused earlier in this run."""
-        self._dead_hosts.discard(host)
 
     def get(self, url: str, **kw) -> requests.Response:
         return self.request("GET", url, **kw)

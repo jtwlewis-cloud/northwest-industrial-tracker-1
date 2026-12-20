@@ -7,7 +7,6 @@ import logging
 import shutil
 from collections import Counter
 from datetime import date, datetime
-from urllib.parse import urlparse
 
 from . import config
 from .agents import AGENTS
@@ -202,19 +201,6 @@ def main(argv=None) -> int:
             r = fut.result()
             log.info("%-26s %-8s %s (%.0fs)", r.agent, r.status, r.message, r.duration_s)
             results.append(r)
-    # Second attempt, now that everything else has finished, for agents on an allowed host that the
-    # proxy refused at the start of the run (see config.PROXY_RETRY_HOSTS).
-    for i, r in enumerate(results):
-        sc = next(s for s in scrapers if s.name == r.agent)
-        host = urlparse(sc.website).netloc
-        if r.status == "Blocked" and "network proxy" in r.message and host in config.PROXY_RETRY_HOSTS:
-            log.info("%s: proxy refused it earlier in the run – trying once more", r.agent)
-            fetcher.forget_refusal(host)
-            sc2 = type(sc)(fetcher, geo, not args.no_brochures)
-            sc2.known_urls = sc.known_urls
-            r2 = sc2.run()
-            log.info("%-26s %-8s %s (%.0fs, second attempt)", r2.agent, r2.status, r2.message, r2.duration_s)
-            results[i] = r2
     order = {AGENTS[k].name: i for i, k in enumerate(AGENTS)}
     results.sort(key=lambda r: order.get(r.agent, 99))
     for r in results:

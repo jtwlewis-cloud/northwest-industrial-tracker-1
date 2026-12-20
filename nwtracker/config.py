@@ -19,11 +19,6 @@ USER_AGENT = (
     "Chrome/124.0 Safari/537.36 NWIndustrialAvailabilityTracker/1.0"
 )
 REQUEST_DELAY_SECONDS = 1.0     # minimum gap between requests to the same host
-# Hosts that ARE on the network allow-list but whose first connection of a run is sometimes
-# dropped by the proxy. A refusal is retried (waits below) instead of treating the host as not
-# allowed, and an agent left "Blocked" by such a refusal gets one more attempt at the end of the run.
-PROXY_RETRY_HOSTS = {"www.willsill.co.uk", "willsill.co.uk"}
-PROXY_RETRY_WAITS = (10, 20, 30)   # seconds before each further attempt
 REQUEST_TIMEOUT = 40
 MAX_PDF_BYTES = 20 * 1024 * 1024
 
