@@ -1,0 +1,283 @@
+{
+  "checked_at": "2026-12-18T08:10:48+00:00",
+  "authorities": {
+    "manchester": {
+      "name": "Manchester City Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='pa.manchester.gov.uk', port=443): Max retries exceeded with url: /online-applications/search.do?action=advanced (Caused by ProxyError('Unable to connect to proxy', OSError('T"
+      },
+      "planit_area": "Manchester"
+    },
+    "trafford": {
+      "name": "Trafford Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      },
+      "planit_area": "Trafford"
+    },
+    "salford": {
+      "name": "Salford City Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "HTTP 502 from https://publicaccess.salford.gov.uk/publicaccess/search.do?action=advanced"
+      },
+      "planit_area": "Salford"
+    },
+    "bolton": {
+      "name": "Bolton Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='paplanning.bolton.gov.uk', port=443): Max retries exceeded with url: /online-applications/search.do?action=advanced (Caused by ProxyError('Unable to connect to proxy', OSErro"
+      },
+      "planit_area": "Bolton"
+    },
+    "bury": {
+      "name": "Bury Council",
+      "portal_system": "unknown",
+      "planit_area": "Bury"
+    },
+    "oldham": {
+      "name": "Oldham Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": true,
+        "status": 200,
+        "looks_like_idox": true
+      },
+      "planit_area": "Oldham"
+    },
+    "rochdale": {
+      "name": "Rochdale Borough Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "HTTP 503 from https://publicaccess.rochdale.gov.uk/online-applications/search.do?action=advanced"
+      },
+      "planit_area": "Rochdale"
+    },
+    "stockport": {
+      "name": "Stockport Council",
+      "portal_system": "other",
+      "planit_area": "Stockport"
+    },
+    "tameside": {
+      "name": "Tameside Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": true,
+        "status": 200,
+        "looks_like_idox": true
+      },
+      "planit_area": "Tameside"
+    },
+    "wigan": {
+      "name": "Wigan Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": true,
+        "status": 200,
+        "looks_like_idox": true
+      },
+      "planit_area": "Wigan"
+    },
+    "liverpool": {
+      "name": "Liverpool City Council",
+      "portal_system": "other",
+      "planit_area": "Liverpool"
+    },
+    "knowsley": {
+      "name": "Knowsley Council",
+      "portal_system": "unknown",
+      "planit_area": "Knowsley"
+    },
+    "sefton": {
+      "name": "Sefton Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='pa.sefton.gov.uk', port=443): Max retries exceeded with url: /online-applications/search.do?action=advanced (Caused by ProxyError('Unable to connect to proxy', OSError('Tunne"
+      },
+      "planit_area": "Sefton"
+    },
+    "st_helens": {
+      "name": "St Helens Borough Council",
+      "portal_system": "unknown",
+      "planit_area": "St Helens"
+    },
+    "wirral": {
+      "name": "Wirral Council",
+      "portal_system": "unknown",
+      "planit_area": "Wirral"
+    },
+    "cheshire_east": {
+      "name": "Cheshire East Council",
+      "portal_system": "other",
+      "planit_area": "Cheshire East"
+    },
+    "cheshire_west": {
+      "name": "Cheshire West and Chester Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "HTTP 403 from https://pa.cheshirewestandchester.gov.uk/online-applications/search.do?action=advanced"
+      },
+      "planit_area": "NOT FOUND"
+    },
+    "warrington": {
+      "name": "Warrington Borough Council",
+      "portal_system": "other",
+      "planit_area": "Warrington"
+    },
+    "halton": {
+      "name": "Halton Borough Council",
+      "portal_system": "other",
+      "planit_area": "Halton"
+    },
+    "blackburn": {
+      "name": "Blackburn with Darwen Borough Council",
+      "portal_system": "other",
+      "planit_area": "Blackburn"
+    },
+    "blackpool": {
+      "name": "Blackpool Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      },
+      "planit_area": "Blackpool"
+    },
+    "preston": {
+      "name": "Preston City Council",
+      "portal_system": "unknown",
+      "planit_area": "Preston"
+    },
+    "south_ribble": {
+      "name": "South Ribble Borough Council",
+      "portal_system": "unknown",
+      "planit_area": "South Ribble"
+    },
+    "chorley": {
+      "name": "Chorley Council",
+      "portal_system": "unknown",
+      "planit_area": "Chorley"
+    },
+    "west_lancashire": {
+      "name": "West Lancashire Borough Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": true,
+        "status": 200,
+        "looks_like_idox": true
+      },
+      "planit_area": "West Lancashire"
+    },
+    "fylde": {
+      "name": "Fylde Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='pa.fylde.gov.uk', port=443): Max retries exceeded with url: /online-applications/search.do?action=advanced (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_"
+      },
+      "planit_area": "Fylde"
+    },
+    "wyre": {
+      "name": "Wyre Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      },
+      "planit_area": "Wyre"
+    },
+    "lancaster": {
+      "name": "Lancaster City Council",
+      "portal_system": "idox",
+      "portal": {
+        "ok": false,
+        "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      },
+      "planit_area": "Lancaster"
+    },
+    "burnley": {
+      "name": "Burnley Borough Council",
+      "portal_system": "unknown",
+      "planit_area": "Burnley"
+    },
+    "pendle": {
+      "name": "Pendle Borough Council",
+      "portal_system": "unknown",
+      "planit_area": "Pendle"
+    },
+    "hyndburn": {
+      "name": "Hyndburn Borough Council",
+      "portal_system": "unknown",
+      "planit_area": "Hyndburn"
+    },
+    "ribble_valley": {
+      "name": "Ribble Valley Borough Council",
+      "portal_system": "unknown",
+      "planit_area": "Ribble Valley"
+    },
+    "rossendale": {
+      "name": "Rossendale Borough Council",
+      "portal_system": "unknown",
+      "planit_area": "Rossendale"
+    },
+    "lancashire_cc": {
+      "name": "Lancashire County Council (county matters \u2013 minerals & waste)",
+      "portal_system": "unknown",
+      "planit_area": "Lancashire"
+    },
+    "cumberland": {
+      "name": "Cumberland Council",
+      "portal_system": "unknown",
+      "planit_area": "Cumberland"
+    },
+    "westmorland_furness": {
+      "name": "Westmorland and Furness Council",
+      "portal_system": "unknown",
+      "planit_area": "Westmorland and Furness"
+    },
+    "lake_district_npa": {
+      "name": "Lake District National Park Authority",
+      "portal_system": "unknown",
+      "planit_area": "Lake District"
+    },
+    "flintshire": {
+      "name": "Flintshire County Council",
+      "portal_system": "agile",
+      "portal": {
+        "ok": false,
+        "error": "HTTP 403 from https://planning.agileapplications.co.uk/flintshire"
+      },
+      "planit_area": "Flintshire"
+    },
+    "wrexham": {
+      "name": "Wrexham County Borough Council",
+      "portal_system": "unknown",
+      "planit_area": "Wrexham"
+    },
+    "denbighshire": {
+      "name": "Denbighshire County Council",
+      "portal_system": "unknown",
+      "planit_area": "Denbighshire"
+    },
+    "conwy": {
+      "name": "Conwy County Borough Council",
+      "portal_system": "unknown",
+      "planit_area": "Conwy"
+    },
+    "anglesey": {
+      "name": "Isle of Anglesey County Council",
+      "portal_system": "unknown",
+      "planit_area": "Anglesey"
+    }
+  }
+}
