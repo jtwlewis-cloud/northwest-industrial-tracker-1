@@ -11,4 +11,5 @@ date,event,source_url,notes
 2026-12-04,US employment report (November) - 13:30 UK,https://www.bls.gov/schedule/news_release/empsit.htm,Usual first-Friday release; confirm against BLS schedule
 2026-12-10,US CPI (November) - 13:30 UK,https://www.bls.gov/schedule/news_release/cpi.htm,Date per usual BLS pattern; confirm against BLS schedule
 2026-12-24,London Stock Exchange and NYSE early close (Christmas Eve),https://www.londonstockexchange.com/equities-trading/business-days,Usual half-day pattern; confirm against LSE and NYSE holiday calendars
-2026-12-25,UK and US markets closed (Christmas Day),https://www.nyse.com/markets/hours-calendars,Christmas Day holiday; UK also closed 28 Dec (Boxing Day substitute) - confirm against LSE calendar
+2026-12-25,UK bank holiday (Christmas Day); UK and US markets closed,https://www.nyse.com/markets/hours-calendars,"UK date confirmed by GOV.UK bank holidays; US closure per usual NYSE calendar - nyse.com not reachable, not verified"
+2026-12-28,UK bank holiday (Boxing Day substitute) - London Stock Exchange closed,https://www.gov.uk/bank-holidays,Bank holiday confirmed by GOV.UK; LSE closure assumed from standard practice - LSE calendar not checked

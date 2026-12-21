@@ -96,9 +96,15 @@ PROPERTY_SPREADS = [
 # Update annually from the official calendars.
 # ---------------------------------------------------------------------------
 BOE_MPC_DATES = [date(2026, 2, 5), date(2026, 3, 19), date(2026, 4, 30), date(2026, 6, 18),
-                 date(2026, 7, 30), date(2026, 9, 17), date(2026, 11, 5), date(2026, 12, 17)]
+                 date(2026, 7, 30), date(2026, 9, 17), date(2026, 11, 5), date(2026, 12, 17),
+                 # 2027 confirmed dates, BoE news release 17 Sep 2026
+                 date(2027, 2, 4), date(2027, 3, 18), date(2027, 4, 29), date(2027, 6, 17),
+                 date(2027, 7, 29), date(2027, 9, 16), date(2027, 11, 4), date(2027, 12, 16)]
 FOMC_DECISION_DATES = [date(2026, 1, 28), date(2026, 3, 18), date(2026, 4, 29), date(2026, 6, 17),
-                       date(2026, 7, 29), date(2026, 9, 16), date(2026, 10, 28), date(2026, 12, 9)]
+                       date(2026, 7, 29), date(2026, 9, 16), date(2026, 10, 28), date(2026, 12, 9),
+                       # 2027 (second day of meeting; Fed calendar, tentative until confirmed at preceding meeting)
+                       date(2027, 1, 27), date(2027, 3, 17), date(2027, 4, 28), date(2027, 6, 9),
+                       date(2027, 7, 28), date(2027, 9, 15), date(2027, 10, 27), date(2027, 11, 17)]
 BOE_MPC_SOURCE = "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
 FOMC_SOURCE = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
 
