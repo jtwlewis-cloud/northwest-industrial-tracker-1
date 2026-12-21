@@ -1,0 +1,322 @@
+{
+ "sweep_date": "2026-12-21",
+ "sweep_time": "05:12",
+ "compared_with": "2026-12-18 05:11",
+ "run_id": 42,
+ "baseline_run_id": 39,
+ "new_count": 5,
+ "new_sqft": 37713.0,
+ "returned_count": 2,
+ "removed_count": 8,
+ "removed_sqft": 69403.0,
+ "new_existing_sqft": 49444.0,
+ "new_pipeline_sqft": 0,
+ "new": [
+  {
+   "property_id": "NW-01253",
+   "name": "Unit 206, Mere Grange, St Helens, Merseyside",
+   "postcode": "WA9 5XH",
+   "town": "St Helens",
+   "county": "Merseyside",
+   "submarket": "St Helens",
+   "max_sqft": 17538.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a37.89 psf",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/unit-206-mere-grange-st-helens-merseyside/"
+  },
+  {
+   "property_id": "NW-01249",
+   "name": "Unit 10 Hartford Way",
+   "postcode": "CH1 4NT",
+   "town": "Chester",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 10079.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "\u00a385,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-10-hartford-way-sealand-road-industrial-estate-chester-ch1-4nt/"
+  },
+  {
+   "property_id": "NW-01251",
+   "name": "Unit 3E, Lyncastle Way, Warrington, Cheshire",
+   "postcode": "WA4 4ST",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington South (M6/M56 Stretton)",
+   "max_sqft": 5263.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/unit-3e-lyncastle-way-warrington-cheshire/"
+  },
+  {
+   "property_id": "NW-01252",
+   "name": "Lower Healey Business Park",
+   "postcode": "PR6 9AR",
+   "town": "Froom Street",
+   "county": "Lancashire",
+   "submarket": "Chorley",
+   "max_sqft": 3313.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a315,000 Per Annum",
+   "agents": [
+    "Taylor Weaver"
+   ],
+   "url": "https://www.taylorweaver.co.uk/property/details/5663/lower-healey-business-park-froom-street-chorley-pr6-9ar-industrial"
+  },
+  {
+   "property_id": "NW-01250",
+   "name": "Unit 40, Gaerwen Industrial Estate",
+   "postcode": "LL60 6HR",
+   "town": "Gaerwen",
+   "county": "North Wales",
+   "submarket": "Isle of Anglesey",
+   "max_sqft": 1520.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a313,500 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-40-gaerwen-industrial-estate-gaerwen-anglesey-ll60-6hr/"
+  }
+ ],
+ "returned": [
+  {
+   "property_id": "NW-00242",
+   "name": "The Croft - Unit 4A Phase 2",
+   "postcode": "CH62 3PN",
+   "town": "Wirral International Business Park",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": 5772.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/the-croft-unit-4a-phase-2-trade-a41-wirral-m53-welton-road-wirral-international-business-park-bromborough-wirral-ch62-3pn/"
+  },
+  {
+   "property_id": "NW-01221",
+   "name": "Units 7 And 8",
+   "postcode": "CH5 2QD",
+   "town": "Sandycroft",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 5959.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "\u00a38.50 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/units-7-and-8-engineer-park-sandycroft-deeside-ch5-2qd/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-01136",
+   "name": "STEALTH Unit 6 Northern Gateway",
+   "postcode": "CH5 2RD",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 33000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a39.75 psf",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/stealth-unit-6-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
+  },
+  {
+   "property_id": "NW-00288",
+   "name": "Unit 9 Mouldsworth Hall",
+   "postcode": "CH3 8AR",
+   "town": "Mouldsworth",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 20408.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-9-mouldsworth-hall-smithy-lane-mouldsworth-chester-cheshire-ch3-8ar/"
+  },
+  {
+   "property_id": "NW-00471",
+   "name": "Park Court, Sherdley Business Park, St Helens, Merseyside",
+   "postcode": "WA9 5GZ",
+   "town": "St Helens",
+   "county": "Merseyside",
+   "submarket": "St Helens",
+   "max_sqft": 7500.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/park-court-sherdley-business-park-st-helens-merseyside/"
+  },
+  {
+   "property_id": "NW-00219",
+   "name": "Crewe 5 Indurent",
+   "postcode": "CW2 5PG",
+   "town": "Crewe",
+   "county": "Cheshire",
+   "submarket": "Crewe",
+   "max_sqft": 5000.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available at a Future Date",
+   "build": "New Build",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/crewe-5-indurent-m6-radway-green-road-crewe-cheshire-cw2-5pg/"
+  },
+  {
+   "property_id": "NW-00506",
+   "name": "Unit 15, Rivington Court, Warrington, Cheshire",
+   "postcode": "WA1 4RT",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington Central",
+   "max_sqft": 3000.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/unit-15-rivington-court-warrington-cheshire/"
+  },
+  {
+   "property_id": "NW-00246",
+   "name": "Unit 1 Hampton Heath Industrial Estate",
+   "postcode": "SY14 8LU",
+   "town": "Malpas",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 495.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-1-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
+  },
+  {
+   "property_id": "NW-00392",
+   "name": "Bennett's Lane, Widnes, Cheshire",
+   "postcode": "WA8 0RF",
+   "town": "Widnes",
+   "county": "Cheshire",
+   "submarket": "Widnes",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Freehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/bennetts-lane-widnes-cheshire/"
+  },
+  {
+   "property_id": "NW-00445",
+   "name": "Land, Bankfields Drive, Eastham, Merseyside",
+   "postcode": "CH62 0BB",
+   "town": "Eastham",
+   "county": "Merseyside",
+   "submarket": "Bromborough / Wirral",
+   "max_sqft": null,
+   "size_band": "Size Not Disclosed",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/land-bankfields-drive-wirral-merseyside/"
+  }
+ ],
+ "new_joint_agents": [],
+ "by_county": {
+  "Cheshire": 2,
+  "North Wales": 2,
+  "Lancashire": 1,
+  "Merseyside": 2
+ },
+ "by_agent": {
+  "Legat Owen": 4,
+  "B8 Real Estate": 2,
+  "Taylor Weaver": 1
+ },
+ "newly_covered_sources": [],
+ "sources_not_ok": [
+  {
+   "agent": "CBRE",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Williams Sillitoe",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "agent": "Colliers",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
+  }
+ ],
+ "total_available": 1000,
+ "total_available_sqft": 46692811.0
+}

@@ -1,6 +1,6 @@
 # North West Industrial & Logistics Availability – Run Report
 
-Run 41 · 2026-12-20
+Run 42 · 2026-12-21
 
 ## 1. Website coverage
 
@@ -38,31 +38,31 @@ Run 41 · 2026-12-20
 
 - Agent listings collected (NW industrial, after exclusions): **1,324**
 - Unique properties after de-duplication: **1,089**
-- Advertised available (excluding under offer): **999** properties, **46,222,311 sq ft** (max available area per property, no double counting)
+- Advertised available (excluding under offer): **1,000** properties, **46,692,811 sq ft** (max available area per property, no double counting)
 
 | Availability status | Properties | sq ft |
 |---|---:|---:|
-| Available Now | 230 | 10,252,454 |
+| Available Now | 228 | 10,224,546 |
 | Available at a Future Date | 102 | 2,525,413 |
 | Under Construction | 27 | 1,948,174 |
-| Proposed / Design and Build | 71 | 12,681,708 |
-| Under Offer | 90 | 1,342,187 |
-| Availability Unconfirmed | 569 | 18,814,562 |
+| Proposed / Design and Build | 72 | 13,165,955 |
+| Under Offer | 89 | 1,341,692 |
+| Availability Unconfirmed | 571 | 18,828,723 |
 
 | County | Properties | Available sq ft |
 |---|---:|---:|
 | Greater Manchester | 385 | 13,859,815 |
-| Merseyside | 205 | 8,355,877 |
-| Cheshire | 237 | 12,081,694 |
+| Merseyside | 204 | 8,348,377 |
+| Cheshire | 236 | 12,089,782 |
 | Lancashire | 137 | 6,895,896 |
 | Cumbria | 5 | 48,809 |
-| North Wales | 120 | 4,980,220 |
+| North Wales | 122 | 5,450,132 |
 
 ## 3. Duplicate records
 
 - Properties marketed by more than one of the 19 agents searched (merged into one row): **169**
 - Listing pairs merged: 278 (of which flagged because sizes differ: 23)
-- Ambiguous pairs left separate and flagged for manual checking: **353**
+- Ambiguous pairs left separate and flagged for manual checking: **357**
 - Records excluded from floor-space totals to avoid double counting: 75
 - Records with conflicting information between agents (flagged): 164
 
@@ -85,16 +85,16 @@ Most common joint instructions:
 |---|---:|---:|
 | Full postcode | 37 | 3% |
 | Floor area | 30 | 3% |
-| Eaves height | 466 | 43% |
+| Eaves height | 467 | 43% |
 | Dock-level doors | 934 | 86% |
 | Level-access doors | 776 | 71% |
 | Yard depth | 955 | 88% |
 | Site area | 997 | 92% |
 | Power supply | 577 | 53% |
-| EPC rating | 796 | 73% |
+| EPC rating | 797 | 73% |
 | BREEAM rating | 918 | 84% |
 | Sprinklers | 1064 | 98% |
-| Availability date | 725 | 67% |
+| Availability date | 727 | 67% |
 | Rent £psf | 874 | 80% |
 | Freehold price | 966 | 89% |
 | Warehouse area | 998 | 92% |
@@ -104,9 +104,8 @@ Most common joint instructions:
 
 ## 5. Changes since previous search
 
-- Changed: 2
-- New: 1
-- Re-listed: 3
+- Re-listed: 5
+- Changed: 1
 - Removed: 5
 
 ## 6. Exclusions applied
