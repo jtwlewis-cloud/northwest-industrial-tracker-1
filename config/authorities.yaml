@@ -515,3 +515,12 @@ national_sources:
     note: >-
       Scraped project search filtered to North West and North Wales regions.
       Captures DCO-scale data centre, energy and logistics (SRFI) projects.
+  - id: press_notices
+    name: Statutory planning press notices – Public Notice Portal (News Media Association)
+    url: https://publicnoticeportal.uk/
+    enabled: true
+    note: >-
+      Reads new planning notices from the site's published active-notices sitemap, keeps
+      North West / North Wales postcodes and attributes them to councils by name. Catches
+      advertised major, listed-building, conservation-area and EIA applications where council
+      portals block cloud servers. Secondary source; not every application is advertised.

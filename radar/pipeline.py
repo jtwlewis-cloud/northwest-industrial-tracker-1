@@ -76,12 +76,28 @@ def run_daily(settings: Settings, end: date | None = None, lookback: int | None 
         (ok_auths if success else failed_auths).append(auth.id)
 
     # National NSIP register
-    if not only and any(n.get("enabled") and n["id"] == "pins_nsip" for n in settings.national_sources):
+    if (not only or "pins_nsip" in only) and any(n.get("enabled") and n["id"] == "pins_nsip" for n in settings.national_sources):
         res = search_nsip(http, clf.screen)
         db.log_check(run_id, "pins_nsip", "pins", True, res.ok, res.scanned, len(res.applications), res.error)
         for app in res.applications:
             found.setdefault(app.key, (app, None))
         (ok_auths if res.ok else failed_auths).append("pins_nsip")
+
+    # Statutory press notices (Public Notice Portal) – catches advertised majors where portals are blocked
+    if (not only or "press_notices" in only) and any(n.get("enabled") and n["id"] == "press_notices" for n in settings.national_sources):
+        from .sources.press_notices import search_press_notices
+        try:
+            res = search_press_notices(http, settings, start, end, clf.screen)
+        except Exception as e:
+            log.exception("Press notice search failed")
+            from .sources.base import SourceResult
+            res = SourceResult("press_notices", "press", ok=False, official=False, error=f"Unhandled: {e}")
+        db.log_check(run_id, "press_notices", "press", False, res.ok, res.scanned, len(res.applications), res.error)
+        for note in res.notes[:20]:
+            log.info("press: %s", note)
+        for app in res.applications:
+            found.setdefault(app.key, (app, None))
+        (ok_auths if res.ok else failed_auths).append("press_notices")
 
     counts = {"new": 0, "changed": 0, "unchanged": 0}
     new_records = []

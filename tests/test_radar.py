@@ -181,3 +181,22 @@ def test_scheduler_runs_only_when_due(settings, monkeypatch):
     assert run_due_at(settings, datetime(2026, 12, 14, 9, 0, tzinfo=tz)) == ["catchup"]
     # ... but not again within the catch-up interval
     assert run_due_at(settings, datetime(2026, 12, 14, 9, 20, tzinfo=tz)) == []
+
+
+def test_press_notice_split_and_attribution(settings):
+    from radar.sources.press_notices import council_matcher, split_applications
+    body = ("TEST BOROUGH COUNCIL NOTICE OF PROPOSED DEVELOPMENTS Reason for notice: Major Planning Application "
+            "Application No: 2026/0001/FULM Application Type: Full Planning (Major) Location: Unit 1, Test Park, WA8 0XX "
+            "Proposal: Erection of a B8 warehouse of 12,000 sq m Applicant: Test Ltd "
+            "Reason for notice: Conservation Area Application No: 2026/0002/FUL Application Type: Full Planning "
+            "Location: 1 High Street Proposal: Replacement windows Applicant: A Person")
+    apps = split_applications(body)
+    assert [a["application no"] for a in apps] == ["2026/0001/FULM", "2026/0002/FUL"]
+    assert apps[0]["applicant"] == "Test Ltd" and "B8 warehouse" in apps[0]["proposal"]
+    m = council_matcher(settings.authorities)
+    hit = lambda t: next((a.id for a, p in m if p.search(t)), None)  # noqa: E731
+    assert hit("WARRINGTON BOROUGH COUNCIL NOTICE OF PROPOSED DEVELOPMENTS") == "warrington"
+    assert hit("Cheshire East Council gives notice") == "cheshire_east"
+    assert hit("Lancashire County Council") == "lancashire_cc"
+    assert hit("Lancaster City Council") == "lancaster"
+    assert hit("Land at Manchester Road, Warrington") is None

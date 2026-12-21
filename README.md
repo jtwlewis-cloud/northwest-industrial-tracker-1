@@ -10,7 +10,7 @@ relevant application for commercial opportunity, and produces the Monday and Thu
 | Stage | Module | Notes |
 |---|---|---|
 | Authority register | `config/authorities.yaml` | 41 LPAs (GM, Merseyside, Cheshire, Warrington, Halton, Lancashire, Blackburn, Blackpool, Cumbria) + Deeside/North Wales (reported separately) + PINS NSIP register |
-| Search | `radar/sources/` | `idox` (official Idox Public Access), `agile` (official Welsh API), `planit` (aggregator fallback), `pins` (NSIP) |
+| Search | `radar/sources/` | `idox` (official Idox Public Access), `agile` (official Welsh API), `planit` (aggregator fallback), `pins` (NSIP), `press_notices` (statutory newspaper notices) |
 | Screening & extraction | `radar/classify.py` | keyword/regex screen on description **and** address; sq m → sq ft (10.7639), ha → acres, eaves, MW, docks, use class, candidate occupier |
 | Document review | `radar/documents.py` | for score ≥ 60: downloads planning statement, D&A, application form, TA, etc. and extracts facts with the source document cited |
 | Scoring | `radar/scoring.py` | Fee 30 · Scale 25 · Relevance 20 · Early engagement 15 · Evidence 10; P1 ≥ 80, P2 ≥ 60, P3 ≥ 40 |
@@ -58,6 +58,14 @@ python -m pytest -q
 | Covered via PlanIt aggregator | Manchester, Trafford*, Salford, Bolton, Rochdale, Cheshire West, Sefton*, St Helens*, Fylde*, Wyre*, Lancaster, Burnley, Pendle, Hyndburn, Lancashire CC (*low volume – likely crawl lag) |
 | PlanIt has **no data** (confirmed twice) | Liverpool, Wirral, Cheshire East, Warrington, Blackburn, Blackpool, Preston, Ribble Valley, Rossendale |
 | Not yet searched – PlanIt rate limit (hourly catch-up retries) | Cumberland, Westmorland & Furness, Lake District NPA, Flintshire, Wrexham, Denbighshire, Conwy, Anglesey |
+
+**Statutory press notices (added 21 Dec 2026).** Every run also reads new planning notices from the Public Notice
+Portal (News Media Association), using the site's published sitemap, and keeps North West / North Wales postcodes.
+Councils must advertise major applications (≥1,000 sq m or ≥1 ha) and EIA, listed-building and conservation-area
+applications, so this catches the larger schemes in councils whose portals block cloud servers. In a three-week test it
+attributed notices to 24 councils, including Warrington, Liverpool, Wirral, Preston, Blackburn, Blackpool, Rossendale,
+Cumberland, Westmorland & Furness and Wrexham. Limits: minor applications are not advertised; notices appear typically one
+to three weeks after validation; no notices were found for Cheshire East in the test window, so it remains a gap.
 
 PlanIt allows roughly 10 queries before refusing for about an hour, so the scheduler searches core markets first,
 stops at the first refusal and retries the remainder hourly until 22:00.

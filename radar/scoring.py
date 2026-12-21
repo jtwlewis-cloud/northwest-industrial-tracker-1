@@ -92,6 +92,11 @@ def score(app: Application, cfg: dict, core_market: bool = False) -> Score:
     if not app.proposed_sqft and not app.site_acres:
         scale = 8 if "Early-stage / land" in cats else 4
         why.append("Scale not disclosed in headline – documents to be reviewed")
+    is_major = bool(re.search(r"\bmajor\b", f"{app.application_type or ''} {app.description[:40]}", re.I)
+                    or re.search(r"(FULM|MAJ|MAJOR|OUTM|REMM)\b", app.reference or ""))
+    if is_major and not app.proposed_sqft and not app.site_acres:
+        scale = max(scale, 9)   # statutory major: ≥1,000 sq m (10,764 sq ft) or ≥1 ha
+        why.append("Major application (≥1,000 sq m / ≥1 ha by definition) – exact size not disclosed")
     if app.source == "pins" and cats & {"Industrial & logistics"}:
         scale = max(scale, 20)
         why.append("NSIP-scale logistics / rail freight scheme")

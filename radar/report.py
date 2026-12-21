@@ -119,7 +119,9 @@ class ReportBuilder:
 
     def _source(self, r):
         url = r.get("url")
-        lab = "official record" if r.get("source_is_official") else "council record (found via PlanIt aggregator)"
+        lab = ("official record" if r.get("source_is_official") else
+               "statutory press notice (Public Notice Portal)" if r.get("source") == "press" else
+               "council record (found via PlanIt aggregator)")
         return f"[{lab}]({url})" if url else ND
 
     def card(self, r, full=True) -> str:
@@ -228,7 +230,7 @@ class ReportBuilder:
         p1 = [r for r in reg if r["band"].startswith("Priority 1") and r["flag"] != FLAG_PREV]
         p2 = [r for r in reg if r["band"].startswith("Priority 2") and r["flag"] != FLAG_PREV]
         by_auth, runs = self.coverage()
-        all_ids = [a.id for a in self.s.authorities] + ["pins_nsip"]
+        all_ids = [a.id for a in self.s.authorities] + ["pins_nsip", "press_notices"]
         ok = [a for a in all_ids if a in by_auth and (by_auth[a]["official_ok"] or by_auth[a]["aggregator_ok"])]
         off = [a for a in ok if by_auth[a]["official_ok"]]
         failed = [a for a in all_ids if a in by_auth and a not in ok]
@@ -327,7 +329,7 @@ class ReportBuilder:
 
         # 11. Coverage
         L += ["## 11. Search coverage and limitations", ""]
-        L.append(f"- Registers in scope: {len(all_ids)} ({len(self.s.authorities)} LPAs + NSIP register).")
+        L.append(f"- Registers in scope: {len(all_ids)} ({len(self.s.authorities)} LPAs + NSIP register + statutory press notices).")
         L.append(f"- Searched successfully at least once in period: {len(ok)}. Official source: {len(off)}. "
                  f"Aggregator only: {len(ok) - len(off)}.")
         L.append(f"- Applications held in this report: {len(rows)}.")
@@ -335,13 +337,14 @@ class ReportBuilder:
         L.append("| Authority | Official OK | Aggregator OK | Failed attempts | Max apps listed / relevant (single run) | Last error / note |\n|---|---|---|---|---|---|")
         names = {a.id: a.name for a in self.s.authorities}
         names["pins_nsip"] = "Planning Inspectorate NSIP register"
+        names["press_notices"] = "Statutory press notices (Public Notice Portal) – regional supplement"
         for aid in all_ids:
             a = by_auth.get(aid)
             if not a:
                 L.append(f"| {names[aid]} | – | – | – | – | **Not searched in period** |")
                 continue
             err = next(iter(a["errors"]), "") if a["errors"] else ""
-            if (a["official_ok"] or a["aggregator_ok"]) and a["scanned"] == 0 and aid != "pins_nsip":
+            if (a["official_ok"] or a["aggregator_ok"]) and a["scanned"] == 0 and aid not in ("pins_nsip", "press_notices"):
                 err = "⚠ Search succeeded but listed 0 applications – possible portal/aggregator gap; verify manually. " + err
             low = self.cfg["schedule"].get("aggregator_low_volume_warning", 5)
             if a["aggregator_ok"] and not a["official_ok"] and 0 < a["scanned"] < low:

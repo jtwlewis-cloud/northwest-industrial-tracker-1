@@ -70,6 +70,12 @@ keywords:
     - use class(es)? B
     - (mezzanine|dock leveller|loading dock|level access door)
     - rail freight
+    - processing (plant|facility|of)
+    - silos?\b
+    - (recycling|waste (transfer|management|processing)|materials recovery) (facility|centre|plant|station)
+    - energy from waste
+    - business park
+    - industrial starter units
   data_centre:
     - data ?cent(re|er)s?
     - datacent(re|er)
@@ -113,6 +119,7 @@ keywords:
     - hot food takeaway
     - (dwelling|dwellinghouse|residential) (extension|alteration)
     - solar panels to roof of dwelling
+    - livestock|poultry (unit|shed|house)|egg laying|agricultural (building|barn|shed|workshop)|slurry
 
   # Battery storage / substations are only kept when tied to industrial / DC use
   power_requires_context: true
@@ -186,6 +193,8 @@ core_locations:
     - St Helens
     - Wirral
     - Birkenhead
+    - Bromborough
+    - Wirral International Business Park
     - Bootle
     - Crewe
     - Middlewich

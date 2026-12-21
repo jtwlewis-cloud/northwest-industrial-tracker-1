@@ -25,7 +25,7 @@ if [ "$DOW" = "1" ] || [ "$DOW" = "4" ]; then
 fi
 
 python3 -m radar status
-git add data/radar.sqlite data/planit_areas.json data/portal_health.json reports logs/errors.log 2>/dev/null
+git add data/radar.sqlite data/planit_areas.json data/press_notice_cache.json data/portal_health.json reports logs/errors.log 2>/dev/null
 if ! git diff --cached --quiet; then
   git -c user.name="planning-radar" -c user.email="planning-radar@users.noreply.github.com" \
       commit -qm "Radar run $(TZ=Europe/London date '+%Y-%m-%d %H:%M %Z')"
