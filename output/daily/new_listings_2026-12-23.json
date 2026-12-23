@@ -1,0 +1,344 @@
+{
+ "sweep_date": "2026-12-23",
+ "sweep_time": "05:11",
+ "compared_with": "2026-12-22 05:12",
+ "run_id": 44,
+ "baseline_run_id": 43,
+ "new_count": 2,
+ "new_sqft": 5017.0,
+ "returned_count": 3,
+ "removed_count": 6,
+ "removed_sqft": 116192.0,
+ "new_existing_sqft": 20516.0,
+ "new_pipeline_sqft": 0,
+ "new": [
+  {
+   "property_id": "NW-01255",
+   "name": "Unit 7 Holland Park",
+   "postcode": "CH5 2QJ",
+   "town": "Sandycroft",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 2527.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a325,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-7-holland-park-factory-road-sandycroft-ch5-2qj/"
+  },
+  {
+   "property_id": "NW-01257",
+   "name": "Unit 11 Advance Point",
+   "postcode": "BB11 5FQ",
+   "town": "Rossendale Road",
+   "county": "Lancashire",
+   "submarket": "Burnley",
+   "max_sqft": 2490.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold / Freehold",
+   "terms": "\u00a3398,400 for the Freehold",
+   "agents": [
+    "Taylor Weaver"
+   ],
+   "url": "https://www.taylorweaver.co.uk/property/details/5979/unit-11-advance-point-rossendale-road-burnley-bb11-5fq-industrial"
+  }
+ ],
+ "returned": [
+  {
+   "property_id": "NW-00471",
+   "name": "Park Court, Sherdley Business Park, St Helens, Merseyside",
+   "postcode": "WA9 5GZ",
+   "town": "St Helens",
+   "county": "Merseyside",
+   "submarket": "St Helens",
+   "max_sqft": 7500.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/park-court-sherdley-business-park-st-helens-merseyside/"
+  },
+  {
+   "property_id": "NW-00506",
+   "name": "Unit 15, Rivington Court, Warrington, Cheshire",
+   "postcode": "WA1 4RT",
+   "town": "Warrington",
+   "county": "Cheshire",
+   "submarket": "Warrington Central",
+   "max_sqft": 3000.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "B8 Real Estate"
+   ],
+   "url": "https://www.b8re.com/properties/unit-15-rivington-court-warrington-cheshire/"
+  },
+  {
+   "property_id": "NW-01149",
+   "name": "Unit 16 Prestatyn Business Park",
+   "postcode": "LL19 7HT",
+   "town": "Prestatyn",
+   "county": "North Wales",
+   "submarket": "Denbighshire",
+   "max_sqft": 4999.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-16-prestatyn-business-park-north-wales-a55-warren-road-prestatyn-denbighshire-ll19-7ht/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-01166",
+   "name": "Unit 3 Gateway",
+   "postcode": "CH5 2RA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 37000.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-3-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
+  },
+  {
+   "property_id": "NW-00288",
+   "name": "Unit 9 Mouldsworth Hall",
+   "postcode": "CH3 8AR",
+   "town": "Mouldsworth",
+   "county": "Cheshire",
+   "submarket": "Cheshire West and Chester",
+   "max_sqft": 20408.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-9-mouldsworth-hall-smithy-lane-mouldsworth-chester-cheshire-ch3-8ar/"
+  },
+  {
+   "property_id": "NW-00721",
+   "name": "Oak House",
+   "postcode": "L34 9FB",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "Knowsley / Prescot",
+   "max_sqft": 19946.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Freehold",
+   "terms": "\u00a311.50 psf",
+   "agents": [
+    "LM6"
+   ],
+   "url": "https://lm6.co.uk/property/oak-house-prescot-l34/11840/"
+  },
+  {
+   "property_id": "NW-00731",
+   "name": "Unit 4, Eurolink 7",
+   "postcode": "WA9 4QF",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "St Helens",
+   "max_sqft": 18995.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing \u2013 Refurbished",
+   "tenure": "Leasehold",
+   "terms": "\u00a311.50 per sq ft",
+   "agents": [
+    "LM6"
+   ],
+   "url": "https://lm6.co.uk/property/unit-4-eurolink-7-st-helens-wa9/11824/"
+  },
+  {
+   "property_id": "NW-00737",
+   "name": "Unit B, Millbrook Court",
+   "postcode": "L34 9AS",
+   "town": "",
+   "county": "Merseyside",
+   "submarket": "Knowsley / Prescot",
+   "max_sqft": 17253.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Freehold",
+   "terms": "\u00a311.50 psf",
+   "agents": [
+    "LM6"
+   ],
+   "url": "https://lm6.co.uk/property/unit-b-millbrook-court-prescot-l34/11839/"
+  },
+  {
+   "property_id": "NW-01188",
+   "name": "Unit B Wrexham Midpoint",
+   "postcode": "LL13 7TB",
+   "town": "Wrexham",
+   "county": "North Wales",
+   "submarket": "Wrexham Industrial Estate",
+   "max_sqft": 2590.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a325,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-b-wrexham-midpoint-north-wales-a483-croesnewydd-road-wrexham-wrexham-ll13-7tb/"
+  }
+ ],
+ "new_joint_agents": [
+  {
+   "property_id": "NW-00254",
+   "name": "Unit 14, Jensen Court",
+   "postcode": "WA7 1SQ",
+   "town": "Runcorn",
+   "county": "Cheshire",
+   "submarket": "Runcorn",
+   "max_sqft": 9683.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a384,726 pa",
+   "agents": [
+    "Indurent (landlord)",
+    "Legat Owen",
+    "LM6"
+   ],
+   "url": "https://www.indurent.com/industrial-estates/jensen-court/unit-14/",
+   "added_agents": [
+    "LM6"
+   ]
+  },
+  {
+   "property_id": "NW-00261",
+   "name": "Unit 2, Jensen Court",
+   "postcode": "WA7 1SQ",
+   "town": "Runcorn",
+   "county": "Cheshire",
+   "submarket": "Runcorn",
+   "max_sqft": 3895.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Under Offer",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a336,029 pa",
+   "agents": [
+    "Indurent (landlord)",
+    "LM6"
+   ],
+   "url": "https://www.indurent.com/industrial-estates/jensen-court/unit-2/",
+   "added_agents": [
+    "LM6"
+   ]
+  },
+  {
+   "property_id": "NW-00276",
+   "name": "Unit 5, Jensen Court",
+   "postcode": "WA7 1SQ",
+   "town": "Runcorn",
+   "county": "Cheshire",
+   "submarket": "Runcorn",
+   "max_sqft": 6054.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a351,459 pa",
+   "agents": [
+    "Indurent (landlord)",
+    "Legat Owen",
+    "LM6"
+   ],
+   "url": "https://www.indurent.com/industrial-estates/jensen-court/unit-5/",
+   "added_agents": [
+    "LM6"
+   ]
+  },
+  {
+   "property_id": "NW-00286",
+   "name": "Unit 8, Jensen Court",
+   "postcode": "WA7 1SQ",
+   "town": "Runcorn",
+   "county": "Cheshire",
+   "submarket": "Runcorn",
+   "max_sqft": 2984.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Available Now",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a328,348 pa",
+   "agents": [
+    "Indurent (landlord)",
+    "Legat Owen",
+    "LM6"
+   ],
+   "url": "https://www.indurent.com/industrial-estates/jensen-court/unit-8/",
+   "added_agents": [
+    "LM6"
+   ]
+  }
+ ],
+ "by_county": {
+  "North Wales": 2,
+  "Lancashire": 1,
+  "Merseyside": 1,
+  "Cheshire": 1
+ },
+ "by_agent": {
+  "Legat Owen": 2,
+  "Taylor Weaver": 1,
+  "B8 Real Estate": 2
+ },
+ "newly_covered_sources": [
+  "Davies Harrison"
+ ],
+ "sources_not_ok": [
+  {
+   "agent": "CBRE",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)"
+  },
+  {
+   "agent": "Williams Sillitoe",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+   "agent": "Colliers",
+   "status": "Blocked",
+   "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
+  }
+ ],
+ "total_available": 1004,
+ "total_available_sqft": 46676854.0
+}
