@@ -13,3 +13,5 @@ date,event,source_url,notes
 2026-12-24,London Stock Exchange and NYSE early close (Christmas Eve),https://www.londonstockexchange.com/equities-trading/business-days,Usual half-day pattern; confirm against LSE and NYSE holiday calendars
 2026-12-25,UK bank holiday (Christmas Day); UK and US markets closed,https://www.nyse.com/markets/hours-calendars,"UK date confirmed by GOV.UK bank holidays; US closure per usual NYSE calendar - nyse.com not reachable, not verified"
 2026-12-28,UK bank holiday (Boxing Day substitute) - London Stock Exchange closed,https://www.gov.uk/bank-holidays,Bank holiday confirmed by GOV.UK; LSE closure assumed from standard practice - LSE calendar not checked
+2026-12-31,London Stock Exchange early close (New Year's Eve),https://www.londonstockexchange.com/equities-trading/business-days,Usual LSE half-day pattern; LSE calendar not checked - not verified
+2027-01-01,UK bank holiday (New Year's Day) - UK and US markets closed,https://www.gov.uk/bank-holidays,UK bank holiday confirmed by GOV.UK; US closure per usual NYSE calendar - not verified
