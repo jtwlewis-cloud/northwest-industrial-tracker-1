@@ -1,27 +1,30 @@
 # North West Industrial & Logistics Availability – Run Report
 
-Run 45 · 2026-12-24
+Run 46 · 2026-12-25
 
 ## 1. Website coverage
 
-16 of 19 agent websites were searched successfully.
+15 of 19 agent websites were searched successfully.
 
 | Agent | Status | Listings scanned | NW industrial listings kept | Brochures read | Notes |
 |---|---|---:|---:|---:|---|
 | JLL | Success | 533 | 39 | 38 | 39 NW industrial listings from 533 scanned |
 | CBRE | Blocked | 0 | 0 | 0 | Website blocked automated access – not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403) |
 | Cushman & Wakefield | Success | 263 | 6 | 0 | 6 NW industrial listings from 263 scanned |
-| Avison Young | Success | 694 | 46 | 0 | 46 NW industrial listings from 694 scanned |
+| Avison Young | Success | 693 | 46 | 0 | 46 NW industrial listings from 693 scanned |
 | Williams Sillitoe | Blocked | 0 | 0 | 0 | Website blocked automated access – not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-sear |
 | B8 Real Estate | Success | 357 | 349 | 339 | 349 NW industrial listings from 357 scanned |
 | DTRE | Success | 467 | 105 | 99 | 105 NW industrial listings from 467 scanned |
 | CPP (Commercial Property Partners) | Success | 244 | 52 | 51 | 52 NW industrial listings from 244 scanned |
 | BC Real Estate | Success | 82 | 75 | 64 | 75 NW industrial listings from 82 scanned |
 | Davies Harrison | Success | 27 | 18 | 16 | 18 NW industrial listings from 27 scanned |
-| Legat Owen | Success | 228 | 204 | 0 | 204 NW industrial listings from 228 scanned |
+| Legat Owen | Success | 231 | 206 | 0 | 206 NW industrial listings from 231 scanned |
 | Lambert Smith Hampton | Success | 337 | 2 | 0 | 2 NW industrial listings from 337 scanned |
 | Savills | Success | 122 | 114 | 111 | 114 NW industrial listings from 122 scanned |
-| Knight Frank | Success | 748 | 57 | 0 | 57 NW industrial listings from 748 scanned |
+| Knight Frank | Failed | 0 | 0 | 0 | TimeoutError: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("[data-selenium-id=\"propertySearch-pager-nextClick\"]").first
+ |
 | Colliers | Blocked | 0 | 0 | 0 | Website blocked automated access – not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403) |
 | Taylor Weaver | Success | 145 | 71 | 0 | 71 NW industrial listings from 145 scanned |
 | LM6 | Success | 24 | 23 | 0 | 23 NW industrial listings from 24 scanned |
@@ -32,39 +35,43 @@ Run 45 · 2026-12-24
 
 - **CBRE** – Website blocked automated access – not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)
 - **Williams Sillitoe** – Website blocked automated access – not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+- **Knight Frank** – TimeoutError: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("[data-selenium-id=\"propertySearch-pager-nextClick\"]").first
+
 - **Colliers** – Website blocked automated access – not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)
 
 ## 2. Property totals
 
-- Agent listings collected (NW industrial, after exclusions): **1,325**
-- Unique properties after de-duplication: **1,084**
-- Advertised available (excluding under offer): **998** properties, **46,559,487 sq ft** (max available area per property, no double counting)
+- Agent listings collected (NW industrial, after exclusions): **1,270**
+- Unique properties after de-duplication: **1,056**
+- Advertised available (excluding under offer): **971** properties, **44,925,037 sq ft** (max available area per property, no double counting)
 
 | Availability status | Properties | sq ft |
 |---|---:|---:|
-| Available Now | 226 | 10,234,521 |
-| Available at a Future Date | 103 | 2,530,413 |
+| Available Now | 222 | 9,859,117 |
+| Available at a Future Date | 103 | 2,509,051 |
 | Under Construction | 27 | 1,948,174 |
-| Proposed / Design and Build | 71 | 13,052,810 |
-| Under Offer | 86 | 1,248,033 |
-| Availability Unconfirmed | 571 | 18,793,569 |
+| Proposed / Design and Build | 71 | 12,634,171 |
+| Under Offer | 85 | 1,254,813 |
+| Availability Unconfirmed | 548 | 17,974,524 |
 
 | County | Properties | Available sq ft |
 |---|---:|---:|
-| Greater Manchester | 385 | 13,859,815 |
-| Merseyside | 201 | 8,310,255 |
-| Cheshire | 235 | 12,111,679 |
-| Lancashire | 139 | 6,901,701 |
+| Greater Manchester | 368 | 13,248,085 |
+| Merseyside | 197 | 8,046,573 |
+| Cheshire | 230 | 11,885,575 |
+| Lancashire | 137 | 6,849,803 |
 | Cumbria | 5 | 48,809 |
-| North Wales | 119 | 5,327,228 |
+| North Wales | 119 | 4,846,192 |
 
 ## 3. Duplicate records
 
-- Properties marketed by more than one of the 19 agents searched (merged into one row): **170**
-- Listing pairs merged: 287 (of which flagged because sizes differ: 23)
-- Ambiguous pairs left separate and flagged for manual checking: **361**
-- Records excluded from floor-space totals to avoid double counting: 75
-- Records with conflicting information between agents (flagged): 162
+- Properties marketed by more than one of the 19 agents searched (merged into one row): **152**
+- Listing pairs merged: 256 (of which flagged because sizes differ: 21)
+- Ambiguous pairs left separate and flagged for manual checking: **326**
+- Records excluded from floor-space totals to avoid double counting: 68
+- Records with conflicting information between agents (flagged): 152
 
 Most common joint instructions:
 
@@ -74,45 +81,47 @@ Most common joint instructions:
 - B8 Real Estate + DTRE + Indurent (landlord): 11
 - B8 Real Estate + Legat Owen: 11
 - B8 Real Estate + JLL: 10
-- B8 Real Estate + CPP (Commercial Property Partners): 8
+- B8 Real Estate + CPP (Commercial Property Partners): 9
 - B8 Real Estate + BC Real Estate: 7
-- B8 Real Estate + Knight Frank: 6
-- DTRE + Knight Frank: 5
+- Avison Young + B8 Real Estate: 4
+- DTRE + Indurent (landlord): 3
 
 ## 4. Missing information (share of unique properties where not disclosed)
 
 | Field | Not disclosed | % |
 |---|---:|---:|
-| Full postcode | 37 | 3% |
-| Floor area | 30 | 3% |
-| Eaves height | 462 | 43% |
-| Dock-level doors | 929 | 86% |
-| Level-access doors | 770 | 71% |
-| Yard depth | 950 | 88% |
-| Site area | 992 | 92% |
-| Power supply | 572 | 53% |
-| EPC rating | 792 | 73% |
-| BREEAM rating | 913 | 84% |
-| Sprinklers | 1059 | 98% |
-| Availability date | 722 | 67% |
-| Rent £psf | 873 | 81% |
-| Freehold price | 962 | 89% |
-| Warehouse area | 992 | 92% |
-| Office area | 996 | 92% |
-| PDF brochure link | 61 | 6% |
+| Full postcode | 37 | 4% |
+| Floor area | 29 | 3% |
+| Eaves height | 434 | 41% |
+| Dock-level doors | 901 | 85% |
+| Level-access doors | 742 | 70% |
+| Yard depth | 922 | 87% |
+| Site area | 964 | 91% |
+| Power supply | 559 | 53% |
+| EPC rating | 762 | 72% |
+| BREEAM rating | 884 | 84% |
+| Sprinklers | 1031 | 98% |
+| Availability date | 696 | 66% |
+| Rent £psf | 844 | 80% |
+| Freehold price | 944 | 89% |
+| Warehouse area | 964 | 91% |
+| Office area | 968 | 92% |
+| PDF brochure link | 30 | 3% |
 | Agent contacts | 1 | 0% |
 
 ## 5. Changes since previous search
 
-- Re-listed: 1
-- Changed: 4
-- Removed: 8
+- Changed: 19
+- Re-listed: 6
+- New: 1
+- Removed: 4
+- Not re-checked: 31
 
 ## 6. Exclusions applied
 
 | Agent | Reason | Listings |
 |---|---|---:|
-| Avison Young | Outside North West coverage | 578 |
+| Avison Young | Outside North West coverage | 577 |
 | Avison Young | Not industrial | 68 |
 | Avison Young | Land / open storage only | 2 |
 | B8 Real Estate | Not industrial | 6 |
@@ -131,12 +140,11 @@ Most common joint instructions:
 | Indurent (landlord) | Detail page could not be processed | 1 |
 | JLL | Outside North West coverage | 491 |
 | JLL | Not industrial | 3 |
-| Knight Frank | Outside North West coverage | 691 |
 | LM6 | Not industrial | 1 |
 | Lambert Smith Hampton | Outside North West coverage | 276 |
 | Lambert Smith Hampton | Not industrial | 59 |
 | Legat Owen | Outside North West coverage | 13 |
-| Legat Owen | Land / open storage without a building or design-and-build proposal | 9 |
+| Legat Owen | Land / open storage without a building or design-and-build proposal | 10 |
 | Legat Owen | Investment sale without occupier availability | 2 |
 | Savills | Land / open storage without a building or design-and-build proposal | 5 |
 | Savills | Outside North West coverage | 3 |
