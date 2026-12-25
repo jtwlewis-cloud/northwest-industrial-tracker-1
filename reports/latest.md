@@ -1,9 +1,9 @@
 # DAILY FINANCIAL & PROPERTY INVESTMENT BRIEFING
 
-**Date:** 24 December 2026<br>
+**Date:** 25 December 2026<br>
 **Reporting time:** 06:30 UK time
 
-<small>Generated 2026-12-24 06:30 UTC · run `20261224T063026Z` · commentary: analyst note. Each figure shows its own observation date. Definitions, data-quality notes and full sources are in the appendix.</small>
+<small>Generated 2026-12-25 06:30 UTC · run `20261225T063003Z` · commentary: analyst note. Each figure shows its own observation date. Definitions, data-quality notes and full sources are in the appendix.</small>
 
 > **Alerts**
 > - New listings: 0 new North West industrial listings.
@@ -11,11 +11,11 @@
 
 ## 1. Executive Summary
 
-1. **Long-let grocery and distribution income priced near 7%.** Supermarket Income REIT bought seven assets for **£98m at a blended 6.9% NIY**. They include a **739,000 sq ft** Argus (Sainsbury's) distribution centre let for 10 more years at **£5.50/sq ft** ([Property Week](https://www.propertyweek.com/news/supermarket-income-reit-completes-98m-shopping-spree)).
-2. **Green hydrogen for Greater Manchester industry.** Schroders Greencoat and Carlton Power's GHECO joint venture has made its final investment decision on the **15MW Trafford Green Hydrogen Project**. It will supply Wienerberger's Denton brickworks ([Place North West](https://www.placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme/)).
-3. **North West office outlook.** Agents expect Manchester rents to reach about **£60/sq ft** in 2027, possibly at Landsec's Republic, the city's only new-build office on site. JLL says rental growth is needed for development to be viable. Liverpool rents, in the mid-£20s for years, may start to move ([Place North West](https://www.placenorthwest.co.uk/cautious-optimism-office-experts-have-their-say-on-the-workspace-market-in-2027/)).
-4. **Rates quiet.** BoE gilt data are still at 17 December (10Y 5.00%). The US 10Y was **5.03%** on 23 December, up 13bp in a week. SONIA was 3.9842% on 21 December. There are no new BoE policy statements.
-5. **Listings.** **No new North West listings in today's sweep.** Eight listings (206,647 sq ft) were removed, led by Unit 2B Gateway (113,145 sq ft, Legat Owen), which has dropped out and come back before. Novaloca flagged **24 Ardwick Green South, Manchester (6,364 sq ft, for sale at £925,000 freehold)**, which is not yet in the tracker.
+1. **Bredbury Gateway scaled back.** FI Property has cut its 55-acre Stockport scheme by **86,000 sq ft to 670,000 sq ft**. It now plans **eight units of 21,500–172,000 sq ft** (previously seven units up to 215,000 sq ft). This follows Stockport's submitted local plan, which reduced the site's minimum to 538,200 sq ft and admits the borough cannot meet its employment-land need ([Place North West](https://www.placenorthwest.co.uk/fi-property-cuts-86000-sq-ft-from-bredbury-gateway-masterplan/)).
+2. **New North Manchester industrial unit proposed.** Stonehouse Investments (owner of Fine Lady Bakeries) has applied for a **70,000 sq ft** unit (62,000 sq ft industrial plus 8,000 sq ft offices). The five-acre site in Newton Heath has been vacant for more than 30 years and is next to Canmoor's 460,000 sq ft Lowry Park ([Place North West](https://www.placenorthwest.co.uk/stonehouse-lodges-plans-for-70000-sq-ft-manchester-shed/)).
+3. **Manchester office sold below its 2013 price.** MCR Property bought **Bauhaus** (50,000 sq ft, £1.5m rent) from St James's Place's property fund exit. It was guided at **£15.5m** but is understood to have sold for less; it last traded at £16.25m in 2013 ([Place North West](https://www.placenorthwest.co.uk/mcr-property-caps-2026-spending-with-manchester-office-buy/)).
+4. **Auctions and high streets.** Allsop raised **£926m** at auction in 2026, including **£362m** of commercial property. The government allocated a **£125m** Derelict Buildings Fund to 60 councils, including some in the North West.
+5. **Listings.** **No new North West listings in today's sweep.** Removals total 528,439 sq ft, but 491,247 sq ft of that is a single Legat Owen listing (Unit 4 Gateway), one of the Gateway units that keep dropping out and coming back. Knight Frank's source failed today, so advertised availability (44.9m sq ft, down from 46.6m) is probably understated.
 
 ## 2. Government Bond Yields — UK and US
 
@@ -23,34 +23,34 @@
 |---|---|---|---|---|---|---|
 | UK 5-Year gilt | 4.64% ⚠ stale | +6.1bp | -13.2bp | -36.5bp | 17 Dec 2026 | [Bank of England Database (IADB)](https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDSNPY&UsingCodes=Y) |
 | UK 10-Year gilt | 5.00% ⚠ stale | +7.1bp | -7.4bp | -35.2bp | 17 Dec 2026 | [Bank of England Database (IADB)](https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDMNPY&UsingCodes=Y) |
-| US 5-Year Treasury | 4.87% | +1bp | +14bp | +13bp | 23 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
-| US 10-Year Treasury | 5.03% | +1bp | +13bp | +11bp | 23 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
+| US 5-Year Treasury | 4.86% | -1bp | +4bp | +17bp | 24 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
+| US 10-Year Treasury | 5.04% | +1bp | +5bp | +13bp | 24 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
 | UK 2-Year gilt | 4.89% ⚠ stale | +1bp | -15bp† | Not verified | 23 Nov 2026 | [Trading Economics (table)](https://tradingeconomics.com/united-kingdom/government-bond-yield) *(secondary)* |
 | UK 30-Year gilt | 5.69% ⚠ stale | Not verified | -10bp | Not verified | 23 Nov 2026 | [Trading Economics](https://tradingeconomics.com/united-kingdom/30-year-bond-yield) *(secondary)* |
-| US 2-Year Treasury | 4.86% | +1bp | +15bp | +23bp | 23 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
-| US 30-Year Treasury | 5.42% | +1bp | +12bp | +13bp | 23 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
+| US 2-Year Treasury | 4.85% | -1bp | +4bp | +22bp | 24 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
+| US 30-Year Treasury | 5.43% | +1bp | +5bp | +13bp | 24 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
 
-**10Y less 5Y:** UK +36.5bp (17 Dec 2026) · US +16bp (23 Dec 2026)<br>
+**10Y less 5Y:** UK +36.5bp (17 Dec 2026) · US +18bp (24 Dec 2026)<br>
 <small>Changes in basis points. † = comparison crosses sources or instruments (indicative).</small>
 
-![Government bond yields](2026/12/charts/bonds-2026-12-24.png)
+![Government bond yields](2026/12/charts/bonds-2026-12-25.png)
 
 ## 3. Interest Rates — Bank Rate, SONIA and Fed
 
 | Indicator | Latest | Previous | Date | Change | Source |
 |---|---|---|---|---|---|
 | BoE Bank Rate | 4.00% | 3.75% | effective 05 Nov 2026 | +25bp | [Bank of England Database (IADB)](https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDBEDR&UsingCodes=Y) |
-| SONIA (overnight fixing) | 3.9842% | 3.9863% | 21 Dec 2026 | -0.2bp | [FRED IUDSOIA](https://fred.stlouisfed.org/series/IUDSOIA) |
+| SONIA (overnight fixing) | 3.9848% | 3.9842% | 22 Dec 2026 | +0.1bp | [FRED IUDSOIA](https://fred.stlouisfed.org/series/IUDSOIA) |
 | 5Y SONIA swap (finance-cost reference) | 4.66% ⚠ stale | 4.58% | 01 Dec 2026 | +8bp | [Knight Frank Prime Yield Guide (Macrobond/ICAP)](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) *(secondary)* |
 | Fed funds target range | 4.00–4.25% | 3.75–4.00% | effective 10 Dec 2026 | +25bp | [FRED DFEDTARU](https://fred.stlouisfed.org/series/DFEDTARU) |
 
 **Next MPC decision:** 04 Feb 2027
 
-**Confirmed:** Bank Rate 4.00%; next MPC decision 4 Feb 2027. BoE 10Y 5.00% and 5Y 4.64% (17 Dec; not updated since). SONIA 3.9842% (21 Dec). US 10Y 5.03%, 2Y 4.86% (23 Dec).
+**Confirmed:** Bank Rate 4.00%; next MPC decision 4 Feb 2027. BoE 10Y 5.00% (17 Dec; not updated since). SONIA 3.9848% (22 Dec). US 10Y 5.04% (24 Dec).
 
-**Not verified:** market pricing for February; gilt moves after 17 Dec; the current 5Y swap rate (4.66% on 1 Dec, stale).
+**Not verified:** February MPC pricing; UK gilt moves after 17 Dec; current 5Y swap.
 
-**Interpretation:** no meaningful new information. US yields are holding above 5%. UK gilt data are delayed over the holiday period, so there is no verified read on UK rates since the MPC decision day.
+**Interpretation:** no meaningful new rates information over the holiday.
 
 ## 4. Inflation — UK and US
 
@@ -73,8 +73,8 @@
 | South East Industrial ‡ | 5.50% | Not stated | 5.25–5.50% | +12.5bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
 | Greater London Industrial | 5.25% | Not stated | 5.25% | 0bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
 | Prime Multi-let Industrial (Rest of UK) ‡ | 5.50% | Not stated | 5.25–5.50% | +12.5bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
-| North West Industrial ‡ | 5.25% | NIY | — | — | Q4 2025 ⚠ carried forward (358d) | [Knight Frank LOGIC: North West 2025 Review](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/logic/2025-review-nw-industrial.pdf) |
-| UK Logistics (average of 71 submarkets) ‡ | 5.74% | NIY | 5.59% | +15bp | Q3 2026 ⚠ carried forward (85d) | [Cushman & Wakefield UK Industrial MarketBeat](https://www.cushmanwakefield.com/en/united-kingdom/insights/uk-marketbeat/industrial-marketbeat) |
+| North West Industrial ‡ | 5.25% | NIY | — | — | Q4 2025 ⚠ carried forward (359d) | [Knight Frank LOGIC: North West 2025 Review](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/logic/2025-review-nw-industrial.pdf) |
+| UK Logistics (average of 71 submarkets) ‡ | 5.74% | NIY | 5.59% | +15bp | Q3 2026 ⚠ carried forward (86d) | [Cushman & Wakefield UK Industrial MarketBeat](https://www.cushmanwakefield.com/en/united-kingdom/insights/uk-marketbeat/industrial-marketbeat) |
 | London West End Offices | 4.00% | Not stated | 4.00% | 0bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
 | London City Offices | 5.50% | Not stated | 5.50% | 0bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
 | Manchester Offices ‡ | 7.00% | Not stated | 7.00% | 0bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
@@ -94,19 +94,19 @@
 
 <small>A simple yield gap (property yield midpoint less 10Y gilt) — not a full measure of risk or relative value.</small>
 
-![Property yield spreads](2026/12/charts/spreads-2026-12-24.png)
+![Property yield spreads](2026/12/charts/spreads-2026-12-25.png)
 
 **Market commentary** <small>(confirmed data points are listed in the appendix)</small>
 
-With UK bank holidays on 25 and 28 December, the news flow is thin and mostly year-end deals and outlooks. The clearest pricing evidence is Supermarket Income REIT's £98m purchase of seven assets at a blended 6.9% net initial yield. The deal includes a 739,000 sq ft Argus distribution centre at a £5.50/sq ft passing rent with 10 years left on the lease. The yield is blended across all seven assets, so it is not a direct comparison with Knight Frank's 5.50% prime distribution yield, but it shows long-let income still trading near 7%.
+The holiday news is mostly year-end deals, but it includes two useful North West industrial supply signals. Stockport's local plan has reduced what it expects from the Bredbury Gateway allocation, and FI Property has responded by cutting the scheme to 670,000 sq ft and switching to smaller units (21,500–172,000 sq ft). The plan itself admits Stockport cannot identify enough employment land to meet need. That matters for the M60 east corridor, where Bredbury is a major allocation. In North Manchester, Stonehouse's 70,000 sq ft Newton Heath application reuses a long-vacant Mather & Platt plot next to Canmoor's Lowry Park.
 
-Capital is still flowing into specialist platforms. Aberdeen clients have committed about €50m to Greykite's first European fund, which invests in living, industrial and digital sectors. In Greater Manchester, Schroders Greencoat and Carlton Power have committed to the 15MW Trafford Green Hydrogen Project. It extends the theme of the past week, in which energy supply decides industrial and data-centre land use.
+Pricing evidence comes from the office market. MCR Property's purchase of Bauhaus on Quay Street, sold below its £15.5m guide by a fund winding down, implies an initial yield of roughly 9.7% or more on the £1.5m rent, before costs. That is below the £16.25m paid in 2013. Fund exits (St James's Place's property unit trust) are a source of discounted regional stock.
 
-Place North West's office panel describes a tough 2026 for North West workspace: lettings down, almost no new-build starts and subdued investment. Agents expect Manchester's headline rent to approach £60/sq ft as supply runs out. Developer results show the strain on housing: Salboy swung to a £2.1m loss as revenue fell 16%. Contractor GMI more than doubled its profit and has a £485m order book.
+Nationally, Allsop's 2026 auction totals (£926m, commercial £362m) show small lots still trading despite high borrowing costs. The government's £125m Derelict Buildings Fund targets empty town-centre buildings.
 
-US Treasury yields remain above 5%, and UK gilt data have not updated since 17 December.
+US Treasury yields held near 5.04%. UK gilt data have not updated since 17 December.
 
-Interpretation: year-end evidence points to stable but high yields (near 7% for long-let grocery and distribution income), tight new supply and selective capital. There is no sign yet of the yield compression that lower rates would bring.
+Interpretation: North West industrial land supply is being cut back in the planning process just as Place's developer panel described constrained 2027 supply. Fund wind-downs are providing buying opportunities in regional offices.
 
 ## 7. Listed Industrial & Logistics Property Share Prices
 
@@ -170,237 +170,197 @@ Interpretation: year-end evidence points to stable but high yields (near 7% for 
 | 2026-12-17 | DLN | [Admission to Trading](https://www.investegate.co.uk/announcement/rns/derwent-london--dln/admission-to-trading/9932246) | M&A / corporate action |
 | 2026-12-14 | BBOX | [273,000 sq ft letting to Ocado](https://www.investegate.co.uk/announcement/rns/tritax-big-box-reit--bbox/273-000-sq-ft-letting-to-ocado/9922797) | Asset / leasing |
 | 2026-12-11 | SGRO | [SEGRO AND PSP INVESTMENTS FORM UK JOINT VENTURE](https://www.investegate.co.uk/announcement/rns/segro--sgro/segro-and-psp-investments-form-uk-joint-venture/9920400) | Other |
-| 2026-12-10 | LMP | [Scrip Calculation Price](https://www.investegate.co.uk/announcement/rns/londonmetric-property--lmp/scrip-calculation-price/9919393) | Other |
 
 </details>
 
 **Verified:**
-- No new SEGRO, Tritax Big Box or LondonMetric announcements since 22 December.
-- Supermarket Income REIT fully deployed its £60m equity raise within seven weeks, at 6.9% NIY.
-- Nasdaq timed out for the fifth day running, so US closes remain at 16 December. SEGRO's Prologis share offer is worth about 904.1p on that basis. No verified UK closes since 9 November.
+- No new SEGRO, Tritax Big Box or LondonMetric announcements; markets closed.
+- Nasdaq timed out for the sixth day running, so US closes remain at 16 December; SEGRO's Prologis share offer is worth about 904.1p on that basis. No verified UK closes since 9 November.
 
 **Interpretation:**
-- A REIT raising equity and investing it at about 6.9% suggests investors back income-focused REITs that can buy above their cost of capital. No share-price data are available to test sentiment. Correlation is not causation.
+- No meaningful new information.
 
 ## 9. Top UK Industrial & Logistics Property News
 
-No significant new UK industrial and logistics stories were found for this period.
+**5. Government allocates £125m Derelict Buildings Fund to 60 councils to tackle empty shops**
+
+
+`PLANNING / DEVELOPMENT` · **new** · <small>[Property Week](https://www.propertyweek.com/news/sixty-councils-set-for-125m-injection-to-tackle-empty-shops), published 2026-12-24</small>
+
+
+MHCLG has allocated £125m from the Derelict Buildings Fund to 60 councils, including in the North West, to convert vacant town-centre buildings into workspace, cafés and community hubs. Payments of £1m-3m are expected from early 2027, subject to agreements, and the fund runs to March 2030. Councils can work with owners or acquire buildings.
+
+
+<details markdown="1"><summary>Key figures and relevance</summary>
+
+- **Key figures:** £125m; 60 councils; £1m-3m each; to March 2030
+- **Relevance:** Town-centre regeneration funding
+
+</details>
+
 
 ## 10. North West Industrial & Logistics News
 
-**2. Schroders Greencoat and Carlton Power reach FID on 15MW Trafford Green Hydrogen Project to fire Wienerberger's Denton brick kiln**
+**1. FI Property cuts Bredbury Gateway, Stockport, to 670,000 sq ft (from 756,000) after local plan reduces site expectations**
 
 
-`NORTH WEST INDUSTRIAL` · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme/), published 2026-12-23</small>
+`NORTH WEST INDUSTRIAL` · **▲ 100,000+ sq ft** · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/fi-property-cuts-86000-sq-ft-from-bredbury-gateway-masterplan/), published 2026-12-24</small>
 
 
-GHECO, the joint venture of Schroders Greencoat and Carlton Power, has reached final investment decision on the 15MW Trafford Green Hydrogen Project. It will supply Wienerberger's Denton brickworks in Tameside and enable what the partners call the world's first commercial-scale hydrogen-fired brick kiln. It is GHECO's second project to reach FID after Barrow (May 2026).
+FI Property Group has cut its 55-acre Bredbury Gateway employment scheme north of Bredbury Park Industrial Estate by 86,000 sq ft to 670,000 sq ft and its footprint by eight acres. Eight units of 21,500-172,000 sq ft are now planned (previously seven of 44,000-215,000 sq ft). Stockport's submitted local plan cut the site's minimum from 807,300 to 538,200 sq ft and admits it cannot meet employment land need.
 
 
-**Why this matters:** Institutional capital is funding local green energy supply for heavy industry in Greater Manchester, part of the power-availability theme now shaping industrial land values.
-
-
-<details markdown="1"><summary>Key figures and relevance</summary>
-
-- **Key figures:** 15MW; FID; second GHECO project
-- **Relevance:** Energy infrastructure for Greater Manchester industry
-
-</details>
-
-**3. Office experts' 2027 outlook: Manchester rents expected to reach c.£60/sq ft; Liverpool hopes to move from mid-£20s**
-
-
-`OFFICES` · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/cautious-optimism-office-experts-have-their-say-on-the-workspace-market-in-2027/), published 2026-12-23</small>
-
-
-Place North West's office panel says 2026 was tough, with lower lettings, almost no new-build starts and subdued investment. Agents expect Manchester rents of about £60/sq ft in 2027, possibly at Landsec's Republic, the only new-build office on site in the city. JLL's James Devany says rental growth is critical to viability given high build and debt costs. Liverpool rents, in the mid-£20s/sq ft for years, may rise on Pall Mall deals.
-
-
-**Why this matters:** Rents are rising because of a lack of new supply, not strong demand, so North West office development needs rents near £60/sq ft to be viable.
+**Why this matters:** The largest industrial pipeline scheme on the M60 east is shrinking and shifting to smaller units. Stockport admits a shortfall in employment land, so mid-box supply in south-east Greater Manchester will stay constrained.
 
 
 <details markdown="1"><summary>Key figures and relevance</summary>
 
-- **Key figures:** Manchester c.£60/sq ft expected; Liverpool mid-£20s
-- **Relevance:** NW office viability and rents
+- **Key figures:** 670,000 sq ft (-86,000); 55 acres; 8 units 21,500-172,000 sq ft
+- **Relevance:** Largest M60 East industrial pipeline scheme
 
 </details>
 
-**5. Salboy swings to £2.1m pre-tax loss as revenue falls to £67.9m**
+**2. Stonehouse Investments lodges plans for 70,000 sq ft industrial unit next to Fine Lady Bakeries, Newton Heath**
 
 
-`FINANCE / CAPITAL MARKETS` · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/salboy-remains-resilient-despite-swinging-to-loss/), published 2026-12-23</small>
+`NORTH WEST INDUSTRIAL` · 20,000+ sq ft · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/stonehouse-lodges-plans-for-70000-sq-ft-manchester-shed/), published 2026-12-24</small>
 
 
-Manchester developer Salboy's accounts for the year to 31 March 2026 show revenue down from £80.9m to £67.9m and a £2.1m pre-tax loss (prior year £1.4m profit), which it blames on a challenging housing market and slow planning. Assets rose from £34m to £56.3m and cash from £7.3m to £12.4m.
+Stonehouse Investments, owner of Fine Lady Bakeries, has applied for a single unit of 62,000 sq ft industrial plus about 8,000 sq ft of offices (9.4m high) on a five-acre former Mather & Platt Park Works plot next to the bakery's Newton Heath HQ. The site has been vacant for more than 30 years and adjoins Canmoor's 460,000 sq ft Lowry Park off Grimshaw Lane.
+
+
+**Why this matters:** Brownfield infill in North Manchester adds owner-occupier-scale mid-box space next to Canmoor's Lowry Park, part of a growing North Manchester industrial cluster.
 
 
 <details markdown="1"><summary>Key figures and relevance</summary>
 
-- **Key figures:** Revenue £67.9m (from £80.9m); £2.1m loss; cash £12.4m
-- **Relevance:** Health of Manchester residential developers
+- **Key figures:** 70,000 sq ft (62,000 + 8,000 offices); 5 acres; 9.4m
+- **Relevance:** North Manchester industrial supply
 
 </details>
 
-**7. Edward Mellor seeks consent for 189 flats and c.20,000 sq ft of commercial space at its Stockport HQ**
+**3. MCR Property buys 50,000 sq ft Bauhaus, Manchester, from St James's Place property exit below £15.5m guide**
 
 
-`PLANNING / DEVELOPMENT` · 20,000+ sq ft · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/stockport-estate-agent-lodges-plans-for-189-flat-hq-transformation/), published 2026-12-23</small>
+`OFFICES` · 20,000+ sq ft · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/mcr-property-caps-2026-spending-with-manchester-office-buy/), published 2026-12-24</small>
 
 
-Estate agent Edward Mellor has lodged plans for its Stockport head office site: 189 apartments in a 12-storey block (115) and a six-storey block (74), with the locally listed 63-81 St Petersgate (a former post office) retained for about 20,000 sq ft of office and retail space. Ollier Smurthwaite Architects designed it.
+MCR Property has bought Bauhaus, a 50,000 sq ft office on Quay Street, Manchester, from Invesco for St James's Place, which is winding down its property funds. It was guided at £15.5m but is understood to have sold for less. It produces £1.5m rent (tenants include Praetura Ventures, Connext One, NewFlex). SJP paid £16.25m in 2013. TheBusinessDesk says MCR added more than £1bn GDV in 2026, including seven commercial buys of about 1.2m sq ft.
+
+
+**Why this matters:** Rent of £1.5m against a £15.5m guide implies an initial yield of about 9.7% before costs, higher at the lower price paid. Fund wind-downs are selling Manchester offices for less than they cost in 2013.
 
 
 <details markdown="1"><summary>Key figures and relevance</summary>
 
-- **Key figures:** 189 flats; 12 and 6 storeys; c.20,000 sq ft commercial
-- **Relevance:** Stockport town centre regeneration
+- **Key figures:** 50,000 sq ft; guide £15.5m (sold below); rent £1.5m; 2013 price £16.25m
+- **Relevance:** Manchester secondary office pricing; fund-exit sales
 
 </details>
 
-**8. Liverpool appoints Torus to deliver 200 homes on neglected council sites**
+**6. Wain Estates seeks outline consent for 235 homes on Green Belt land at Parbold, West Lancashire**
 
 
-`PLANNING / DEVELOPMENT` · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/torus-picked-to-build-200-homes-across-neglected-sites-in-liverpool/), published 2026-12-23</small>
+`PLANNING / DEVELOPMENT` · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/wain-estates-pursues-parbold-planning-permission/), published 2026-12-24</small>
 
 
-Liverpool City Council has appointed housing association Torus to deliver up to 200 homes on council-owned city-fringe sites in Everton, Kensington, Edge Hill, Dingle, Toxteth and Princes Park. They include Jermyn Street/Ducie Street, where an 80-apartment scheme was consented but never built (returned from West Tree Estates in October 2025), and Granby Street properties in L8.
+Land promoter Wain Estates has lodged an outline application with West Lancashire Council for up to 235 homes (half affordable) on a site of just under 34 acres of Green Belt land west of Chorley Road, on Parbold's northern edge. Emery Planning and FPCR are advising.
 
 
 <details markdown="1"><summary>Key figures and relevance</summary>
 
-- **Key figures:** 200 homes; 80-apartment Jermyn St site
-- **Relevance:** Liverpool regeneration
+- **Key figures:** 235 homes; 50% affordable; c.34 acres
+- **Relevance:** West Lancashire housing / Green Belt
 
 </details>
 
-**9. Knowsley lodges eight-court padel centre for Kirkby town centre site after cinema plan dropped**
+**7. Place North West retail outlook 2027: prime mall deals encouraging as Trafford Centre sale proceeds**
 
 
-`PLANNING / DEVELOPMENT` · **new** · <small>[Place North West](https://www.placenorthwest.co.uk/kirkby-town-centre-padel-plan-replaces-cinema-vision/), published 2026-12-23</small>
+`PROPERTY INVESTMENT` · *follow-up* · <small>[Place North West](https://www.placenorthwest.co.uk/a-mixed-picture-retails-prospects-for-2027/), published 2026-12-24</small>
 
 
-Knowsley Council has applied for an eight-court padel building on the former Webster House site in Kirkby town centre, replacing a six-screen Reel Cinema-anchored scheme scrapped in 2022 after a £5m cost rise. The article gives the building's size as both 34,000 sq ft and 35,000 sq ft (discrepancy in source).
+Place North West's retail panel expects a mixed 2027: structural oversupply remains, but recent prime mall sales (Metrocentre, Nottingham's Victoria Centre) and the Trafford Centre being on the market show investor appetite for dominant regional retail. Footfall continues to rise at the Trafford Centre, and Brabners' Helena Davies cites demand for prime UK retail assets.
 
 
 <details markdown="1"><summary>Key figures and relevance</summary>
 
-- **Key figures:** 8 courts; 34,000-35,000 sq ft (source inconsistent)
-- **Relevance:** Knowsley town centre leisure
+- **Key figures:** Trafford Centre for sale; Metrocentre and Victoria Centre sold
+- **Relevance:** NW prime retail investment
 
 </details>
 
 
-**All Place North West headlines since the last briefing** <small>(Wed 23 Dec 06:00 onwards; stories summarised above are not repeated; industrial items first)</small>
+**All Place North West headlines since the last briefing** <small>(Thu 24 Dec 06:00 onwards; stories summarised above are not repeated; industrial items first)</small>
 
 | Published | Headline | |
 |---|---|---|
-| Wed 11:39 | [CGIs of the year – Cheshire](https://www.placenorthwest.co.uk/cgis-of-the-year-cheshire/) |  |
-| Wed 11:07 | [New year, new leader for Warrington Council](https://www.placenorthwest.co.uk/new-year-new-leader-for-warrington-council/) |  |
-| Wed 10:57 | [‘The year property has to grow up’ – What will 2027 hold for resi?](https://www.placenorthwest.co.uk/the-year-property-has-to-grow-up-what-will-2027-hold-for-resi/) |  |
-| Wed 08:50 | [Carpenter fashions revised plans for Liverpool PBSA](https://www.placenorthwest.co.uk/carpenter-fashions-revised-plans-for-liverpool-pbsa/) |  |
-| Wed 07:40 | [Place’s review of 2026 – Q3](https://www.placenorthwest.co.uk/places-review-of-2026-q3/) |  |
+| Thu 13:00 | [Place’s Christmas publishing schedule](https://www.placenorthwest.co.uk/places-christmas-publishing-schedule-2/) |  |
+| Thu 10:30 | [CGIs of the year – best of the rest](https://www.placenorthwest.co.uk/cgis-of-the-year-best-of-the-rest/) |  |
+| Thu 10:30 | [Place North West’s best-read stories of 2026](https://www.placenorthwest.co.uk/place-north-wests-best-read-stories-of-2026/) |  |
+| Thu 10:26 | [Place’s review of 2026 – Q4](https://www.placenorthwest.co.uk/places-review-of-2026-q4/) |  |
 
 **North West outlook**
 
-There were no new North West industrial listings in today's agents' sweep. Removals totalled 206,647 sq ft, but more than half was Unit 2B Gateway (113,145 sq ft). Legat Owen's Gateway listings have repeatedly dropped out and come back, so it is not a confirmed letting. Novaloca flags 24 Ardwick Green South (6,364 sq ft, £925,000 freehold, about £145/sq ft capital value), not yet in the tracker. The Trafford hydrogen project adds low-carbon energy for heavy industry in Greater Manchester. There was no North West industrial deal news today. Holiday quiet is normal, so read nothing into the lack of new stock.
+Bredbury Gateway's cut to 670,000 sq ft with smaller units (from 21,500 sq ft) points to mid-box product for south-east Greater Manchester, a size range already in demand. Stockport admits a shortfall in employment land, which supports rents on existing M60 east stock. Stonehouse's 70,000 sq ft Newton Heath unit appears designed around an owner-occupier and adds to North Manchester's Lowry Park cluster. There were no new listings in today's sweep. The 491,247 sq ft Unit 4 Gateway removal is a recurring Legat Owen anomaly, not evidence of a letting. Expect little North West news until Place North West returns on 4 January.
 
 ## 11. New North West Industrial Listings
 
-<small>Agents' listings sweep of 2026-12-24 05:11 UTC (source: tracker branch `claude/magical-ride-4nijqh`, `output/daily/Latest New Listings.md`).</small>
+<small>Agents' listings sweep of 2026-12-25 05:11 UTC (source: tracker branch `claude/magical-ride-4nijqh`, `output/daily/Latest New Listings.md`).</small>
 
-Compared with the sweep of 2026-12-23 05:11 UTC.
+Compared with the sweep of 2026-12-24 05:11 UTC.
 
-- **New to market:** 0 properties, 0 sq ft (existing 20,408 / pipeline 0)
-- **Returned to market:** 1
-- **Removed (let, sold or withdrawn):** 8 properties, 206,647 sq ft
-- **Advertised available now:** 998 properties, 46,559,487 sq ft
+- **New to market:** 0 properties, 0 sq ft (existing 23,298 / pipeline 70,000)
+- **Returned to market:** 6
+- **Removed (let, sold or withdrawn):** 4 properties, 528,439 sq ft
+- **Advertised available now:** 971 properties, 44,925,037 sq ft
 
 No new industrial listings since the previous sweep.
 
-**Returned to market:** Unit 9 Mouldsworth Hall (20,408 sq ft, Legat Owen)
-**Removed:** Unit 2B Gateway (113,145 sq ft, Legat Owen); Units 4 & 4A Aston Way (35,950 sq ft, Legat Owen); STEALTH Unit 6 Northern Gateway (33,000 sq ft, Legat Owen); Park Court, Sherdley Business Park, St Helens, Merseyside (7,500 sq ft, B8 Real Estate); Unit 1a Wrexham Midpoint (6,697 sq ft, Legat Owen); Unit 8 Mouldsworth Hall (6,511 sq ft, Legat Owen); Unit 11 Prestatyn Business Park (2,999 sq ft, Legat Owen); Unit 45, Clarendon Court (845 sq ft, Indurent (landlord))
-**Sources not fully checked:** Williams Sillitoe – Blocked; Indurent (landlord) – Partial
+**Returned to market:** Park Court, Sherdley Business Park, St Helens, Merseyside (7,500 sq ft, B8 Real Estate); Unit 8 Mouldsworth Hall (6,511 sq ft, Legat Owen); STEALTH Unit 6 Northern Gateway (33,000 sq ft, Legat Owen); Unit 1a Wrexham Midpoint (6,697 sq ft, Legat Owen); Unit 3 Gateway (37,000 sq ft, Legat Owen); Unit B Wrexham Midpoint (2,590 sq ft, Legat Owen)
+**Removed:** Unit 4 Gateway (491,247 sq ft, Legat Owen); Mersey Gateway Park, Ditton Road, Widnes, Cheshire (30,000 sq ft, B8 Real Estate); Unit 1b Wrexham Midpoint (6,697 sq ft, Legat Owen); Unit 1 Hampton Heath Industrial Estate (495 sq ft, Legat Owen)
+**Sources not fully checked:** Williams Sillitoe – Blocked; Knight Frank – Failed; Indurent (landlord) – Partial
 
 Full schedule: North West Industrial & Logistics Availability.xlsx (tracker branch claude/magical-ride-4nijqh).
 ## Novaloca alerts
 
-1 unit from Novaloca alerts since the previous sweep (alert of 23 Dec); 1 not yet in tracker.
-
-| Property | Location | sq ft | Agent | Status in tracker | Link |
-|---|---|---:|---|---|---|
-| 24 Ardwick Green South (industrial, for sale £925,000 freehold) | Ardwick, Manchester M13 9XE | 6,364 | not stated in alert | not yet in tracker | [Novaloca](https://www.novaloca.com/industrial-unit/for-sale/manchester/24-ardwick-green-south/308622) |
+Alert of 24 Dec listed 2 units, both outside the tracker's area (West Yorkshire: Part Oak Mills, Morley LS27 0HL, 3,431 sq ft; 35A Keighley Road, Silsden BD20 0EB, 5,627 sq ft) – none to add. 0 units not yet in tracker.
 
 ## 12. UK Office and Property Investment News
 
-**1. Supermarket Income REIT buys seven assets for £98m at 6.9% NIY, including 739,000 sq ft Argus distribution centre**
+**4. Allsop raises £926m across UK property auctions in 2026; commercial £362m**
 
 
-`PROPERTY INVESTMENT` · **▲ 100,000+ sq ft** · **new** · <small>[Property Week](https://www.propertyweek.com/news/supermarket-income-reit-completes-98m-shopping-spree), published 2026-12-23</small>
+`PROPERTY INVESTMENT` · **new** · <small>[Property Week](https://www.propertyweek.com/news/allsop-raises-more-than-926m-across-uk-property-auctions-in-2026), published 2026-12-24</small>
 
 
-Supermarket Income REIT has bought seven retail assets for £98m at a combined average NIY of 6.9%, fully deploying its £60m equity raise within seven weeks. The assets include a 739,000 sq ft distribution centre occupied by Argus (Sainsbury's-backed) with 10 years unexpired at £5.50/sq ft passing rent, a Waitrose-anchored scheme in Woking, Tesco stores and a new Lidl store in Bristol.
-
-
-**Why this matters:** A listed REIT paid a blended 6.9% for long-let grocery income including a 739,000 sq ft DC at £5.50/sq ft, The blended 6.9% covers all seven assets, so it is not a like-for-like comparison with Knight Frank's 5.50% prime distribution yield, but it shows long-let income still trading near 7%.
+Allsop raised more than £926m at residential and commercial auctions in 2026 (+2.5% on 2025) from 2,680 lots (+16%). Residential raised £564m (81% success rate); commercial raised £362m (2025: £352m) despite fewer lots (476). Allsop cites resilience despite elevated borrowing costs and cautious sentiment.
 
 
 <details markdown="1"><summary>Key figures and relevance</summary>
 
-- **Key figures:** £98m; 6.9% NIY; 7 assets; Argus DC 739,000 sq ft at £5.50/sq ft, 10 yrs
-- **Relevance:** Pricing of long-let grocery and distribution income
-
-</details>
-
-**4. Greykite's first European fund wins c.€50m commitment from Aberdeen clients**
-
-
-`FINANCE / CAPITAL MARKETS` · **new** · <small>[Property Week](https://www.propertyweek.com/news/greykite-fund-secures-significant-commitment-from-aberdeen-clients), published 2026-12-23</small>
-
-
-Greykite European Real Estate Fund I has received backing from Aberdeen clients, believed to total €50m (£41.9m). Greykite, with $4bn (£3.1bn) of assets under management, has deployed most of the fund across nine platforms in living, industrial and digital sectors, including a JV with BGO that recapitalised its Uniqhomes single-family housing portfolio.
-
-
-<details markdown="1"><summary>Key figures and relevance</summary>
-
-- **Key figures:** c.€50m (£41.9m); $4bn AUM; 9 platforms
-- **Relevance:** Institutional capital for thematic platforms
-
-</details>
-
-**6. GMI Construction more than doubles pre-tax profit to £5.02m; forward order book £485m**
-
-
-`FINANCE / CAPITAL MARKETS` · **new** · <small>[TheBusinessDesk North West](https://www.thebusinessdesk.com/northwest/news/2184912-construction-group-more-than-doubles-profit-as-forward-order-book-grows-to-485m), published 2026-12-22</small>
-
-
-Leeds-based GMI Construction Group, which has main regional operations in Manchester and Birmingham, more than doubled pre-tax profit (+117%) to £5.02m in its 40th year, citing disciplined project selection and better margins. Its forward order book has grown to £485m. GMI was recently appointed to build Horizon at Manchester Airport. (Summary from the freely accessible portion of the article.)
-
-
-<details markdown="1"><summary>Key figures and relevance</summary>
-
-- **Key figures:** PBT £5.02m (+117%); order book £485m
-- **Relevance:** Contractor capacity for NW industrial schemes
+- **Key figures:** £926m total; commercial £362m (476 lots); residential £564m
+- **Relevance:** Secondary/small-lot liquidity
 
 </details>
 
 
 ## 13. What This Means for the North West Industrial Market
 
-1. **Pricing and yields.** *Verified:* blended 6.9% NIY for long-let grocery and distribution income (Supermarket Income REIT); Knight Frank prime distribution 5.50%; Ardwick freehold guide about £145/sq ft. *Interpretation:* yields for long-let and secondary stock remain well above prime. Appraise older North West big boxes on longer leases nearer 6.5–7% than 5.5%.
-2. **Rents and demand.** *Verified:* no new listings today; 206,647 sq ft removed (mostly a recurring Legat Owen unit); Argus DC passing rent £5.50/sq ft. *Interpretation:* holiday data say little about demand. Re-test the removals in January before treating them as lettings in comparable-evidence schedules.
-3. **Viability and supply.** *Verified:* almost no new-build office starts in the North West; Manchester rents about £60/sq ft expected; GMI order book £485m. *Interpretation:* contractors have capacity, but viability depends on rents. Industrial speculative schemes need rents rising in line with build costs before starting in 2027.
-4. **Debt and funding.** *Verified:* US 10Y 5.03%; no UK gilt update since 17 Dec; swap 4.66% (stale). *Interpretation:* no new information. Keep refinancing plans aimed at January, before the February MPC.
-5. **Appetite.** *Verified:* Greykite €50m from Aberdeen clients; Schroders Greencoat FID in Trafford; Supermarket Income REIT redeploying equity. *Interpretation:* capital favours themes such as energy, living and long income. Present North West industrial investments as long-income or energy-enabled to reach these buyers.
+1. **Pricing and yields.** *Verified:* Bauhaus (Manchester office) sold below a £15.5m guide on £1.5m rent (about 9.7%+ initial yield). Knight Frank prime industrial is 5.50%. *Interpretation:* the gap between regional office and industrial yields remains wide. Use industrial's liquidity as a selling point in investment marketing.
+2. **Rents and demand.** *Verified:* Bredbury Gateway is switching to 21,500–172,000 sq ft units; no new listings today. *Interpretation:* developers are targeting mid-box demand. In letting pitches for existing M60 east mid-box units, use the fact that the main new scheme is still years from delivery.
+3. **Viability and supply.** *Verified:* Stockport's plan cuts the Bredbury minimum to 538,200 sq ft and admits an employment-land shortfall. Stonehouse is proposing 70,000 sq ft on brownfield land. *Interpretation:* allocations are shrinking. Appraisals should assume continued scarcity of consented land in south-east and North Manchester.
+4. **Debt and funding.** *Verified:* no UK rates update since 17 Dec; US 10Y 5.04%. *Interpretation:* no new information; target January for refinancing.
+5. **Appetite.** *Verified:* MCR Property's record year (more than £1bn GDV added, per TheBusinessDesk); Allsop commercial auctions £362m. *Interpretation:* private buyers are active at discounted prices. Market North West industrial lots that can be repositioned to private buyers and at auction.
 
 ## 14. Upcoming Economic and Property Market Events
 
 | Date | Event |
 |---|---|
-| Thu 24 Dec | [London Stock Exchange and NYSE early close (Christmas Eve)](https://www.londonstockexchange.com/equities-trading/business-days) |
 | Fri 25 Dec | [UK bank holiday (Christmas Day); UK and US markets closed](https://www.nyse.com/markets/hours-calendars) |
 | Mon 28 Dec | [UK bank holiday (Boxing Day substitute) - London Stock Exchange closed](https://www.gov.uk/bank-holidays) |
 | Thu 31 Dec | [London Stock Exchange early close (New Year's Eve)](https://www.londonstockexchange.com/equities-trading/business-days) |
+| Fri 01 Jan | [UK bank holiday (New Year's Day) - UK and US markets closed](https://www.gov.uk/bank-holidays) |
 
 ---
 
@@ -411,7 +371,7 @@ Leeds-based GMI Construction Group, which has main regional operations in Manche
 **Confirmed data points used in the commentary**
 
 - UK 10Y gilt 5.00% on 17 Dec 2026: rose 7.1bp on the day, fell 7.4bp over 7 days, fell 35.2bp over 30 days.
-- US 10Y Treasury 5.03% on 23 Dec 2026: rose 1bp on the day, rose 13bp over 7 days, rose 11bp over 30 days.
+- US 10Y Treasury 5.04% on 24 Dec 2026: rose 1bp on the day, rose 5bp over 7 days, rose 13bp over 30 days.
 - Bank Rate 4.00% (effective 05 Nov 2026, changed +25bp from 3.75%).
 - UK CPI 3.6% in November 2026 (previous 3.6%); trend: Broadly stable.
 - US CPI 3.7% in November 2026 (previous 3.7%); trend: Accelerating.
@@ -452,11 +412,11 @@ Leeds-based GMI Construction Group, which has main regional operations in Manche
 
 **Analyst sources**
 
-- Property Week: [Supermarket Income REIT £98m](https://www.propertyweek.com/news/supermarket-income-reit-completes-98m-shopping-spree), [Greykite / Aberdeen](https://www.propertyweek.com/news/greykite-fund-secures-significant-commitment-from-aberdeen-clients).
-- Place North West: [Trafford Green Hydrogen](https://www.placenorthwest.co.uk/jv-platform-gheco-commits-to-green-hydrogen-scheme/), [Office outlook 2027](https://www.placenorthwest.co.uk/cautious-optimism-office-experts-have-their-say-on-the-workspace-market-in-2027/), [Salboy results](https://www.placenorthwest.co.uk/salboy-remains-resilient-despite-swinging-to-loss/), [Edward Mellor Stockport](https://www.placenorthwest.co.uk/stockport-estate-agent-lodges-plans-for-189-flat-hq-transformation/), [Torus Liverpool](https://www.placenorthwest.co.uk/torus-picked-to-build-200-homes-across-neglected-sites-in-liverpool/), [Kirkby padel](https://www.placenorthwest.co.uk/kirkby-town-centre-padel-plan-replaces-cinema-vision/).
-- TheBusinessDesk North West (free portion only): [GMI results](https://www.thebusinessdesk.com/northwest/news/2184912-construction-group-more-than-doubles-profit-as-forward-order-book-grows-to-485m).
-- Bank of England IADB (to 17 Dec), FRED (SONIA to 21 Dec), US Treasury (to 23 Dec); Nasdaq unavailable (latest 16 Dec).
-- Listings sweep: branch `claude/magical-ride-4nijqh`, sweep of 24 Dec 2026 05:11 UTC (Williams Sillitoe blocked; Indurent partial); Novaloca alert of 23 Dec.
+- Place North West: [Bredbury Gateway](https://www.placenorthwest.co.uk/fi-property-cuts-86000-sq-ft-from-bredbury-gateway-masterplan/), [Stonehouse Newton Heath](https://www.placenorthwest.co.uk/stonehouse-lodges-plans-for-70000-sq-ft-manchester-shed/), [MCR Property / Bauhaus](https://www.placenorthwest.co.uk/mcr-property-caps-2026-spending-with-manchester-office-buy/), [Wain Estates Parbold](https://www.placenorthwest.co.uk/wain-estates-pursues-parbold-planning-permission/), [Retail outlook 2027](https://www.placenorthwest.co.uk/a-mixed-picture-retails-prospects-for-2027/), [Christmas publishing schedule](https://www.placenorthwest.co.uk/places-christmas-publishing-schedule-2/).
+- TheBusinessDesk North West (free portion only): [MCR Property record year](https://www.thebusinessdesk.com/northwest/news/2184931-mcr-property-group-adds-1bn-in-development-value-with-record-investment-year).
+- Property Week: [Allsop 2026 auctions](https://www.propertyweek.com/news/allsop-raises-more-than-926m-across-uk-property-auctions-in-2026), [Derelict Buildings Fund](https://www.propertyweek.com/news/sixty-councils-set-for-125m-injection-to-tackle-empty-shops).
+- Bank of England IADB (to 17 Dec), FRED (SONIA to 22 Dec), US Treasury (to 24 Dec); Nasdaq unavailable (latest 16 Dec).
+- Listings sweep: branch `claude/magical-ride-4nijqh`, sweep of 25 Dec 2026 05:11 UTC (Williams Sillitoe blocked; Knight Frank failed; Indurent partial).
 
 </details>
 
