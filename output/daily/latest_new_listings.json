@@ -1,163 +1,35 @@
 {
- "sweep_date": "2026-12-25",
+ "sweep_date": "2026-12-26",
  "sweep_time": "05:11",
- "compared_with": "2026-12-24 05:11",
- "run_id": 46,
- "baseline_run_id": 45,
+ "compared_with": "2026-12-25 05:11",
+ "run_id": 47,
+ "baseline_run_id": 46,
  "new_count": 0,
  "new_sqft": 0,
- "returned_count": 6,
- "removed_count": 4,
- "removed_sqft": 528439.0,
- "new_existing_sqft": 23298.0,
- "new_pipeline_sqft": 70000.0,
+ "returned_count": 3,
+ "removed_count": 5,
+ "removed_sqft": 147908.0,
+ "new_existing_sqft": 6697.0,
+ "new_pipeline_sqft": 113145.0,
  "new": [],
  "returned": [
   {
-   "property_id": "NW-00471",
-   "name": "Park Court, Sherdley Business Park, St Helens, Merseyside",
-   "postcode": "WA9 5GZ",
-   "town": "St Helens",
-   "county": "Merseyside",
-   "submarket": "St Helens",
-   "max_sqft": 7500.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Available Now",
-   "build": "Existing \u2013 Refurbished",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/park-court-sherdley-business-park-st-helens-merseyside/"
-  },
-  {
-   "property_id": "NW-00711",
-   "name": "Unit 8 Mouldsworth Hall",
-   "postcode": "CH3 8AR",
-   "town": "Mouldsworth",
+   "property_id": "NW-00246",
+   "name": "Unit 1 Hampton Heath Industrial Estate",
+   "postcode": "SY14 8LU",
+   "town": "Malpas",
    "county": "Cheshire",
    "submarket": "Cheshire West and Chester",
-   "max_sqft": 6511.0,
+   "max_sqft": 495.0,
    "size_band": "Under 10,000 sq ft",
-   "availability": "Available Now",
+   "availability": "Under Offer",
    "build": "Existing",
    "tenure": "Leasehold",
    "terms": "",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/unit-8-mouldsworth-hall-smithy-lane-mouldsworth-chester-cheshire-ch3-8ar/"
-  },
-  {
-   "property_id": "NW-01136",
-   "name": "STEALTH Unit 6 Northern Gateway",
-   "postcode": "CH5 2RD",
-   "town": "Deeside",
-   "county": "North Wales",
-   "submarket": "Deeside",
-   "max_sqft": 33000.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Available at a Future Date",
-   "build": "Existing",
-   "tenure": "Leasehold / Freehold",
-   "terms": "\u00a39.75 psf",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/stealth-unit-6-northern-gateway-m56-a55-north-wales-welsh-road-deeside-flintshire-ch5-2rd/"
-  },
-  {
-   "property_id": "NW-01152",
-   "name": "Unit 1a Wrexham Midpoint",
-   "postcode": "LL13 7TF",
-   "town": "Wrexham",
-   "county": "North Wales",
-   "submarket": "Wrexham Industrial Estate",
-   "max_sqft": 6697.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a340,000 pa",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-1a-wrexham-midpoint-dolydd-road-wrexham-wrexham-ll13-7tf/"
-  },
-  {
-   "property_id": "NW-01166",
-   "name": "Unit 3 Gateway",
-   "postcode": "CH5 2RA",
-   "town": "Deeside",
-   "county": "North Wales",
-   "submarket": "Deeside",
-   "max_sqft": 37000.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Proposed / Design and Build",
-   "build": "Design & Build",
-   "tenure": "Leasehold / Freehold",
-   "terms": "",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-3-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
-  },
-  {
-   "property_id": "NW-01188",
-   "name": "Unit B Wrexham Midpoint",
-   "postcode": "LL13 7TB",
-   "town": "Wrexham",
-   "county": "North Wales",
-   "submarket": "Wrexham Industrial Estate",
-   "max_sqft": 2590.0,
-   "size_band": "Under 10,000 sq ft",
-   "availability": "Availability Unconfirmed",
-   "build": "Existing",
-   "tenure": "Leasehold",
-   "terms": "\u00a325,000 pa",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-b-wrexham-midpoint-north-wales-a483-croesnewydd-road-wrexham-wrexham-ll13-7tb/"
-  }
- ],
- "removed": [
-  {
-   "property_id": "NW-01169",
-   "name": "Unit 4 Gateway",
-   "postcode": "CH5 2RA",
-   "town": "Deeside",
-   "county": "North Wales",
-   "submarket": "Deeside",
-   "max_sqft": 491247.0,
-   "size_band": "Over 250,000 sq ft",
-   "availability": "Proposed / Design and Build",
-   "build": "Design & Build",
-   "tenure": "Leasehold / Freehold",
-   "terms": "",
-   "agents": [
-    "Legat Owen"
-   ],
-   "url": "https://legatowen.co.uk/property/unit-4-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
-  },
-  {
-   "property_id": "NW-00452",
-   "name": "Mersey Gateway Park, Ditton Road, Widnes, Cheshire",
-   "postcode": "WA8 0NZ",
-   "town": "Widnes",
-   "county": "Cheshire",
-   "submarket": "Widnes",
-   "max_sqft": 30000.0,
-   "size_band": "25,000\u201350,000 sq ft",
-   "availability": "Proposed / Design and Build",
-   "build": "Design & Build",
-   "tenure": "Leasehold",
-   "terms": "",
-   "agents": [
-    "B8 Real Estate"
-   ],
-   "url": "https://www.b8re.com/properties/mersey-gateway-park-ditton-road-widnes-cheshire/"
+   "url": "https://legatowen.co.uk/property/unit-1-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
   },
   {
    "property_id": "NW-01153",
@@ -178,35 +50,127 @@
    "url": "https://legatowen.co.uk/property/unit-1b-wrexham-midpoint-dolydd-road-wrexham-wrexham-ll13-7tf/"
   },
   {
-   "property_id": "NW-00246",
-   "name": "Unit 1 Hampton Heath Industrial Estate",
-   "postcode": "SY14 8LU",
-   "town": "Malpas",
+   "property_id": "NW-01161",
+   "name": "Unit 2B Gateway",
+   "postcode": "CH5 2RA",
+   "town": "Deeside",
+   "county": "North Wales",
+   "submarket": "Deeside",
+   "max_sqft": 113145.0,
+   "size_band": "100,000\u2013250,000 sq ft",
+   "availability": "Proposed / Design and Build",
+   "build": "Design & Build",
+   "tenure": "Leasehold / Freehold",
+   "terms": "",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-2b-gateway-m53-m56-a494-north-wales-deeside-flintshire-ch5-2ra/"
+  }
+ ],
+ "removed": [
+  {
+   "property_id": "NW-01112",
+   "name": "Ash Road South",
+   "postcode": "LL13 9UG",
+   "town": "Wrexham",
+   "county": "North Wales",
+   "submarket": "Wrexham Industrial Estate",
+   "max_sqft": 76126.0,
+   "size_band": "50,000\u2013100,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a3571,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/ash-road-south-wrexham-industrial-estate-wrexham-ll13-9ug/"
+  },
+  {
+   "property_id": "NW-00753",
+   "name": "Foundry Point",
+   "postcode": "WA8 8TZ",
+   "town": "",
+   "county": "Cheshire",
+   "submarket": "Widnes",
+   "max_sqft": 49606.0,
+   "size_band": "25,000\u201350,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "New Build",
+   "tenure": "Leasehold",
+   "terms": "Rent on application",
+   "agents": [
+    "Savills"
+   ],
+   "url": "https://search.savills.com/property-detail/gb0458l151519"
+  },
+  {
+   "property_id": "NW-01151",
+   "name": "Unit 1a / 1b Wrexham Midpoint",
+   "postcode": "LL13 7TF",
+   "town": "Wrexham",
+   "county": "North Wales",
+   "submarket": "Wrexham Industrial Estate",
+   "max_sqft": 13395.0,
+   "size_band": "10,000\u201325,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a380,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/unit-1a-1b-wrexham-midpoint-dolydd-road-wrexham-wrexham-ll13-7tf/"
+  },
+  {
+   "property_id": "NW-00711",
+   "name": "Unit 8 Mouldsworth Hall",
+   "postcode": "CH3 8AR",
+   "town": "Mouldsworth",
    "county": "Cheshire",
    "submarket": "Cheshire West and Chester",
-   "max_sqft": 495.0,
+   "max_sqft": 6511.0,
    "size_band": "Under 10,000 sq ft",
-   "availability": "Under Offer",
+   "availability": "Available Now",
    "build": "Existing",
    "tenure": "Leasehold",
    "terms": "",
    "agents": [
     "Legat Owen"
    ],
-   "url": "https://legatowen.co.uk/property/unit-1-hampton-heath-industrial-estate-a41-malpas-cheshire-sy14-8lu/"
+   "url": "https://legatowen.co.uk/property/unit-8-mouldsworth-hall-smithy-lane-mouldsworth-chester-cheshire-ch3-8ar/"
+  },
+  {
+   "property_id": "NW-01114",
+   "name": "B18 Ashmount Enterprise Park",
+   "postcode": "CH6 5YL",
+   "town": "Flint",
+   "county": "North Wales",
+   "submarket": "Flint",
+   "max_sqft": 2270.0,
+   "size_band": "Under 10,000 sq ft",
+   "availability": "Availability Unconfirmed",
+   "build": "Existing",
+   "tenure": "Leasehold",
+   "terms": "\u00a319,000 pa",
+   "agents": [
+    "Legat Owen"
+   ],
+   "url": "https://legatowen.co.uk/property/b18-ashmount-enterprise-park-a55-north-wales-aber-road-flint-flintshire-ch6-5yl/"
   }
  ],
  "new_joint_agents": [],
  "by_county": {
-  "Merseyside": 1,
   "Cheshire": 1,
-  "North Wales": 4
+  "North Wales": 2
  },
  "by_agent": {
-  "B8 Real Estate": 1,
-  "Legat Owen": 5
+  "Legat Owen": 3
  },
- "newly_covered_sources": [],
+ "newly_covered_sources": [
+  "Knight Frank"
+ ],
  "sources_not_ok": [
   {
    "agent": "CBRE",
@@ -219,11 +183,6 @@
    "message": "Website blocked automated access \u2013 not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
   },
   {
-   "agent": "Knight Frank",
-   "status": "Failed",
-   "message": "TimeoutError: Locator.scroll_into_view_if_needed: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-selenium-id=\\\"propertySearch-pager-nextClick\\\"]\").first\n"
-  },
-  {
    "agent": "Colliers",
    "status": "Blocked",
    "message": "Website blocked automated access \u2013 not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)"
@@ -234,6 +193,6 @@
    "message": "145 NW industrial listings from 479 scanned; 1 page errors"
   }
  ],
- "total_available": 971,
- "total_available_sqft": 44925037.0
+ "total_available": 998,
+ "total_available_sqft": 46063775.0
 }
