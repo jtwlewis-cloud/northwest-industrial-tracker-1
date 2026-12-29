@@ -1,9 +1,9 @@
 # DAILY FINANCIAL & PROPERTY INVESTMENT BRIEFING
 
-**Date:** 28 December 2026<br>
+**Date:** 29 December 2026<br>
 **Reporting time:** 06:30 UK time
 
-<small>Generated 2026-12-28 06:29 UTC · run `20261228T062944Z` · commentary: analyst note. Each figure shows its own observation date. Definitions, data-quality notes and full sources are in the appendix.</small>
+<small>Generated 2026-12-29 06:29 UTC · run `20261229T062938Z` · commentary: analyst note. Each figure shows its own observation date. Definitions, data-quality notes and full sources are in the appendix.</small>
 
 > **Alerts**
 > - New listings: 0 new North West industrial listings.
@@ -11,11 +11,11 @@
 
 ## 1. Executive Summary
 
-1. **No new property news since 24 December.** Property Week, TheBusinessDesk North West and Place North West (on break) have published nothing new. There are no new RNS announcements from SEGRO, Tritax Big Box, LondonMetric or the comparator REITs.
-2. **UK gilt yields not yet published after 17 December.** The BoE's database shows blank fitted 5Y and 10Y yields from 18 December onwards; the last values are 5.00% (10Y) and 4.64% (5Y) on 17 December. SONIA was 3.9848% on 22 December.
-3. **US yields steady above 5%.** The US 10Y was **5.04%** on 24 December, up 13bp over 30 days.
-4. **Holiday-week supply signals carried forward.** Bredbury Gateway was cut to 670,000 sq ft. Stonehouse applied for a 70,000 sq ft unit in Newton Heath. GMI is contracted to build Horizon (117,000 sq ft) at Manchester Airport. Tritax Big Box signed its 107MW data-centre pre-let.
-5. **Listings.** **No new North West listings in today's sweep.** Five listings (63,968 sq ft) were removed, led by **Foundry Point (49,606 sq ft, Savills)**. Unit 2B Gateway (113,145 sq ft) came back onto Legat Owen's list. Knight Frank's source failed again.
+1. **No new property news.** Property Week and TheBusinessDesk North West have published nothing new, Place North West is on break, and there are no new RNS announcements from the watchlist REITs.
+2. **UK gilt data still not updated.** The BoE's fitted yields remain unpublished after 17 December (10Y 5.00%, 5Y 4.64%). SONIA was 3.9848% on 22 December.
+3. **US yields flat.** The US 10Y was **5.04%** on 28 December, unchanged on the day.
+4. **Nasdaq price feed blocked.** US share prices have not refreshed since 16 December. Today's test shows Nasdaq's API accepts the connection but resets every data request. This looks like server-side bot protection, so it is a lasting block that this pipeline will not try to get around. US closes need a different licensed or official source.
+5. **Listings.** **No new North West listings in today's sweep.** All five removals are Legat Owen units, led by Unit 2B Gateway (113,145 sq ft) again, and Unit 4 Gateway (491,247 sq ft) returned. Novaloca shows a **reduced rent on Unit 5 Drome Road, Deeside (3,026 sq ft, £1,135/month ≈ £4.50/sq ft a year)**.
 
 ## 2. Government Bond Yields — UK and US
 
@@ -23,17 +23,17 @@
 |---|---|---|---|---|---|---|
 | UK 5-Year gilt | 4.64% ⚠ stale | +6.1bp | -13.2bp | -36.5bp | 17 Dec 2026 | [Bank of England Database (IADB)](https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDSNPY&UsingCodes=Y) |
 | UK 10-Year gilt | 5.00% ⚠ stale | +7.1bp | -7.4bp | -35.2bp | 17 Dec 2026 | [Bank of England Database (IADB)](https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?SeriesCodes=IUDMNPY&UsingCodes=Y) |
-| US 5-Year Treasury | 4.86% | -1bp | +4bp | +17bp | 24 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
-| US 10-Year Treasury | 5.04% | +1bp | +5bp | +13bp | 24 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
+| US 5-Year Treasury | 4.87% | +1bp | +1bp | +13bp | 28 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
+| US 10-Year Treasury | 5.04% | 0bp | +2bp | +10bp | 28 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
 | UK 2-Year gilt | 4.89% ⚠ stale | +1bp | -15bp† | Not verified | 23 Nov 2026 | [Trading Economics (table)](https://tradingeconomics.com/united-kingdom/government-bond-yield) *(secondary)* |
 | UK 30-Year gilt | 5.69% ⚠ stale | Not verified | -10bp | Not verified | 23 Nov 2026 | [Trading Economics](https://tradingeconomics.com/united-kingdom/30-year-bond-yield) *(secondary)* |
-| US 2-Year Treasury | 4.85% | -1bp | +4bp | +22bp | 24 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
-| US 30-Year Treasury | 5.43% | +1bp | +5bp | +13bp | 24 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
+| US 2-Year Treasury | 4.85% | 0bp | -1bp | +16bp | 28 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
+| US 30-Year Treasury | 5.44% | +1bp | +3bp | +11bp | 28 Dec 2026 | [US Treasury - Daily Treasury Par Yield Curve Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026) |
 
-**10Y less 5Y:** UK +36.5bp (17 Dec 2026) · US +18bp (24 Dec 2026)<br>
+**10Y less 5Y:** UK +36.5bp (17 Dec 2026) · US +17bp (28 Dec 2026)<br>
 <small>Changes in basis points. † = comparison crosses sources or instruments (indicative).</small>
 
-![Government bond yields](2026/12/charts/bonds-2026-12-28.png)
+![Government bond yields](2026/12/charts/bonds-2026-12-29.png)
 
 ## 3. Interest Rates — Bank Rate, SONIA and Fed
 
@@ -46,11 +46,11 @@
 
 **Next MPC decision:** 04 Feb 2027
 
-**Confirmed:** Bank Rate 4.00%; next MPC decision 4 Feb 2027. BoE 10Y 5.00% and 5Y 4.64% (17 Dec; later dates not yet published by the BoE). SONIA 3.9848% (22 Dec). US 10Y 5.04% (24 Dec).
+**Confirmed:** Bank Rate 4.00%; next MPC decision 4 Feb 2027. BoE 10Y 5.00%, 5Y 4.64% (17 Dec; later dates not yet published). SONIA 3.9848% (22 Dec). US 10Y 5.04% (28 Dec).
 
-**Not verified:** February MPC pricing; gilt moves after 17 Dec; the current 5Y swap (4.66% on 1 Dec).
+**Not verified:** February MPC pricing; gilt moves after 17 Dec; current 5Y swap (4.66% on 1 Dec).
 
-**Interpretation:** no meaningful new information. The next data points that could move rates are UK gilt data for the holiday period and the January inflation release (20 January).
+**Interpretation:** no meaningful new information.
 
 ## 4. Inflation — UK and US
 
@@ -73,8 +73,8 @@
 | South East Industrial ‡ | 5.50% | Not stated | 5.25–5.50% | +12.5bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
 | Greater London Industrial | 5.25% | Not stated | 5.25% | 0bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
 | Prime Multi-let Industrial (Rest of UK) ‡ | 5.50% | Not stated | 5.25–5.50% | +12.5bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
-| North West Industrial ‡ | 5.25% | NIY | — | — | Q4 2025 ⚠ carried forward (362d) | [Knight Frank LOGIC: North West 2025 Review](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/logic/2025-review-nw-industrial.pdf) |
-| UK Logistics (average of 71 submarkets) ‡ | 5.74% | NIY | 5.59% | +15bp | Q3 2026 ⚠ carried forward (89d) | [Cushman & Wakefield UK Industrial MarketBeat](https://www.cushmanwakefield.com/en/united-kingdom/insights/uk-marketbeat/industrial-marketbeat) |
+| North West Industrial ‡ | 5.25% | NIY | — | — | Q4 2025 ⚠ carried forward (363d) | [Knight Frank LOGIC: North West 2025 Review](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/logic/2025-review-nw-industrial.pdf) |
+| UK Logistics (average of 71 submarkets) ‡ | 5.74% | NIY | 5.59% | +15bp | Q3 2026 ⚠ carried forward (90d) | [Cushman & Wakefield UK Industrial MarketBeat](https://www.cushmanwakefield.com/en/united-kingdom/insights/uk-marketbeat/industrial-marketbeat) |
 | London West End Offices | 4.00% | Not stated | 4.00% | 0bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
 | London City Offices | 5.50% | Not stated | 5.50% | 0bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
 | Manchester Offices ‡ | 7.00% | Not stated | 7.00% | 0bp | Dec 2026 | [Knight Frank Prime Yield Guide](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf) |
@@ -94,19 +94,17 @@
 
 <small>A simple yield gap (property yield midpoint less 10Y gilt) — not a full measure of risk or relative value.</small>
 
-![Property yield spreads](2026/12/charts/spreads-2026-12-28.png)
+![Property yield spreads](2026/12/charts/spreads-2026-12-29.png)
 
 **Market commentary** <small>(confirmed data points are listed in the appendix)</small>
 
-There is no meaningful new market information today. UK markets are closed for the Boxing Day substitute bank holiday, the specialist property press is on its seasonal break, and the Bank of England has not yet published fitted gilt yields after 17 December. The commentary below recaps the position going into the new year.
+There is no meaningful new market information today. The specialist property press is on its seasonal break, no company announcements have been filed, and the Bank of England has not yet published fitted gilt yields for the days after 17 December. The only fresh market data are US Treasuries, unchanged at 5.04% for the 10-year, and SONIA fixings, steady just below 4%.
 
-Rates: Bank Rate is 4%. The 5-4 vote on 17 December and the Bank's warning about February leave a rise in February possible. Gilt yields rose on decision day, with the 10-year back at 5.00% and the 5-year at 4.64%. US 10-year Treasuries are holding just above 5%. The gap between Knight Frank's 5.50% prime industrial yield and the 10-year gilt is about 50bp, up from about 28bp when the December yield guide was prepared, mainly because gilts rallied in early December.
+The position going into 2027 is unchanged from yesterday's recap. Bank Rate is 4%, with a split MPC and a possible rise in February. The 10-year gilt was last at 5.00%, about 50bp below Knight Frank's 5.50% prime industrial yield. Knight Frank moved multi-let estates out to 5.50% in December, with negative sentiment on all industrial lines. Holiday-week deals were income-led: Supermarket Income REIT paid a blended 6.9% NIY, and a Manchester office sold by a fund winding down went for about 9.7% or more. On supply, power and land are the constraint. Tritax Big Box's data-centre pre-let and Place North West's developer panel both said so, and Stockport's local plan admits a shortfall in employment land.
 
-Property: Knight Frank's December guide moved multi-let estates out to 5.50%, with negative sentiment on all industrial lines. Pricing evidence from the holiday week points to income-led buyers: Supermarket Income REIT paid a blended 6.9% NIY, and a Manchester office sold by a fund winding down went for about 9.7% or more. Tritax Big Box's data-centre pre-let and Place North West's developer panel both highlight power and land, not demand, as the limits on new industrial supply.
+One data issue matters for this monitor. Nasdaq's API has refused data requests on eight consecutive daily runs. The server resets each request, which suggests it is blocking automated clients. US comparator prices, and therefore SEGRO's Prologis offer value, will stay stale until a different licensed or official price source is configured.
 
-North West: supply is being trimmed in planning (Bredbury Gateway cut to 670,000 sq ft), while a few schemes advance (Horizon, Huyton220, Stonehouse at Newton Heath).
-
-Interpretation: the year ends with high but stable yields and constrained supply. January's gilt moves and the February MPC decision are the main swing factors for Q1 pricing.
+Interpretation: holiday data say nothing new about pricing. January's gilt moves, the 20 January CPI release and the 4 February MPC decision are the next tests for year-end valuations.
 
 ## 7. Listed Industrial & Logistics Property Share Prices
 
@@ -133,7 +131,7 @@ Interpretation: the year ends with high but stable yields and constrained supply
 
 <small>Latest completed trading session before the 06:30 UK briefing; end-of-day data, not real-time. London prices are in pence (GBX); US in USD; Euronext in EUR. Changes are share-price returns only, excluding dividends (not total shareholder return). ⚑ = daily move of 3% or more. Market caps from Nasdaq are as at retrieval. Dividend yield = latest annualised dividend from company reports ÷ price, where on file. "Not verified" = no licensed price feed returned data and no cited close is on file.</small>
 
-**SEGRO — Prologis offer look-through:** 0.0920 × Prologis close $125.66 (16 Dec) ÷ $1.2787/£ (18 Dec, FRED) = **904.1p** per SEGRO share in Prologis stock, vs SEGRO close 922.6p (-2.0% offer spread). Partial cash alternative: 1031.7p (capped). <small>The FX rate lags by several days, so this is indicative only.</small>
+**SEGRO — Prologis offer look-through:** 0.0920 × Prologis close $125.66 (16 Dec) ÷ $1.2801/£ (24 Dec, FRED) = **903.1p** per SEGRO share in Prologis stock, vs SEGRO close 922.6p (-2.1% offer spread). Partial cash alternative: 1031.7p (capped). <small>The FX rate lags by several days, so this is indicative only.</small>
 
 **Corporate actions on the watchlist**
 
@@ -168,13 +166,12 @@ Interpretation: the year ends with high but stable yields and constrained supply
 | 2026-12-22 | BBOX | [25-year pre-let signed for 107MW data centre](https://www.investegate.co.uk/announcement/rns/tritax-big-box-reit--bbox/25-year-pre-let-signed-for-107mw-data-centre/9937618) | Asset / leasing |
 | 2026-12-18 | GPE | [NOTICE TO NOTEHOLDERS](https://www.investegate.co.uk/announcement/rns/great-portland-estates--gpe/notice-to-noteholders-/9932532) | Other |
 | 2026-12-17 | DLN | [Admission to Trading](https://www.investegate.co.uk/announcement/rns/derwent-london--dln/admission-to-trading/9932246) | M&A / corporate action |
-| 2026-12-14 | BBOX | [273,000 sq ft letting to Ocado](https://www.investegate.co.uk/announcement/rns/tritax-big-box-reit--bbox/273-000-sq-ft-letting-to-ocado/9922797) | Asset / leasing |
 
 </details>
 
 **Verified:**
 - No new SEGRO, Tritax Big Box, LondonMetric or comparator announcements since 22 December.
-- Nasdaq timed out for the seventh day running, so US closes remain at 16 December; SEGRO's Prologis share offer is worth about 904.1p on that basis. No verified UK closes since 9 November.
+- The Nasdaq API is blocking requests (eighth day). US closes remain at 16 December; SEGRO's Prologis share offer is worth about 903.1p using FRED's 24 Dec FX rate. No verified UK closes since 9 November.
 
 **Interpretation:**
 - No meaningful new information.
@@ -187,35 +184,42 @@ No significant new UK industrial and logistics stories were found for this perio
 
 No North West stories were selected for full summary in this period.
 
-**All Place North West headlines since the last briefing** <small>(Fri 25 Dec 06:00 onwards; stories summarised above are not repeated; industrial items first)</small>
+**All Place North West headlines since the last briefing** <small>(Mon 28 Dec 06:00 onwards; stories summarised above are not repeated; industrial items first)</small>
 
 No further Place North West headlines were published in this window.
 
 **North West outlook**
 
-There is no new North West industrial news today; Place North West returns on 4 January. Today's sweep found no new listings. The largest removal was Foundry Point (49,606 sq ft, Savills), which may indicate a letting or withdrawal but is not confirmed. Legat Owen's Gateway units keep dropping out and coming back (Unit 2B returned today), so treat that agent's changes as unreliable. Knight Frank's source failed again, so total advertised availability (45.0m sq ft) is probably understated. Going into January, the North West themes are constrained new supply (Stockport's employment-land shortfall, the smaller Bredbury Gateway scheme) and a few speculative schemes moving ahead at the M62, M56 and North Manchester.
+There is no new North West industrial news today; Place North West returns on 4 January. Today's sweep found no new listings. All five removals were Legat Owen units, and Unit 4 Gateway (491,247 sq ft) reappeared a day after dropping out, which confirms that this agent's Gateway entries are unreliable from day to day. The only pricing signal is a reduced rent on a small Deeside unit, Unit 5 Drome Road (3,026 sq ft, now £1,135 a month, about £4.50/sq ft). The previous rent is not shown, so the size of the cut is not verified. One small unit is not a trend, but it is worth tracking whether Deeside small-unit rents soften in January.
 
 ## 11. New North West Industrial Listings
 
-<small>Agents' listings sweep of 2026-12-28 05:11 UTC (source: tracker branch `claude/magical-ride-4nijqh`, `output/daily/Latest New Listings.md`).</small>
+<small>Agents' listings sweep of 2026-12-29 05:11 UTC (source: tracker branch `claude/magical-ride-4nijqh`, `output/daily/Latest New Listings.md`).</small>
 
-Compared with the sweep of 2026-12-25 05:11 UTC.
+Compared with the sweep of 2026-12-28 05:11 UTC.
 
-- **New to market:** 0 properties, 0 sq ft (existing 9,696 / pipeline 143,145)
+- **New to market:** 0 properties, 0 sq ft (existing 14,362 / pipeline 491,247)
 - **Returned to market:** 5
-- **Removed (let, sold or withdrawn):** 5 properties, 63,968 sq ft
-- **Advertised available now:** 970 properties, 45,013,910 sq ft
+- **Removed (let, sold or withdrawn):** 5 properties, 167,052 sq ft
+- **Advertised available now:** 1,000 properties, 46,552,271 sq ft
 
 No new industrial listings since the previous sweep.
 
-**Returned to market:** Unit 1 Hampton Heath Industrial Estate (495 sq ft, Legat Owen); Mersey Gateway Park, Ditton Road, Widnes, Cheshire (30,000 sq ft, B8 Real Estate); Unit 11 Prestatyn Business Park (2,999 sq ft, Legat Owen); Unit 1b Wrexham Midpoint (6,697 sq ft, Legat Owen); Unit 2B Gateway (113,145 sq ft, Legat Owen)
-**Removed:** Foundry Point (49,606 sq ft, Savills); Park Court, Sherdley Business Park, St Helens, Merseyside (7,500 sq ft, B8 Real Estate); Unit B Wrexham Midpoint (2,590 sq ft, Legat Owen); B18 Ashmount Enterprise Park (2,270 sq ft, Legat Owen); Units 5 & 6 Hampton Heath Industrial Estate (2,002 sq ft, Legat Owen)
-**Sources not fully checked:** Williams Sillitoe – Blocked; Knight Frank – Failed; Indurent (landlord) – Partial
+**Returned to market:** Park Court, Sherdley Business Park, St Helens, Merseyside (7,500 sq ft, B8 Real Estate); Units 5 & 6 Hampton Heath Industrial Estate (2,002 sq ft, Legat Owen); B18 Ashmount Enterprise Park (2,270 sq ft, Legat Owen); Unit 4 Gateway (491,247 sq ft, Legat Owen); Unit B Wrexham Midpoint (2,590 sq ft, Legat Owen)
+**Removed:** Unit 2B Gateway (113,145 sq ft, Legat Owen); STEALTH Unit 6 Northern Gateway (33,000 sq ft, Legat Owen); Unit 1a / 1b Wrexham Midpoint (13,395 sq ft, Legat Owen); Unit 8 Mouldsworth Hall (6,511 sq ft, Legat Owen); Unit 7 Hampton Heath Industrial Estate (1,001 sq ft, Legat Owen)
+**Sources not fully checked:** Williams Sillitoe – Blocked; Indurent (landlord) – Partial
 
 Full schedule: North West Industrial & Logistics Availability.xlsx (tracker branch claude/magical-ride-4nijqh).
 ## Novaloca alerts
 
-No Novaloca alert emails arrived since the previous sweep.
+Alert of 28 Dec (saved search "Properties in Manchester"): 5 units, all seen in earlier alerts. 1 in-area unit still not in tracker.
+
+| Property | Location | sq ft | Agent | Status in tracker | Link |
+|---|---|---:|---|---|---|
+| 24 Ardwick Green South (industrial, for sale £925,000 freehold) | Ardwick, Manchester M13 9XE | 6,316 (was 6,364) | not stated in alert | not yet in tracker | [Novaloca](https://www.novaloca.com/industrial-unit/for-sale/manchester/24-ardwick-green-south/308622) |
+| Unit 5 Drome Road (to let, £1,135 per month – reduced rent) | Deeside Industrial Estate, Flintshire CH5 2NY | 3,026 | Legat Owen (per tracker) | already tracked (NW-01174) | [Novaloca](https://www.novaloca.com/industrial-unit/to-let/deeside/drome-road/288116) |
+
+Outside the tracker's area: Part Oak Mills, Morley LS27; 35A Keighley Road, Silsden BD20; Unit 11 Century Park, Rotherham S63.
 
 ## 12. UK Office and Property Investment News
 
@@ -223,17 +227,16 @@ No significant new office or capital-markets stories were found for this period.
 
 ## 13. What This Means for the North West Industrial Market
 
-1. **Pricing and yields.** *Verified:* Knight Frank prime industrial 5.50%; 10Y gilt 5.00% (17 Dec). *Interpretation:* no change. Keep appraisals at 5.50%+ for North West multi-let until January evidence arrives.
-2. **Rents and demand.** *Verified:* no new listings; Foundry Point (49,606 sq ft) removed. *Interpretation:* check Foundry Point's status with Savills in January before using it as a comparable.
-3. **Viability and supply.** *Verified:* no new information since 25 Dec. *Interpretation:* the constrained-supply view stands.
-4. **Debt and funding.** *Verified:* no UK rates update since 17 Dec; US 10Y 5.04%. *Interpretation:* aim to agree refinancing terms in January, before the February MPC.
-5. **Appetite.** *Verified:* no new transactions. *Interpretation:* no change. Private and income-focused buyers were the active bidders in the holiday week.
+1. **Pricing and yields.** *Verified:* no new evidence; Knight Frank prime industrial 5.50%. *Interpretation:* no change. Hold appraisal yields until January evidence arrives.
+2. **Rents and demand.** *Verified:* Unit 5 Drome Road, Deeside, advertised at a reduced £1,135/month (about £4.50/sq ft). *Interpretation:* test Deeside small-unit quoting rents against this before agreeing January lettings.
+3. **Viability and supply.** *Verified:* no new information. *Interpretation:* the constrained-supply view stands.
+4. **Debt and funding.** *Verified:* no UK rates update since 17 Dec; US 10Y 5.04%. *Interpretation:* aim to agree refinancing terms in January.
+5. **Appetite.** *Verified:* no new transactions. *Interpretation:* no change.
 
 ## 14. Upcoming Economic and Property Market Events
 
 | Date | Event |
 |---|---|
-| Mon 28 Dec | [UK bank holiday (Boxing Day substitute) - London Stock Exchange closed](https://www.gov.uk/bank-holidays) |
 | Thu 31 Dec | [London Stock Exchange early close (New Year's Eve)](https://www.londonstockexchange.com/equities-trading/business-days) |
 | Fri 01 Jan | [UK bank holiday (New Year's Day) - UK and US markets closed](https://www.gov.uk/bank-holidays) |
 
@@ -246,7 +249,7 @@ No significant new office or capital-markets stories were found for this period.
 **Confirmed data points used in the commentary**
 
 - UK 10Y gilt 5.00% on 17 Dec 2026: rose 7.1bp on the day, fell 7.4bp over 7 days, fell 35.2bp over 30 days.
-- US 10Y Treasury 5.04% on 24 Dec 2026: rose 1bp on the day, rose 5bp over 7 days, rose 13bp over 30 days.
+- US 10Y Treasury 5.04% on 28 Dec 2026: was unchanged on the day, rose 2bp over 7 days, rose 10bp over 30 days.
 - Bank Rate 4.00% (effective 05 Nov 2026, changed +25bp from 3.75%).
 - UK CPI 3.6% in November 2026 (previous 3.6%); trend: Broadly stable.
 - US CPI 3.7% in November 2026 (previous 3.7%); trend: Accelerating.
@@ -260,8 +263,6 @@ No significant new office or capital-markets stories were found for this period.
 - UK 10-Year gilt: latest observation (17 Dec 2026) is stale.
 - UK 30-Year gilt: latest observation (23 Nov 2026) is stale.
 - 5Y SONIA swap rate: latest observation (01 Dec 2026) is stale.
-- USD per GBP: latest observation (18 Dec 2026) is stale.
-- Discrepancy — UK 10-Year gilt, 2026-11-13: 5.30% (Bank of England Database (IADB)) vs 5.34% ([Trading Economics](https://tradingeconomics.com/united-kingdom/government-bond-yield)), +3.9bp; often a different instrument.
 - Discrepancy — UK 10-Year gilt, 2026-11-16: 5.32% (Bank of England Database (IADB)) vs 5.37% ([Trading Economics](https://tradingeconomics.com/united-kingdom/government-bond-yield)), +5.5bp; often a different instrument.
 - Discrepancy — UK 10-Year gilt, 2026-11-20: 5.21% (Bank of England Database (IADB)) vs 5.24% ([Trading Economics](https://tradingeconomics.com/united-kingdom/government-bond-yield)), +3.3bp; often a different instrument.
 - Discrepancy — UK 10-Year gilt, 2026-11-24: 5.15% (Bank of England Database (IADB)) vs 5.19% ([Trading Economics](https://tradingeconomics.com/united-kingdom/government-bond-yield)), +3.7bp; often a different instrument.
@@ -287,10 +288,10 @@ No significant new office or capital-markets stories were found for this period.
 
 **Analyst sources**
 
-- Bank of England IADB (fitted yields to 17 Dec; blank from 18 Dec) and [news feed](https://www.bankofengland.co.uk/rss/news); FRED (SONIA to 22 Dec); US Treasury (to 24 Dec); Nasdaq unavailable (latest 16 Dec).
-- Property Week [news](https://www.propertyweek.com/news) and TheBusinessDesk North West: checked, no new items since 24 Dec. Place North West: [holiday schedule](https://www.placenorthwest.co.uk/places-christmas-publishing-schedule-2/).
-- Knight Frank, [Prime Yield Guide – December 2026](https://www.knightfrank.co.uk/site-assets/research/report-pdfs/investment-yield-guide/pyg-december-2026.pdf).
-- Listings sweep: branch `claude/magical-ride-4nijqh`, sweep of 28 Dec 2026 05:11 UTC (Williams Sillitoe blocked; Knight Frank failed; Indurent partial).
+- Bank of England IADB (fitted yields to 17 Dec); FRED (SONIA to 22 Dec; FX to 24 Dec); US Treasury (to 28 Dec); Nasdaq API (requests reset by server; latest close 16 Dec).
+- Property Week [news](https://www.propertyweek.com/news) and TheBusinessDesk North West: checked, no new items since 24 Dec.
+- Novaloca: [Unit 5 Drome Road, Deeside](https://www.novaloca.com/industrial-unit/to-let/deeside/drome-road/288116) (alert of 28 Dec).
+- Listings sweep: branch `claude/magical-ride-4nijqh`, sweep of 29 Dec 2026 05:11 UTC (Williams Sillitoe blocked; Indurent partial).
 
 </details>
 
