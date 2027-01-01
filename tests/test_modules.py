@@ -115,3 +115,23 @@ Compared with the sweep of 2026-11-09 09:33 UTC.
     assert "3 new North West industrial listings" in listings.summary_line(d)
     stale = listings.parse(text, date(2026, 11, 16))
     assert not stale.ok and listings.summary_line(stale) == "Today's listings sweep did not complete."
+
+
+def test_treasury_new_year_404_is_not_a_failure(monkeypatch):
+    from datetime import date
+    import requests
+    from monitor.sources import treasury
+
+    def fake_get(url):
+        if "/2027/" in url:
+            r = requests.Response(); r.status_code = 404
+            raise requests.HTTPError("404 Client Error", response=r)
+        class R: text = "Date,\"10 Yr\"\n12/31/2026,5.21\n"
+        return R()
+
+    monkeypatch.setattr(treasury, "get", fake_get)
+    res = treasury.fetch(date(2027, 1, 1))
+    assert res.errors == []
+    assert "note" in res.meta
+    res_late = treasury.fetch(date(2027, 1, 15))
+    assert res_late.errors  # a missing file mid-January is still reported

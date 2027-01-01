@@ -41,5 +41,11 @@ def fetch(as_of: date) -> FetchResult:
         try:
             res.observations += parse(get(URL.format(year=y)).text, y, now_iso())
         except Exception as e:  # noqa: BLE001
+            # Treasury publishes no file for a new year until its first trading day;
+            # a 404 for the current year in early January is expected, not a failure.
+            status = getattr(getattr(e, "response", None), "status_code", None)
+            if y == as_of.year and as_of.month == 1 and as_of.day <= 7 and status == 404:
+                res.meta["note"] = f"No {y} Treasury file published yet (expected before the first trading day)"
+                continue
             res.errors.append(f"{NAME} {y}: {e}")
     return res
