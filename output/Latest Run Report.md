@@ -1,10 +1,10 @@
 # North West Industrial & Logistics Availability – Run Report
 
-Run 53 · 2027-01-01
+Run 54 · 2027-01-02
 
 ## 1. Website coverage
 
-16 of 19 agent websites were searched successfully.
+15 of 19 agent websites were searched successfully.
 
 | Agent | Status | Listings scanned | NW industrial listings kept | Brochures read | Notes |
 |---|---|---:|---:|---:|---|
@@ -13,15 +13,15 @@ Run 53 · 2027-01-01
 | Cushman & Wakefield | Success | 263 | 6 | 0 | 6 NW industrial listings from 263 scanned |
 | Avison Young | Success | 693 | 46 | 0 | 46 NW industrial listings from 693 scanned |
 | Williams Sillitoe | Blocked | 0 | 0 | 0 | Website blocked automated access – not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-sear |
-| B8 Real Estate | Success | 358 | 350 | 340 | 350 NW industrial listings from 358 scanned |
+| B8 Real Estate | Success | 357 | 349 | 339 | 349 NW industrial listings from 357 scanned |
 | DTRE | Success | 467 | 105 | 99 | 105 NW industrial listings from 467 scanned |
 | CPP (Commercial Property Partners) | Success | 244 | 52 | 51 | 52 NW industrial listings from 244 scanned |
 | BC Real Estate | Success | 82 | 75 | 64 | 75 NW industrial listings from 82 scanned |
 | Davies Harrison | Success | 27 | 18 | 16 | 18 NW industrial listings from 27 scanned |
-| Legat Owen | Success | 233 | 209 | 0 | 209 NW industrial listings from 233 scanned |
+| Legat Owen | Success | 233 | 208 | 0 | 208 NW industrial listings from 233 scanned |
 | Lambert Smith Hampton | Success | 337 | 2 | 0 | 2 NW industrial listings from 337 scanned |
 | Savills | Success | 121 | 113 | 110 | 113 NW industrial listings from 121 scanned |
-| Knight Frank | Success | 748 | 57 | 0 | 57 NW industrial listings from 748 scanned |
+| Knight Frank | Failed | 0 | 0 | 0 | RuntimeError: search data not received for https://www.knightfrank.co.uk/properties/commercial/to-let/united-kingdom/industrial/all-floor |
 | Colliers | Blocked | 0 | 0 | 0 | Website blocked automated access – not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403) |
 | Taylor Weaver | Success | 145 | 71 | 0 | 71 NW industrial listings from 145 scanned |
 | LM6 | Success | 24 | 23 | 0 | 23 NW industrial listings from 24 scanned |
@@ -32,39 +32,40 @@ Run 53 · 2027-01-01
 
 - **CBRE** – Website blocked automated access – not bypassed: www.cbre.co.uk returned a bot-protection challenge (HTTP 403)
 - **Williams Sillitoe** – Website blocked automated access – not bypassed: www.willsill.co.uk refused by the network proxy (host not allowed): HTTPSConnectionPool(host='www.willsill.co.uk', port=443): Max retries exceeded with url: /property-search/?address_keyword=&commercial_for_sale_to_rent=to_rent_for_sale&commercial_property_type=111&department=commercial (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+- **Knight Frank** – RuntimeError: search data not received for https://www.knightfrank.co.uk/properties/commercial/to-let/united-kingdom/industrial/all-floor
 - **Colliers** – Website blocked automated access – not bypassed: www.colliers.com returned a bot-protection challenge (HTTP 403)
 
 ## 2. Property totals
 
-- Agent listings collected (NW industrial, after exclusions): **1,326**
-- Unique properties after de-duplication: **1,087**
-- Advertised available (excluding under offer): **1,002** properties, **46,558,529 sq ft** (max available area per property, no double counting)
+- Agent listings collected (NW industrial, after exclusions): **1,267**
+- Unique properties after de-duplication: **1,056**
+- Advertised available (excluding under offer): **971** properties, **45,295,392 sq ft** (max available area per property, no double counting)
 
 | Availability status | Properties | sq ft |
 |---|---:|---:|
-| Available Now | 229 | 10,149,977 |
-| Available at a Future Date | 95 | 1,799,120 |
+| Available Now | 224 | 9,767,073 |
+| Available at a Future Date | 95 | 1,796,758 |
 | Under Construction | 27 | 1,948,174 |
-| Proposed / Design and Build | 73 | 13,214,730 |
-| Under Offer | 85 | 1,355,075 |
-| Availability Unconfirmed | 578 | 19,446,528 |
+| Proposed / Design and Build | 73 | 13,167,193 |
+| Under Offer | 85 | 1,362,350 |
+| Availability Unconfirmed | 552 | 18,616,194 |
 
 | County | Properties | Available sq ft |
 |---|---:|---:|
-| Greater Manchester | 384 | 13,608,507 |
-| Merseyside | 202 | 8,455,005 |
-| Cheshire | 234 | 12,062,073 |
-| Lancashire | 138 | 6,913,476 |
+| Greater Manchester | 367 | 12,996,777 |
+| Merseyside | 197 | 8,183,823 |
+| Cheshire | 230 | 11,863,967 |
+| Lancashire | 136 | 6,861,578 |
 | Cumbria | 5 | 48,809 |
-| North Wales | 124 | 5,470,659 |
+| North Wales | 121 | 5,340,438 |
 
 ## 3. Duplicate records
 
-- Properties marketed by more than one of the 19 agents searched (merged into one row): **169**
-- Listing pairs merged: 284 (of which flagged because sizes differ: 23)
-- Ambiguous pairs left separate and flagged for manual checking: **361**
-- Records excluded from floor-space totals to avoid double counting: 76
-- Records with conflicting information between agents (flagged): 184
+- Properties marketed by more than one of the 19 agents searched (merged into one row): **151**
+- Listing pairs merged: 252 (of which flagged because sizes differ: 21)
+- Ambiguous pairs left separate and flagged for manual checking: **323**
+- Records excluded from floor-space totals to avoid double counting: 68
+- Records with conflicting information between agents (flagged): 174
 
 Most common joint instructions:
 
@@ -74,39 +75,41 @@ Most common joint instructions:
 - B8 Real Estate + DTRE + Indurent (landlord): 11
 - B8 Real Estate + Legat Owen: 11
 - B8 Real Estate + JLL: 10
-- B8 Real Estate + CPP (Commercial Property Partners): 8
+- B8 Real Estate + CPP (Commercial Property Partners): 9
 - B8 Real Estate + BC Real Estate: 7
-- B8 Real Estate + Knight Frank: 6
-- DTRE + Knight Frank: 5
+- Avison Young + B8 Real Estate: 4
+- DTRE + Indurent (landlord): 3
 
 ## 4. Missing information (share of unique properties where not disclosed)
 
 | Field | Not disclosed | % |
 |---|---:|---:|
-| Full postcode | 37 | 3% |
-| Floor area | 30 | 3% |
-| Eaves height | 465 | 43% |
-| Dock-level doors | 932 | 86% |
-| Level-access doors | 774 | 71% |
-| Yard depth | 953 | 88% |
-| Site area | 996 | 92% |
-| Power supply | 577 | 53% |
-| EPC rating | 795 | 73% |
-| BREEAM rating | 916 | 84% |
-| Sprinklers | 1062 | 98% |
-| Availability date | 726 | 67% |
-| Rent £psf | 865 | 80% |
-| Freehold price | 965 | 89% |
-| Warehouse area | 995 | 92% |
-| Office area | 999 | 92% |
-| PDF brochure link | 61 | 6% |
+| Full postcode | 37 | 4% |
+| Floor area | 29 | 3% |
+| Eaves height | 435 | 41% |
+| Dock-level doors | 901 | 85% |
+| Level-access doors | 743 | 70% |
+| Yard depth | 922 | 87% |
+| Site area | 965 | 91% |
+| Power supply | 561 | 53% |
+| EPC rating | 763 | 72% |
+| BREEAM rating | 884 | 84% |
+| Sprinklers | 1031 | 98% |
+| Availability date | 698 | 66% |
+| Rent £psf | 833 | 79% |
+| Freehold price | 944 | 89% |
+| Warehouse area | 964 | 91% |
+| Office area | 968 | 92% |
+| PDF brochure link | 30 | 3% |
 | Agent contacts | 1 | 0% |
 
 ## 5. Changes since previous search
 
+- Changed: 19
+- New: 1
 - Re-listed: 2
-- Changed: 8
-- Removed: 2
+- Not re-checked: 31
+- Removed: 3
 
 ## 6. Exclusions applied
 
@@ -130,11 +133,10 @@ Most common joint instructions:
 | Indurent (landlord) | Outside North West coverage | 328 |
 | JLL | Outside North West coverage | 491 |
 | JLL | Not industrial | 3 |
-| Knight Frank | Outside North West coverage | 691 |
 | LM6 | Not industrial | 1 |
 | Lambert Smith Hampton | Outside North West coverage | 276 |
 | Lambert Smith Hampton | Not industrial | 59 |
-| Legat Owen | Outside North West coverage | 12 |
+| Legat Owen | Outside North West coverage | 13 |
 | Legat Owen | Land / open storage without a building or design-and-build proposal | 10 |
 | Legat Owen | Investment sale without occupier availability | 2 |
 | Savills | Land / open storage without a building or design-and-build proposal | 5 |
